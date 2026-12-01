@@ -5,7 +5,10 @@ class StatHat:
 
         def http_post(self, path, data):
                 pdata = urllib.urlencode(data)
-                req = urllib2.Request('http://api.stathat.com' + path, pdata)
+                # StatHat's API is offline; EzStat accepts the same /c, /v and /ez calls.
+                # Python-urllib's default User-Agent is blocked at the edge, so name the client.
+                req = urllib2.Request('https://api.ezstat.dev' + path, pdata,
+                                      {'User-Agent': 'codesnip-stathat/1.0'})
                 resp = urllib2.urlopen(req)
                 return resp.read()
 
