@@ -2,6 +2,18 @@ nginx 配置了哪些域名
 
     sudo nginx -T 2>/dev/null | grep -E '^\s*server_name'
 
+crontab
+
+    systemctl is-active cron
+    sudo grep CRON /var/log/syslog | grep -i thread_pool
+    sudo journalctl -u cron --since yesterday --no-pager
+
+ls
+    # 查看文件最后修改时间
+    ls -l --time-style=long-iso .env
+    # 查看文件最后访问时间
+    ls -lu --time-style=long-iso .env
+
 端口测试
 
     nc -zvw2 192.168.1.100 8080
@@ -92,9 +104,11 @@ screen 日志
         "stream": false
       }' | jq -r '.response'
 
-去掉代理使用 curl
-
+curl 
+    # 去掉代理使用 curl
     curl -s --noproxy '*' http://localhost:11434/api/tags
+    # 指定 host
+    curl -k --resolve baidu.com:443:127.0.0.1 https://baidu.com/lua_test
 
 duckdb 把csv转parquet
 
@@ -247,6 +261,10 @@ find
     find ./ -type d -name "node_modules" -prune -o -name "*.md" -print
     # 排除某目录
     find . -path ./server -prune -o -path ./node_modules -prune -o -name '*.md'
+
+    # 打印和删除 30 天之前的文件
+    find /var/log/nginx/ -type f -mtime +30 -print
+    find /var/log/nginx/ -type f -mtime +30 -delete
 
 ufw
     sudo ufw allow 22
@@ -521,3 +539,134 @@ markdown 转 html
     -show_entries format=filename,duration,size,bit_rate,format_name \
     -show_entries stream=index,codec_name,codec_type,width,height,r_frame_rate,avg_frame_rate,bit_rate,pix_fmt \
     -of json input.mp4
+
+nginx 静态子目录
+
+        location /static/ {
+            alias /data/www/static/;
+            index index.html;
+            autoindex off;
+            try_files $request_filename =404;
+        }
+
+mysql 性能诊断账号，只能查看，不能修改
+
+    -- 1. 创建专用诊断账号（建议限制来源 IP 段，例如内网或跳板机网段）
+    CREATE USER 'db_monitor'@'%' IDENTIFIED BY '请替换为高强度复杂密码';
+
+    -- 2. 授予查看所有线程(SHOW PROCESSLIST) 和 InnoDB 状态(SHOW ENGINE INNODB STATUS) 的核心权限
+    GRANT PROCESS ON *.* TO 'db_monitor'@'%';
+
+    -- 3. 授予查看 performance_schema 统计数据的权限
+    GRANT SELECT ON performance_schema.* TO 'db_monitor'@'%';
+
+    -- 4. 授予查看复制状态（主从延迟排查）与系统变量（SHOW VARIABLES/STATUS）的权限
+    GRANT REPLICATION CLIENT ON *.* TO 'db_monitor'@'%';
+
+    -- 5. 允许在业务库中执行 EXPLAIN 和 SHOW CREATE TABLE（注意：不能直接给 SELECT 业务表，否则能读业务数据）
+    GRANT SHOW VIEW ON *.* TO 'db_monitor'@'%';
+
+    -- 6. 刷新权限使配置生效
+    FLUSH PRIVILEGES;
+
+    -- 禁用账号（锁定）：
+    ALTER USER '用户名'@'主机名' ACCOUNT LOCK;
+    -- 启用账号（解锁）：
+    ALTER USER '用户名'@'主机名' ACCOUNT UNLOCK;
+    -- 检查账号当前是否处于禁用状态
+    SELECT user, host, account_locked FROM mysql.user WHERE user = '用户名';
+
+linux 禁用启用账户
+
+    # 1. 锁定密码（在 /etc/shadow 的密码哈希前加 '!'，禁用密码登录）
+    sudo usermod -L username
+
+    # 2. 设置账号过期时间为 1970-01-01（关键：同时阻止 SSH 公钥登录、sudo、cron 等所有认证方式）
+    sudo usermod -e 1 username
+
+    # 3. 强制踢出该用户当前已登录的在线会话和后台进程
+    sudo pkill -9 -u username
+
+    # 1. 解锁密码
+    sudo usermod -U username
+
+    # 2. 取消账号过期限制（设为空字符串表示永不过期）
+    sudo usermod -e "" username
+
+mysql 问题排查
+
+    # 查锁持有者与等待者（带 IP:端口，可直接定位到应用进程）
+    # LOCK_STATUS='GRANTED' 那行就是持锁者，HOST 即 IP:端口，在本机 ss -tnp | grep :端口 即可找到 PID。
+    SELECT dl.ENGINE_TRANSACTION_ID AS trx_id, dl.LOCK_STATUS, dl.LOCK_MODE, dl.LOCK_DATA AS row_id,
+           p.HOST AS ip_port, p.USER, t.PROCESSLIST_ID AS conn_id,
+           TIMESTAMPDIFF(SECOND, trx.trx_started, NOW()) AS trx_age_sec,
+           trx.trx_state, LEFT(trx.trx_query, 200) AS trx_query
+    FROM performance_schema.data_locks dl
+    JOIN performance_schema.threads t ON t.THREAD_ID = dl.THREAD_ID
+    LEFT JOIN information_schema.PROCESSLIST p ON p.ID = t.PROCESSLIST_ID
+    LEFT JOIN information_schema.innodb_trx trx ON trx.trx_id = dl.ENGINE_TRANSACTION_ID
+    WHERE dl.OBJECT_SCHEMA = 'contactout' AND dl.LOCK_TYPE = 'RECORD'
+    ORDER BY dl.LOCK_STATUS, trx_age_sec DESC
+    LIMIT 100;
+
+    # 查当前所有锁等待（轻量，data_lock_waits 只有实际等待才一行）
+    SELECT COUNT(*) FROM performance_schema.data_lock_waits;
+
+    # 查最耗时的语句（digest）
+    # ⚠️ 单位陷阱：P_S 计时器是皮秒。/1e9 得到毫秒，/1e12 才是秒。写报告时务必用单一单位换算，否则会差 1000 倍。
+
+    SELECT COUNT_STAR AS n,
+           ROUND(SUM_TIMER_WAIT/1000000000000,1)  AS total_s,
+           ROUND(AVG_TIMER_WAIT/1000000000000,3)  AS avg_s,
+           ROUND(MAX_TIMER_WAIT/1000000000000,3)  AS max_s,
+           SUM_ROWS_EXAMINED AS rows_examined,
+           LEFT(DIGEST_TEXT, 200) AS query_text
+    FROM performance_schema.events_statements_summary_by_digest
+    WHERE SCHEMA_NAME IS NOT NULL
+    ORDER BY SUM_TIMER_WAIT DESC
+    LIMIT 30;
+
+
+    # 查长事务
+    SELECT trx_id, trx_state, TIMESTAMPDIFF(SECOND, trx_started, NOW()) AS age_sec,
+           trx_rows_locked, trx_rows_modified, trx_isolation_level,
+           trx_mysql_thread_id, LEFT(trx_query, 160) AS trx_query
+    FROM information_schema.innodb_trx
+    ORDER BY trx_rows_locked DESC LIMIT 10;
+
+    # 查 I/O 等待分布
+    SELECT EVENT_NAME, COUNT_STAR AS n,
+           ROUND(SUM_TIMER_WAIT/1000000000000,1) AS total_wait_s,
+           ROUND(AVG_TIMER_WAIT/1000000,3)       AS avg_us
+    FROM performance_schema.events_waits_summary_global_by_event_name
+    WHERE SUM_TIMER_WAIT > 0
+    ORDER BY SUM_TIMER_WAIT DESC LIMIT 15;
+
+logrotate 配置 nginx 日志
+
+    vim /etc/logrotate.d/nginx
+
+    /var/log/nginx/*.log {
+        daily
+        dateext
+        dateformat -%Y%m%d
+        rotate 30
+        missingok
+        notifempty
+        compress
+        delaycompress
+        sharedscripts
+
+        postrotate
+            if [ -f /run/nginx.pid ]; then
+                kill -USR1 $(cat /run/nginx.pid)
+            fi
+        endscript
+    }
+
+    logrotate -d /etc/logrotate.d/nginx
+    logrotate -f /etc/logrotate.d/nginx
+
+解密加密文件夹
+
+    gocryptfs -i 10m ~/secret.encrypted ~/secret.mount
