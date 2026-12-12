@@ -1,0 +1,58 @@
+{
+  "_说明": "判断规则阈值配置。复制本文件为 spx_snapshot_rules.json，放在脚本同目录或 --data-dir 目录下即生效；只写要改的键即可，其余沿用脚本内置默认值。删除该文件即回到内置默认值。",
+  "_阈值含义": {
+    "vix_abs_high": "VIX 绝对水平高于此值视为波动率偏贵（买方成本高、卖方权利金厚）",
+    "vix_abs_low": "VIX 绝对水平低于此值视为没有波动率收益可收",
+    "vix_pct252_high": "VIX 一年分位高于此值视为波动率处于历史偏贵区间",
+    "vix_pct252_extreme": "VIX 一年分位高于此值视为极贵，卖方需警惕波动率快速回落（vega 风险）",
+    "vix_pct252_low": "VIX 一年分位低于此值视为买方成本便宜",
+    "rv21_vix_pct_high": "RV21/VIX 比值分位高于此值视为隐含波动相对已实现偏贵（利多卖方、利空买方）",
+    "rv21_vix_pct_low": "RV21/VIX 比值分位低于此值视为隐含波动相对已实现偏便宜（利多买方）",
+    "term_slope_min": "3M-9D 期限斜率（波动率点）大于此值才认定为有陡度的 contango",
+    "gex_negative_usd_M": "全到期 GEX（百万美元）低于此值判定为净负 gamma",
+    "ma200_dev_down_pct": "指数相对 MA200 偏离低于此值视为下行趋势",
+    "ma200_dev_up_pct": "指数相对 MA200 偏离高于此值视为上行趋势",
+    "rv_short_long_ratio": "RV21/RV252 高于此值视为短期实现波动显著高于年度常态"
+  },
+  "_可用规则编号（写进 disabled_rules 可关闭某条）": [
+    "S_gex",
+    "S_rvpremium",
+    "S_vixlevel",
+    "S_vixextreme",
+    "S_vixabs",
+    "S_term",
+    "S_trend",
+    "S_rvshort",
+    "B_rvpremium",
+    "B_vixlevel",
+    "B_vixabs",
+    "B_term",
+    "B_trend",
+    "X_gex_backwardation"
+  ],
+  "thresholds": {
+    "vix_abs_high": 20,
+    "vix_abs_low": 15,
+    "vix_pct252_high": 80,
+    "vix_pct252_extreme": 90,
+    "vix_pct252_low": 30,
+    "rv21_vix_pct_high": 80,
+    "rv21_vix_pct_low": 30,
+    "term_slope_min": 0.5,
+    "gex_negative_usd_M": -5000,
+    "ma200_dev_down_pct": -2,
+    "ma200_dev_up_pct": 2,
+    "rv_short_long_ratio": 1.3
+  },
+  "disabled_rules": [],
+  "_分级口径说明": {
+    "ev_a": "A级门槛：EV@参考σ ≥ 此值（点/张）",
+    "dens_err_a": "A级门槛：隐含分布拟合残差 ≤ 此值；超过则降级为 B",
+    "dens_err_max": "超过此值的结构标记为不可执行（executable=false）"
+  },
+  "grading": {
+    "ev_a": 1.5,
+    "dens_err_a": 5,
+    "dens_err_max": 10
+  }
+}
