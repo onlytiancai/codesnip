@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高中化学总复习 · 高中数理化总复习</title>
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-subject="hchemistry">
+<header class="topbar"><div class="bar-inner">
+  <a class="home" href="index.html">‹ 首页</a>
+  <h1>高中化学总复习</h1>
+  <div class="progress-track"><div class="progress-fill"></div></div>
+  <div class="progress-text"><span class="n">正在统计…</span><button type="button" data-reset>重置本学科</button></div>
+</div></header>
+<main class="wrap">
+<p class="lead">按人教版（2019）必修第一、二册与选择性必修第一、二、三册整理，化学方程式和离子方程式用 mhchem 排版。每条知识点前的圆圈可勾选「已掌握」，记录保存在本机浏览器里。</p>
+<details class="toc" open><summary>目录（共 14 章 + 附录）</summary><ol>
+  <li><a href="#hchemistry-01"><span class="n">01</span>物质的分类与基本概念</a></li>
+  <li><a href="#hchemistry-02"><span class="n">02</span>钠及其化合物</a></li>
+  <li><a href="#hchemistry-03"><span class="n">03</span>氯及其化合物</a></li>
+  <li><a href="#hchemistry-04"><span class="n">04</span>硫及其化合物</a></li>
+  <li><a href="#hchemistry-05"><span class="n">05</span>氮及其化合物</a></li>
+  <li><a href="#hchemistry-06"><span class="n">06</span>物质的量</a></li>
+  <li><a href="#hchemistry-07"><span class="n">07</span>原子结构与元素周期律</a></li>
+  <li><a href="#hchemistry-08"><span class="n">08</span>化学键与分子结构</a></li>
+  <li><a href="#hchemistry-09"><span class="n">09</span>化学反应与能量</a></li>
+  <li><a href="#hchemistry-10"><span class="n">10</span>化学反应速率与化学平衡</a></li>
+  <li><a href="#hchemistry-11"><span class="n">11</span>水溶液中的离子平衡</a></li>
+  <li><a href="#hchemistry-12"><span class="n">12</span>电化学</a></li>
+  <li><a href="#hchemistry-13"><span class="n">13</span>晶体结构与性质</a></li>
+  <li><a href="#hchemistry-14"><span class="n">14</span>有机化学基础</a></li>
+  <li><a href="#hchemistry-15"><span class="n">附</span>必背方程式与速记</a></li>
+</ol></details>
+
+<section class="chapter" id="hchemistry-01">
+<h2><span class="num">01</span>物质的分类与基本概念</h2>
+<p class="framework">分散系与胶体 → 电解质与电离 → 离子反应 → 氧化还原反应。离子方程式和电子转移分析是贯穿高中化学的工具。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>物质的分类</b><span class="d">：混合物 / 纯净物（单质、化合物）；化合物按组成分为酸、碱、盐、氧化物；按性质分为电解质、非电解质。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分散系</b><span class="d">：分散质分散在分散剂中；按分散质粒子直径分：溶液（&lt;1 nm）、胶体（1～100 nm）、浊液（&gt;100 nm）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>胶体的性质</b><span class="d">：丁达尔效应（区分胶体与溶液）；电泳；聚沉（加电解质、加热）；渗析（净化胶体）；胶体粒子能透过滤纸、不能透过半透膜。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电解质与非电解质</b><span class="d">：水溶液中或熔融状态下能导电的化合物是电解质（酸、碱、盐、活泼金属氧化物、水）；不能导电的是非电解质（蔗糖、酒精、CO₂、SO₂、NH₃）；单质和混合物既不是电解质也不是非电解质。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>强电解质与弱电解质</b><span class="d">：强电解质完全电离（强酸、强碱、绝大多数盐）；弱电解质部分电离（弱酸、弱碱、水）；电解质溶液的导电能力取决于离子浓度和离子电荷，与强弱无直接关系。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电离方程式</b><span class="d">：强电解质用“=”，如 \(\ce{Na2SO4 = 2Na+ + SO4^2-}\)；弱电解质用“⇌”，如 \(\ce{CH3COOH <=> CH3COO- + H+}\)；多元弱酸分步电离。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>离子反应</b><span class="d">：有离子参加或生成的反应；离子反应发生的条件：生成沉淀、放出气体、生成水（或弱电解质）、发生氧化还原反应。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>离子方程式</b><span class="d">：用实际参加反应的离子符号表示反应；书写步骤：写—拆（易溶强电解质拆成离子）—删（删去两边相同的）—查（质量守恒、电荷守恒）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>应写成化学式的物质</b><span class="d">：单质、氧化物、气体（CO₂、SO₂、NH₃）、沉淀、弱电解质（弱酸、弱碱、水）、难溶盐；微溶物（Ca(OH)₂、CaSO₄）作反应物时澄清写离子，浑浊写化学式。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>离子共存</b><span class="d">：能反应的离子不能大量共存：生成沉淀、气体、弱电解质、发生氧化还原（Fe³⁺ 与 I⁻、S²⁻）、双水解（Al³⁺ 与 AlO₂⁻、Fe³⁺ 与 HCO₃⁻）、络合（Fe³⁺ 与 SCN⁻）；注意隐含条件（颜色、酸碱性）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧化还原反应</b><span class="d">：有电子转移（化合价升降）的反应；氧化反应（失电子、化合价升高）与还原反应（得电子、化合价降低）同时发生。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧化剂与还原剂</b><span class="d">：氧化剂得电子被还原，发生还原反应，对应还原产物；还原剂失电子被氧化，对应氧化产物；氧化性：氧化剂 &gt; 氧化产物。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电子转移的表示</b><span class="d">：双线桥法（同一元素从反应物到生成物）；单线桥法（从还原剂到氧化剂）；守恒规律：失电子总数 = 得电子总数 = 化合价升高总数 = 降低总数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见的氧化剂与还原剂</b><span class="d">：氧化剂：O₂、Cl₂、浓硫酸、HNO₃、KMnO₄、Fe³⁺；还原剂：活泼金属、H₂、C、CO、Fe²⁺、I⁻、S²⁻、SO₂；中间价态（Fe²⁺、SO₂、H₂O₂、Cl₂）既有氧化性又有还原性。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧化性、还原性强弱的判断</b><span class="d">：金属活动性顺序、非金属活动性顺序、反应方向（强制弱）、氧化还原反应方程式、浓度、温度；不能根据失电子多少判断。</span></div></li>
+</ul>
+<h3>示例</h3>
+<div class="formula">$$\ce{Ba(OH)2 + H2SO4 -> BaSO4 v + 2H2O}\quad\Longrightarrow\quad \ce{Ba^2+ + 2OH- + 2H+ + SO4^2- -> BaSO4 v + 2H2O}$$</div>
+<div class="formula">$$\ce{2FeCl3 + Fe -> 3FeCl2}\quad\Longrightarrow\quad \ce{2Fe^3+ + Fe -> 3Fe^2+}\qquad \ce{MnO2 + 4HCl(浓) ->[\Delta] MnCl2 + Cl2 ^ + 2H2O}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>CO₂、SO₂、NH₃ 溶于水能导电，但它们本身是非电解质（导电的是生成的 H₂CO₃、H₂SO₃、NH₃·H₂O）。</li>
+<li>强弱电解质与溶解性无关：BaSO₄ 难溶但是强电解质，醋酸易溶但是弱电解质。</li>
+<li>离子方程式必须电荷守恒，如 \(\ce{Fe^2+ + Cl2 -> Fe^3+ + 2Cl-}\) 未配平电荷。</li>
+<li>浓硫酸、浓盐酸与固体反应（如 MnO₂ + 浓盐酸）时，浓酸写化学式；稀酸拆成离子。</li>
+<li>“失电子多”不等于“还原性强”，还原性强弱只看失电子的难易。</li>
+<li>同种元素不同价态间反应（归中）只可能生成中间价态，不可能价态交叉。</li>
+</ul></div>
+<details class="example"><summary>下列离子在强酸性溶液中能大量共存的是：A. Na⁺、K⁺、CO₃²⁻、Cl⁻ B. Mg²⁺、Al³⁺、NO₃⁻、Cl⁻ C. Fe²⁺、K⁺、MnO₄⁻、SO₄²⁻ D. NH₄⁺、Na⁺、AlO₂⁻、NO₃⁻</summary>
+<div class="sol">B。A 中 CO₃²⁻ 与 H⁺ 反应；C 中 MnO₄⁻（酸性）氧化 Fe²⁺；D 中 AlO₂⁻ 与 H⁺ 反应（也发生双水解）。</div>
+</details>
+<details class="example"><summary>写出 NaHSO₄ 与 NaHCO₃ 溶液混合的离子方程式；写出 NaHSO₄ 与 Ba(OH)₂ 溶液混合（Ba(OH)₂ 过量）的离子方程式</summary>
+<div class="sol">前者：\(\ce{H+ + HCO3- -> H2O + CO2 ^}\)。后者（Ba(OH)₂ 过量，SO₄²⁻ 全沉淀）：\(\ce{Ba^2+ + OH- + H+ + SO4^2- -> BaSO4 v + H2O}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-02">
+<h2><span class="num">02</span>钠及其化合物</h2>
+<p class="framework">钠 → 氧化钠与过氧化钠 → 碳酸钠与碳酸氢钠 → 焰色试验。Na₂O₂ 与 NaHCO₃ 是高考常考物质。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>钠的物理性质</b><span class="d">：银白色、质软、密度比水小比煤油大、熔点低、导电导热；保存在煤油中。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>钠与氧气</b><span class="d">：常温生成白色 Na₂O；加热或点燃生成淡黄色 Na₂O₂，火焰呈黄色。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>钠与水</b><span class="d">：浮、熔、游、响、红（加酚酞）；反应剧烈，生成 NaOH 和 H₂；钠与盐酸、熔融钠与 TiCl₄（冶炼钛）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>钠与盐溶液</b><span class="d">：先与水反应，生成的 NaOH 再与盐反应；不能从盐溶液中置换出金属。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧化钠</b><span class="d">：白色固体，碱性氧化物，与水反应生成 NaOH，与酸反应生成盐和水。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>过氧化钠</b><span class="d">：淡黄色固体，过氧离子 O₂²⁻，不是碱性氧化物；与水反应生成 NaOH 和 O₂，与 CO₂ 反应生成 Na₂CO₃ 和 O₂；是强氧化剂，可漂白；用作供氧剂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>碳酸钠</b><span class="d">：Na₂CO₃，纯碱、苏打，白色粉末，易溶于水，水溶液显碱性；与盐酸反应分两步（先 NaHCO₃）；与石灰水、CaCl₂ 溶液反应生成沉淀。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>碳酸氢钠</b><span class="d">：NaHCO₃，小苏打，细小白色晶体，溶解度小于 Na₂CO₃；受热分解；与酸反应比 Na₂CO₃ 更剧烈；治疗胃酸过多、发酵粉。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>Na₂CO₃ 与 NaHCO₃ 的鉴别</b><span class="d">：加稀盐酸，NaHCO₃ 立即产生气泡；加热，NaHCO₃ 分解产生使石灰水变浑浊的气体；加 BaCl₂ 或 CaCl₂ 溶液，Na₂CO₃ 产生沉淀（不能加澄清石灰水，两者都产生沉淀）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>Na₂CO₃ 与 NaHCO₃ 的相互转化</b><span class="d">：Na₂CO₃ → NaHCO₃：通入 CO₂；NaHCO₃ → Na₂CO₃：加热或加 NaOH。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>焰色试验</b><span class="d">：金属元素的焰色：钠黄色、钾紫色（透过蓝色钴玻璃）、钙砖红色、锶洋红、铜绿色、锂紫红；是物理变化；铂丝用盐酸清洗并灼烧。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>侯氏制碱法</b><span class="d">：向饱和氨盐水中通 CO₂ 生成 NaHCO₃，加热分解得 Na₂CO₃；副产品 NH₄Cl。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{4Na + O2 = 2Na2O}\qquad \ce{2Na + O2 ->[点燃] Na2O2}\qquad \ce{2Na + 2H2O -> 2NaOH + H2 ^}$$</div>
+<div class="formula">$$\ce{2Na2O2 + 2H2O -> 4NaOH + O2 ^}\qquad \ce{2Na2O2 + 2CO2 -> 2Na2CO3 + O2}\qquad \ce{Na2O + H2O -> 2NaOH}$$</div>
+<div class="formula">$$\ce{Na2CO3 + CO2 + H2O -> 2NaHCO3}\qquad \ce{2NaHCO3 ->[\Delta] Na2CO3 + H2O + CO2 ^}\qquad \ce{NaHCO3 + NaOH -> Na2CO3 + H2O}$$</div>
+<div class="formula">$$\ce{Na2CO3 + 2HCl -> 2NaCl + H2O + CO2 ^}\qquad \ce{NaHCO3 + HCl -> NaCl + H2O + CO2 ^}\qquad \ce{Na2CO3 + CaCl2 -> CaCO3 v + 2NaCl}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>Na₂O₂ 不是碱性氧化物（不属于氧化物类别中的碱性氧化物，是过氧化物）。</li>
+<li>Na₂O₂ 与水、CO₂ 反应既是氧化剂又是还原剂（−1 价氧歧化）。</li>
+<li>钠与 CuSO₄ 溶液反应不能置换出 Cu，得到 Cu(OH)₂ 沉淀和 H₂。</li>
+<li>钠着火不能用水、泡沫灭火器扑灭，应用干沙。</li>
+<li>焰色试验是物理变化，不是化学变化。</li>
+<li>Na₂CO₃ 溶液与盐酸反应逐滴加入时现象不同，滴加顺序不同现象不同。</li>
+</ul></div>
+<details class="example"><summary>将 7.8 g Na₂O₂ 投入足量水中，求生成气体在标准状况下的体积</summary>
+<div class="sol">\(n(\ce{Na2O2})=7.8/78=0.1\ \text{mol}\)，由方程式生成 \(\ce{O2}\) 0.05 mol，体积 1.12 L。</div>
+</details>
+<details class="example"><summary>如何鉴别 Na₂CO₃ 和 NaHCO₃ 两种白色固体？</summary>
+<div class="sol">取少量分别加热，将气体通入澄清石灰水，变浑浊的是 NaHCO₃；或分别加入等浓度稀盐酸，立即冒气泡的是 NaHCO₃。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-03">
+<h2><span class="num">03</span>氯及其化合物</h2>
+<p class="framework">氯气的性质与实验室制法 → 次氯酸与漂白粉 → 氯离子检验。氯水成分的多样性是重点。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氯气的物理性质</b><span class="d">：黄绿色、有刺激性气味的有毒气体，密度比空气大，能溶于水（1:2），易液化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氯气与金属</b><span class="d">：与 Na（剧烈、白烟）、Fe（棕褐色烟，FeCl₃）、Cu（棕黄色烟）反应，变价金属被氧化到高价；与变价金属不生成低价氯化物。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氯气与氢气</b><span class="d">：光照或点燃爆炸化合，苍白火焰，白雾（HCl 遇水蒸气）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氯气与水</b><span class="d">：\(\ce{Cl2 + H2O <=> HCl + HClO}\)，可逆；氯水中含 H₂O、Cl₂、HClO、H⁺、Cl⁻、ClO⁻、OH⁻ 七种微粒。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氯水的性质</b><span class="d">：酸性（H⁺）、漂白性（HClO）、氧化性（Cl₂、HClO）；HClO 是弱酸、强氧化剂、不稳定见光分解；氯水应保存在棕色瓶中。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氯气与碱</b><span class="d">：与 NaOH 反应生成 NaCl、NaClO（用于吸收尾气）；与石灰乳反应制漂白粉。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>漂白粉</b><span class="d">：主要成分 Ca(ClO)₂ 和 CaCl₂，有效成分 Ca(ClO)₂；有效氯；在空气中失效：\(\ce{Ca(ClO)2 + CO2 + H2O -> CaCO3 + 2HClO}\)，HClO 分解。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>实验室制氯气</b><span class="d">：\(\ce{MnO2 + 4HCl(浓) ->[\Delta] MnCl2 + Cl2 ^ + 2H2O}\)；装置：固液加热型；饱和食盐水除 HCl，浓硫酸干燥，向上排空气法收集，NaOH 溶液吸收尾气。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>其他制法</b><span class="d">：\(\ce{2KMnO4 + 16HCl -> 2KCl + 2MnCl2 + 5Cl2 ^ + 8H2O}\)（不需加热）；\(\ce{Ca(ClO)2 + 4HCl(浓) -> CaCl2 + 2Cl2 ^ + 2H2O}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氯离子的检验</b><span class="d">：先加稀硝酸酸化，再加 AgNO₃ 溶液，产生白色沉淀说明含 Cl⁻；加硝酸是为了排除 CO₃²⁻、SO₃²⁻ 等的干扰。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>卤素性质递变</b><span class="d">：F₂ &gt; Cl₂ &gt; Br₂ &gt; I₂ 氧化性递减；单质颜色加深、熔沸点升高；AgX 颜色加深（白、浅黄、黄）；F₂ 与水剧烈反应放出 O₂。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{2Na + Cl2 ->[点燃] 2NaCl}\qquad \ce{2Fe + 3Cl2 ->[点燃] 2FeCl3}\qquad \ce{Cu + Cl2 ->[点燃] CuCl2}\qquad \ce{H2 + Cl2 ->[点燃] 2HCl}$$</div>
+<div class="formula">$$\ce{Cl2 + H2O <=> HCl + HClO}\qquad \ce{2HClO ->[光照] 2HCl + O2 ^}\qquad \ce{Cl2 + 2NaOH -> NaCl + NaClO + H2O}$$</div>
+<div class="formula">$$\ce{2Cl2 + 2Ca(OH)2 -> Ca(ClO)2 + CaCl2 + 2H2O}\qquad \ce{Cl2 + 2NaBr -> 2NaCl + Br2}\qquad \ce{Cl2 + 2KI -> 2KCl + I2}$$</div>
+<div class="formula">$$\ce{MnO2 + 4HCl(浓) ->[\Delta] MnCl2 + Cl2 ^ + 2H2O}\qquad \ce{Ag+ + Cl- -> AgCl v}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>氯水有漂白性是因为含 HClO，不是 Cl₂ 本身；干燥的 Cl₂ 不能漂白干燥的有色布条。</li>
+<li>实验室制氯气必须用浓盐酸，稀盐酸不反应；随反应进行盐酸变稀，反应停止。</li>
+<li>Fe 与 Cl₂ 反应生成 FeCl₃ 而不是 FeCl₂；Fe 与 S 反应生成 FeS（低价）。</li>
+<li>Cl⁻ 检验先加稀硝酸，不能先加 AgNO₃。</li>
+<li>用排饱和食盐水法收集 Cl₂ 比排空气法更纯，但不能用排水法（Cl₂ 溶于水）。</li>
+</ul></div>
+<details class="example"><summary>新制氯水中含有哪些微粒？哪些微粒能使湿润的有色布条褪色？</summary>
+<div class="sol">含 H₂O、Cl₂、HClO、H⁺、Cl⁻、ClO⁻、OH⁻（极少）；起漂白作用的是 HClO。</div>
+</details>
+<details class="example"><summary>用 MnO₂ 与浓盐酸制氯气，7.8 g MnO₂（M = 87）完全反应，消耗 HCl 多少摩尔？被氧化的 HCl 多少摩尔？</summary>
+<div class="sol">\(n(\ce{MnO2})=0.1\ \text{mol}\)，消耗 HCl 0.4 mol；其中 2 mol HCl 被氧化生成 1 mol Cl₂，被氧化的 HCl 为 0.2 mol。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-04">
+<h2><span class="num">04</span>硫及其化合物</h2>
+<p class="framework">硫单质 → 二氧化硫 → 三氧化硫 → 硫酸（浓硫酸特性）→ 硫酸根检验 → 不同价态含硫物质的转化。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>硫单质</b><span class="d">：淡黄色固体，不溶于水，微溶于酒精，易溶于 CS₂；存在于火山口附近。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>硫与变价金属</b><span class="d">：Fe + S → FeS（低价），Cu + S → Cu₂S；氧化性比 Cl₂ 弱，所以只能生成低价硫化物。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二氧化硫的物理性质</b><span class="d">：无色、有刺激性气味的有毒气体，密度比空气大，易溶于水（1:40）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>SO₂ 的还原性</b><span class="d">：与 O₂（催化、加热，可逆）；与卤水、KMnO₄ 溶液、氯水反应；使酸性 KMnO₄ 溶液褪色是还原性，不是漂白性。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>SO₂ 的氧化性</b><span class="d">：与 H₂S 反应生成 S。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>SO₂ 的漂白性</b><span class="d">：与有色物质化合生成不稳定的无色物质，加热恢复；可漂白品红；不能漂白酸碱指示剂；与 HClO、Na₂O₂、O₃ 的氧化性漂白本质不同。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>SO₂ 是酸性氧化物</b><span class="d">：与水反应生成 H₂SO₃（中强酸，弱电解质）；与碱反应生成亚硫酸盐或亚硫酸氢盐；使紫色石蕊变红。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>SO₂ 与 CO₂ 的鉴别</b><span class="d">：都能使澄清石灰水变浑浊；用品红（SO₂ 褪色）或酸性 KMnO₄（SO₂ 褪色）鉴别；不能用石灰水。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三氧化硫</b><span class="d">：SO₂ 催化氧化为 SO₃（可逆，放热）；SO₃ 熔点 16.6 ℃，与水剧烈反应生成 H₂SO₄。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>浓硫酸的特性</b><span class="d">：吸水性（干燥剂，不能干燥 NH₃、H₂S、HI）；脱水性（把有机物中的 H、O 按 2:1 脱去）；强氧化性（与 Cu、C 等反应，加热，生成 SO₂）；常温下使 Fe、Al 钝化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>浓硫酸与稀硫酸的区别</b><span class="d">：浓硫酸与 Cu 反应表现酸性和氧化性，稀硫酸不与 Cu 反应；浓硫酸与 Zn 反应主要放出 SO₂，稀硫酸放出 H₂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>硫酸根的检验</b><span class="d">：先加稀盐酸酸化（排除 CO₃²⁻、SO₃²⁻、Ag⁺ 干扰），再加 BaCl₂ 溶液，产生白色沉淀说明含 SO₄²⁻。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>硫的转化与酸雨</b><span class="d">：酸雨 pH &lt; 5.6；硫酸型酸雨：SO₂ → H₂SO₃ → H₂SO₄，或 SO₂ → SO₃ → H₂SO₄；防治：脱硫（石灰石—石膏法）、尾气处理。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{Fe + S ->[\Delta] FeS}\qquad \ce{S + O2 ->[点燃] SO2}\qquad \ce{SO2 + 2H2S -> 3S v + 2H2O}\qquad \ce{2SO2 + O2 <=>[催化剂][\Delta] 2SO3}$$</div>
+<div class="formula">$$\ce{SO2 + H2O <=> H2SO3}\qquad \ce{SO2 + 2NaOH -> Na2SO3 + H2O}\qquad \ce{SO2 + Ca(OH)2 -> CaSO3 v + H2O}$$</div>
+<div class="formula">$$\ce{SO2 + Cl2 + 2H2O -> H2SO4 + 2HCl}\qquad \ce{5SO2 + 2KMnO4 + 2H2O -> 2MnSO4 + K2SO4 + 2H2SO4}\qquad \ce{SO2 + Br2 + 2H2O -> H2SO4 + 2HBr}$$</div>
+<div class="formula">$$\ce{Cu + 2H2SO4(浓) ->[\Delta] CuSO4 + SO2 ^ + 2H2O}\qquad \ce{C + 2H2SO4(浓) ->[\Delta] CO2 ^ + 2SO2 ^ + 2H2O}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>SO₂ 使 KMnO₄、氯水、溴水褪色是还原性，使品红褪色是漂白性，两者不能混淆。</li>
+<li>SO₂ 和 CO₂ 都能使石灰水变浑浊，且沉淀都能溶于酸，鉴别用品红。</li>
+<li>浓硫酸有吸水性和脱水性，二者不同：吸水性吸收现成的水，脱水性把有机物中的氢氧按比例脱去。</li>
+<li>浓硫酸与铜反应需要加热，体现酸性和氧化性；稀硫酸与铜不反应。</li>
+<li>检验 SO₄²⁻ 时先加盐酸，不能用稀硝酸（会把 SO₃²⁻ 氧化为 SO₄²⁻）或 Ba(NO₃)₂ + 硝酸。</li>
+</ul></div>
+<details class="example"><summary>如何鉴别 SO₂ 和 CO₂ 两种无色气体？</summary>
+<div class="sol">将气体分别通入品红溶液，褪色的是 SO₂，不褪色的是 CO₂；也可用酸性 KMnO₄ 溶液。澄清石灰水不能鉴别。</div>
+</details>
+<details class="example"><summary>向 100 mL 18 mol/L 的浓硫酸中加入足量铜片并加热，充分反应后，被还原的硫酸的物质的量是多少？</summary>
+<div class="sol">浓硫酸随反应变稀后不再与 Cu 反应，所以被还原的硫酸小于 0.1 mol × 1 = 0.1 mol 的理论值；本题不能按浓硫酸全部反应计算（随反应变稀，反应停止）。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-05">
+<h2><span class="num">05</span>氮及其化合物</h2>
+<p class="framework">氮气 → 一氧化氮与二氧化氮 → 氨与铵盐 → 硝酸 → 氮的固定与循环。喷泉实验和硝酸的反应是常考点。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氮气</b><span class="d">：无色无味气体，难溶于水；分子中有 N≡N 三键，很稳定；与 O₂ 在放电或高温下生成 NO；氮的固定（自然、人工）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>一氧化氮</b><span class="d">：无色、不溶于水、有毒气体；不与水反应，与 O₂ 迅速反应生成 NO₂；收集只能用排水法。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二氧化氮</b><span class="d">：红棕色、有刺激性气味的有毒气体，易溶于水，与水反应生成硝酸和 NO；有氧化性；能使湿润的淀粉碘化钾试纸变蓝；收集用向上排空气法。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>NO₂ 与 N₂O₄</b><span class="d">：\(\ce{2NO2 <=> N2O4}\)，NO₂ 为红棕色，N₂O₄ 无色；降温有利于生成 N₂O₄。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氮氧化物对环境的影响</b><span class="d">：光化学烟雾、酸雨（硝酸型）；处理：用 NaOH 溶液吸收（\(\ce{NO + NO2 + 2NaOH -> 2NaNO2 + H2O}\)）、催化还原。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氨的物理性质</b><span class="d">：无色、有刺激性气味的气体，密度比空气小，极易溶于水（1:700），易液化（作制冷剂）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氨与水</b><span class="d">：\(\ce{NH3 + H2O <=> NH3·H2O <=> NH4+ + OH-}\)；氨水显碱性，溶质是 NH₃·H₂O；氨水是混合物。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>喷泉实验</b><span class="d">：氨气极易溶于水，烧瓶内压强急剧减小，形成喷泉；形成条件：气体极易溶于水（或与液体反应）且装置气密性好；NA 与 HCl 组合可形成双喷泉。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氨的催化氧化</b><span class="d">：\(\ce{4NH3 + 5O2 ->[催化剂][\Delta] 4NO + 6H2O}\)，是工业制硝酸的基础；氨在纯氧中燃烧生成 N₂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氨的实验室制法</b><span class="d">：加热 Ca(OH)₂ 与 NH₄Cl 固体混合物；固固加热装置；向下排空气法收集；用湿润的红色石蕊试纸验满；用碱石灰干燥（不能用浓硫酸、无水 CaCl₂）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>铵盐</b><span class="d">：易溶于水，受热易分解；与碱反应放出氨气（检验铵根：与 NaOH 共热，产生使湿润红色石蕊试纸变蓝的气体）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>硝酸的性质</b><span class="d">：强酸性、不稳定性（见光受热分解）、强氧化性；稀硝酸与金属反应不生成 H₂ 而生成 NO；浓硝酸生成 NO₂；常温下使 Fe、Al 钝化；与王水（浓硝酸:浓盐酸 = 1:3）溶解 Au、Pt。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>硝酸盐</b><span class="d">：受热分解（K、Ca、Na 生成亚硝酸盐和 O₂；Mg～Cu 生成氧化物、NO₂、O₂；Ag 以后生成金属、NO₂、O₂）。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{N2 + O2 ->[放电] 2NO}\qquad \ce{2NO + O2 -> 2NO2}\qquad \ce{3NO2 + H2O -> 2HNO3 + NO}\qquad \ce{2NO2 <=> N2O4}$$</div>
+<div class="formula">$$\ce{NH3 + H2O <=> NH3·H2O}\qquad \ce{NH3·H2O ->[\Delta] NH3 ^ + H2O}\qquad \ce{NH3 + HCl -> NH4Cl}\qquad \ce{4NH3 + 5O2 ->[催化剂][\Delta] 4NO + 6H2O}$$</div>
+<div class="formula">$$\ce{2NH4Cl + Ca(OH)2 ->[\Delta] CaCl2 + 2NH3 ^ + 2H2O}\qquad \ce{NH4Cl ->[\Delta] NH3 ^ + HCl ^}\qquad \ce{NH4HCO3 ->[\Delta] NH3 ^ + H2O + CO2 ^}$$</div>
+<div class="formula">$$\ce{4HNO3 ->[光照][\Delta] 4NO2 ^ + O2 ^ + 2H2O}\qquad \ce{Cu + 4HNO3(浓) -> Cu(NO3)2 + 2NO2 ^ + 2H2O}\qquad \ce{3Cu + 8HNO3(稀) -> 3Cu(NO3)2 + 2NO ^ + 4H2O}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>NO 与 NO₂ 的收集方法：NO 用排水法，NO₂ 用向上排空气法；都不能用排空气法/排水法混用。</li>
+<li>氨水中的溶质是 NH₃·H₂O，不是 NH₄OH；氨水是混合物。</li>
+<li>干燥氨气不能用浓硫酸、无水氯化钙（与 NH₃ 反应），用碱石灰。</li>
+<li>稀硝酸与金属反应不生成 H₂；硝酸越稀，还原产物价态越低。</li>
+<li>NO₂ 不是酸性氧化物（与水反应生成两种酸且发生氧化还原）；N₂O₅ 才是硝酸的酸酐。</li>
+<li>“钠与硫酸铜溶液反应”、“氨气与酸”等容易写错，注意反应顺序和产物。</li>
+</ul></div>
+<details class="example"><summary>将充满 NO 的试管倒立于水中，通入 O₂，试管内充满水，求通入 O₂ 与原 NO 的体积比</summary>
+<div class="sol">总反应 \(\ce{4NO + 3O2 + 2H2O -> 4HNO3}\)，V(O₂):V(NO) = 3:4。</div>
+</details>
+<details class="example"><summary>如何检验某白色晶体是铵盐？</summary>
+<div class="sol">取少量晶体与 NaOH 固体混合研磨或加热，产生刺激性气味气体，使湿润的红色石蕊试纸变蓝，说明含 NH₄⁺。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-06">
+<h2><span class="num">06</span>物质的量</h2>
+<p class="framework">物质的量 → 阿伏加德罗常数 → 摩尔质量 → 气体摩尔体积 → 物质的量浓度。计算的核心是以 n 为桥梁。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>物质的量 n</b><span class="d">：表示含有一定数目粒子的集合体，单位摩尔（mol）；只能用于微观粒子（分子、原子、离子、电子、质子等）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>阿伏加德罗常数 N<sub>A</sub></b><span class="d">：1 mol 粒子所含粒子数，约 6.02×10²³ mol⁻¹；\(n=\dfrac{N}{N_A}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>摩尔质量 M</b><span class="d">：单位物质的量的物质所具有的质量，g/mol，数值上等于相对分子（原子）质量；\(n=\dfrac{m}{M}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>气体摩尔体积 V<sub>m</sub></b><span class="d">：单位物质的量的气体所占体积；标准状况（0 ℃、101 kPa）下约 22.4 L/mol；\(n=\dfrac{V}{V_m}\)；只适用于气体，标准状况下的 H₂O、SO₃、酒精等不是气体。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>阿伏加德罗定律</b><span class="d">：同温同压下，相同体积的任何气体含有相同数目的分子；推论：同温同压下，体积比 = 物质的量之比；同温同体积下，压强比 = 物质的量之比；同温同压下，密度比 = 摩尔质量之比。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>物质的量浓度 c<sub>B</sub></b><span class="d">：单位体积溶液中所含溶质 B 的物质的量，\(c_B=\dfrac{n_B}{V}\)，单位 mol/L；V 是溶液的体积，不是溶剂的体积。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>溶液稀释定律</b><span class="d">：稀释前后溶质的物质的量不变，\(c_{浓}V_{浓}=c_{稀}V_{稀}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>配制一定物质的量浓度的溶液</b><span class="d">：步骤：计算 → 称量（量取）→ 溶解冷却 → 转移 → 洗涤 → 定容 → 摇匀；仪器：容量瓶（需检漏）、天平、玻璃棒、烧杯、胶头滴管。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>配制误差分析</b><span class="d">：n 或 V 的偏差决定 c 偏高还是偏低；如未洗涤烧杯（偏低）、定容仰视（偏低）、俯视（偏高）、未冷却就转移（偏高）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>N<sub>A</sub> 的正误判断</b><span class="d">：注意：物质状态（水在标况下是液体）、气体所处条件、可逆反应（弱电解质、可逆反应不能进行到底）、电子转移数目、特殊物质（Na₂O₂、NaHSO₄ 等）。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$n=\frac{N}{N_A}=\frac{m}{M}=\frac{V}{V_m}=c_BV_{溶液}\qquad \rho=\frac{m}{V},\quad M=\rho V_m\ \text{（气体）}$$</div>
+<div class="formula">$$\omega=\frac{nM}{\rho V}\times100\%,\qquad c=\frac{1000\rho\omega}{M}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>标准状况下 22.4 L/mol 只适用于气体，标况下 H₂O、SO₃、HF、乙醇、苯等不是气体。</li>
+<li>物质的量浓度中体积是溶液体积，不是溶剂体积，也不是溶质体积。</li>
+<li>同一溶液中取出任意体积，浓度相同，但所含溶质的物质的量不同。</li>
+<li>容量瓶不能溶解、不能加热、不能长期存放溶液，只能定容。</li>
+<li>N<sub>A</sub> 判断题中注意“稀溶液”“浓溶液”“可逆反应”等陷阱。</li>
+</ul></div>
+<details class="example"><summary>标准状况下 11.2 L CO₂ 的物质的量、质量、分子数各是多少？</summary>
+<div class="sol">\(n=11.2/22.4=0.5\ \text{mol}\)；\(m=0.5\times44=22\ \text{g}\)；\(N=0.5\times6.02\times10^{23}=3.01\times10^{23}\)。</div>
+</details>
+<details class="example"><summary>配制 500 mL 1 mol/L 的 NaCl 溶液，需要 NaCl 多少克？</summary>
+<div class="sol">\(n=0.5\times1=0.5\ \text{mol}\)，\(m=0.5\times58.5=29.25\ \text{g}\)，用 500 mL 容量瓶配制。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-07">
+<h2><span class="num">07</span>原子结构与元素周期律</h2>
+<p class="framework">能层与能级 → 元素周期表结构 → 原子半径、电离能、电负性、金属性非金属性的递变 → 位—构—性推断。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>能层与能级</b><span class="d">：能层（电子层）K、L、M、N…；能级 s、p、d、f；能层 n 的能级数为 n；s 最多 2 个、p 最多 6 个、d 最多 10 个、f 最多 14 个电子。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>构造原理与电子排布式</b><span class="d">：填充顺序 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d…；如 Fe：1s²2s²2p⁶3s²3p⁶3d⁶4s²；简化为 [Ar]3d⁶4s²；注意 Cr（3d⁵4s¹）、Cu（3d¹⁰4s¹）半满、全满的特例。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>泡利原理与洪特规则</b><span class="d">：每个轨道最多容纳 2 个自旋相反的电子；电子在等能量轨道上优先单独占据、自旋相同。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>元素周期表结构</b><span class="d">：7 个周期（三短四长）、16 个族（7 主族、7 副族、1 个第Ⅷ族、1 个 0 族）；周期数 = 电子层数；主族序数 = 最外层电子数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>区的划分</b><span class="d">：s 区（ⅠA、ⅡA）、p 区（ⅢA～ⅦA、0）、d 区（ⅢB～Ⅷ）、ds 区（ⅠB、ⅡB）、f 区（镧系、锕系）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>原子半径</b><span class="d">：同周期主族元素从左到右半径逐渐减小；同主族从上到下逐渐增大；半径越大，核对最外层电子吸引越弱。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电离能</b><span class="d">：第一电离能：气态中性原子失去一个电子所需能量；同周期总体增大，但ⅡA、ⅤA 出现反常（Be &gt; B，N &gt; O）；同主族从上到下减小；第一电离能越小金属性越强。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电负性</b><span class="d">：衡量原子吸引电子的能力，氟为 4.0；同周期从左到右增大，同主族从上到下减小；电负性差大形成离子键，差小形成共价键。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属性与非金属性递变</b><span class="d">：同周期从左到右金属性减弱、非金属性增强；同主族从上到下金属性增强、非金属性减弱；最强非金属 F，最强金属 Cs（Fr 放射性）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属性强弱的判断</b><span class="d">：与水（酸）反应的剧烈程度；最高价氧化物对应水化物的碱性强弱；金属间的置换；电离能大小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>非金属性强弱的判断</b><span class="d">：与 H₂ 化合的难易及气态氢化物稳定性；最高价含氧酸的酸性；非金属间的置换；电负性。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>对角线规则</b><span class="d">：Li 与 Mg、Be 与 Al、B 与 Si 性质相似。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>元素推断的常见线索</b><span class="d">：原子半径最大/最小、最外层电子数、地壳中含量（O、Si、Al、Fe）、形成化合物种类最多的元素（C）、短周期最高价与最低价关系（最高价 + |最低价| = 8 为ⅣA～ⅦA；等于 4 为ⅣA）。</span></div></li>
+</ul>
+<h3>规律</h3>
+<div class="formula">$$\text{最高正价}+|\text{最低负价}|=8\ (\text{ⅣA}\sim\text{ⅦA}),\qquad \text{主族序数}=\text{最外层电子数},\quad \text{周期数}=\text{电子层数}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>第一电离能同周期并非单调递增，N &gt; O、Be &gt; B、Mg &gt; Al、P &gt; S。</li>
+<li>失电子难易与失电子多少无关；金属性强弱看失电子难易。</li>
+<li>氢化物稳定性与非金属性一致，但氢化物的沸点与分子间作用力（氢键）有关，如 H₂O 沸点最高。</li>
+<li>同周期主族元素原子半径从左到右减小，但稀有气体半径测量方式不同，通常不比较。</li>
+<li>元素周期表中第 4 周期开始出现副族元素，主族元素最外层电子数才是族序数。</li>
+</ul></div>
+<details class="example"><summary>短周期元素 X、Y，X 原子半径最大，Y 的最高正价与最低负价绝对值相等，推断 X、Y</summary>
+<div class="sol">短周期（前三周期）中原子半径最大的是 Na；最高正价与最低负价绝对值相等的是ⅣA 族，短周期为 C 或 Si。结合其他条件确定 Y。</div>
+</details>
+<details class="example"><summary>比较下列元素第一电离能大小：Na、Mg、Al、Si、P、S、Cl</summary>
+<div class="sol">总体递增：Na &lt; Mg &gt; Al &lt; Si &lt; P &gt; S &lt; Cl，即 Na &lt; Al &lt; Mg &lt; Si &lt; S &lt; P &lt; Cl。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-08">
+<h2><span class="num">08</span>化学键与分子结构</h2>
+<p class="framework">离子键 → 共价键（σ、π，极性、非极性）→ 键参数 → 分子的立体构型与杂化轨道 → 分子极性 → 分子间作用力与氢键。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>离子键</b><span class="d">：阴、阳离子间的静电作用；活泼金属与活泼非金属之间；离子化合物：大多数盐、强碱、活泼金属氧化物；熔沸点较高，固态不导电、熔融或溶于水导电。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>共价键</b><span class="d">：原子间通过共用电子对形成的相互作用；非金属元素之间（除铵盐）；共价键有方向性和饱和性。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>σ 键与 π 键</b><span class="d">：σ 键“头碰头”，可单独存在；π 键“肩并肩”，不能单独存在；单键为 σ 键，双键为 σ + π，三键为 σ + 2π。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>极性键与非极性键</b><span class="d">：不同元素原子间为极性键（H—Cl），同种元素原子间为非极性键（H—H、Cl—Cl）；共价键的极性与键合元素电负性差有关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>键参数</b><span class="d">：键能（越大越稳定）、键长（越短越稳定）、键角（决定分子构型）；键长越短键能越大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>共价化合物</b><span class="d">：只含共价键的化合物；熔沸点较低，液态和固态不导电（部分溶于水导电，如 HCl）；不含离子键，但可能含极性键或非极性键。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分子的立体构型</b><span class="d">：价层电子对互斥理论：中心原子价层电子对数 = σ 键电子对数 + 孤电子对数；2 对直线形（180°）、3 对平面三角形（120°）、4 对四面体（109°28′）；有孤对电子时构型变化（三角锥形、V 形）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>杂化轨道理论</b><span class="d">：sp 杂化（直线形，CO₂、BeCl₂）、sp²（平面三角形，BF₃、SO₃）、sp³（四面体，CH₄、NH₃、H₂O）；NH₃ 为三角锥形，H₂O 为 V 形，因孤对电子排斥。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等电子体</b><span class="d">：原子总数相同、价电子总数相同的微粒，具有相似的立体构型和键合特征；如 CO₂ 与 SCN⁻、N₂O；CH₄ 与 NH₄⁺。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分子的极性</b><span class="d">：键的极性向量和为零则为非极性分子；双原子分子：同种元素非极性，不同元素极性；多原子分子看构型是否对称（CO₂、BF₃、CH₄、CCl₄ 非极性；H₂O、NH₃、CH₃Cl 极性）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>相似相溶原理</b><span class="d">：极性分子易溶于极性溶剂，非极性分子易溶于非极性溶剂；I₂ 易溶于 CCl₄，不易溶于水；NH₃ 极易溶于水。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>范德华力</b><span class="d">：分子间作用力，比化学键弱得多；影响分子晶体的熔沸点、溶解度；组成结构相似时，相对分子质量越大范德华力越大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氢键</b><span class="d">：X—H…Y（X、Y 为 N、O、F），比范德华力强，比化学键弱；有方向性和饱和性；使 H₂O、HF、NH₃ 熔沸点反常高；水结冰膨胀、DNA 双螺旋、对羟基苯甲醛沸点高于邻位。</span></div></li>
+</ul>
+<div class="callout note"><div class="h">常见分子构型</div>直线形：CO₂、CS₂、BeCl₂、C₂H₂；平面三角形：BF₃、SO₃、CH₂O；三角锥形：NH₃、PH₃；V 形：H₂O、H₂S、SO₂；正四面体：CH₄、CCl₄、SiF₄；三角双锥：PCl₅；八面体：SF₆。</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>含离子键的化合物一定是离子化合物，含共价键的不一定是共价化合物（NaOH、NH₄Cl）。</li>
+<li>非极性分子可以含极性键（CO₂、CH₄），极性分子一定含极性键。</li>
+<li>氢键不是化学键，属于分子间作用力；氢键影响物理性质，不影响化学稳定性。</li>
+<li>分子的稳定性看键能，熔沸点看分子间作用力（分子晶体）。</li>
+<li>孤对电子对成键电子的排斥力更大，使键角变小（NH₃ 107°、H₂O 105°）。</li>
+</ul></div>
+<details class="example"><summary>判断下列分子极性：CO₂、H₂O、NH₃、CH₄、CHCl₃、BF₃</summary>
+<div class="sol">非极性：CO₂（直线对称）、CH₄（正四面体对称）、BF₃（平面对称）；极性：H₂O、NH₃、CHCl₃（四面体不对称）。</div>
+</details>
+<details class="example"><summary>为什么 H₂O 的沸点（100 ℃）远高于 H₂S（−60 ℃）？</summary>
+<div class="sol">O 电负性大、半径小，水分子间存在氢键，使沸点显著升高；H₂S 分子间只有范德华力。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-09">
+<h2><span class="num">09</span>化学反应与能量</h2>
+<p class="framework">反应热与焓变 → 热化学方程式 → 盖斯定律 → 反应热计算。能源与燃烧热、中和热。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>反应热</b><span class="d">：等温等压条件下反应吸收或放出的热量，用 ΔH 表示，单位 kJ/mol；放热 ΔH &lt; 0，吸热 ΔH &gt; 0。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>焓变</b><span class="d">：\(\Delta H=H_{生成物}-H_{反应物}\)；ΔH 的符号与数值与化学计量数对应，计量数变化 ΔH 成比例变化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>放热反应与吸热反应</b><span class="d">：放热：燃烧、中和、活泼金属与酸、大多数化合、酸碱中和；吸热：大多数分解、Ba(OH)₂·8H₂O 与 NH₄Cl、C 与 CO₂、C 与水蒸气、盐类水解（弱电解质电离）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>反应热与键能</b><span class="d">：\(\Delta H=\sum E_{断键}-\sum E_{成键}\) = 反应物总键能 − 生成物总键能；断键吸热，成键放热。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>热化学方程式</b><span class="d">：标明物质聚集状态（s、l、g、aq）；标明 ΔH 的符号和数值；化学计量数可以是分数；ΔH 与计量数对应，不写“↑↓”。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>燃烧热</b><span class="d">：101 kPa 时 1 mol 纯物质完全燃烧生成稳定氧化物放出的热量；H → H₂O(l)，C → CO₂(g)，S → SO₂(g)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中和热</b><span class="d">：稀溶液中强酸与强碱反应生成 1 mol H₂O 放出的热量，约 57.3 kJ/mol；弱酸弱碱反应因电离吸热，放热偏小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>盖斯定律</b><span class="d">：化学反应的反应热只与始态和终态有关，与途径无关；可由已知反应的 ΔH 通过加减得到目标反应的 ΔH。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>盖斯定律的应用</b><span class="d">：目标反应 = 反应1 × a + 反应2 × b + …；ΔH = aΔH₁ + bΔH₂ + …；注意反应方向相反时 ΔH 变号。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>能源</b><span class="d">：化石燃料、新能源（太阳能、氢能、风能、核能）；提高燃料燃烧效率；绿色化学。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$\Delta H=\sum E_{反应物键能}-\sum E_{生成物键能},\qquad \Delta H=\sum \Delta H_f(\text{生成物})-\sum\Delta H_f(\text{反应物}),\qquad \Delta H=\frac{Q}{n}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>热化学方程式必须注明聚集状态，状态不同 ΔH 不同（H₂O(g) 与 H₂O(l)）。</li>
+<li>燃烧热要求生成稳定氧化物，C 燃烧生成 CO 不是燃烧热。</li>
+<li>盖斯定律计算时，反应相加时同一物质要消去，状态必须相同。</li>
+<li>放热反应不一定能自发进行，吸热反应也可能自发（与熵变有关）。</li>
+<li>ΔH 与计量数对应，方程式加倍 ΔH 也加倍。</li>
+</ul></div>
+<details class="example"><summary>已知：C(s) + O₂(g) = CO₂(g)　ΔH₁ = −393.5 kJ/mol；CO(g) + ½O₂(g) = CO₂(g)　ΔH₂ = −283.0 kJ/mol。求 C(s) + ½O₂(g) = CO(g) 的 ΔH</summary>
+<div class="sol">目标反应 = 反应1 − 反应2，ΔH = ΔH₁ − ΔH₂ = −393.5 − (−283.0) = −110.5 kJ/mol。</div>
+</details>
+<details class="example"><summary>已知 H₂(g) + Cl₂(g) = 2HCl(g)　ΔH = −185 kJ/mol，H—H 键能 436 kJ/mol，Cl—Cl 键能 243 kJ/mol，求 H—Cl 键能</summary>
+<div class="sol">\(\Delta H=E(H-H)+E(Cl-Cl)-2E(H-Cl)\)，\(-185=436+243-2E\)，\(E=432\ \text{kJ/mol}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-10">
+<h2><span class="num">10</span>化学反应速率与化学平衡</h2>
+<p class="framework">速率表示与计算 → 影响因素 → 可逆反应与平衡状态 → 平衡常数与转化率 → 勒夏特列原理 → 图象分析。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学反应速率</b><span class="d">：\(v=\dfrac{\Delta c}{\Delta t}\)，单位 mol/(L·s) 或 mol/(L·min)；是平均速率，恒为正值；同一反应中各物质的速率之比等于化学计量数之比。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>影响反应速率的因素</b><span class="d">：浓度（增大反应物浓度加快）、温度（升高加快，一般每升 10 ℃ 速率增大 2～4 倍）、压强（对气体，增大压强即增大浓度）、催化剂（改变速率，不影响平衡）、接触面积、光照等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>活化能</b><span class="d">：活化分子具有的能量与分子平均能量之差；催化剂降低活化能，增大活化分子百分数；升温增大活化分子百分数；增大浓度增大单位体积活化分子数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>可逆反应</b><span class="d">：同一条件下正逆方向同时进行的反应；用“⇌”表示；不能进行到底，存在平衡状态。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学平衡状态</b><span class="d">：正逆反应速率相等，各组分浓度不再改变的状态；特征：逆（可逆）、等（v正 = v逆 ≠ 0）、动（动态平衡）、定（各量恒定）、变（条件改变平衡移动）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平衡状态的判断</b><span class="d">：直接标志：v正 = v逆（同一物质）、各组分浓度/百分含量不变；间接标志：压强、平均摩尔质量、密度、颜色等恒定（需具体分析是否随反应变化）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平衡常数 K</b><span class="d">：\(K=\dfrac{c^p(C)c^q(D)}{c^m(A)c^n(B)}\)，生成物浓度幂之积除以反应物浓度幂之积；只与温度有关；K 越大反应进行程度越大；固体和纯液体不写入。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>浓度商 Q 与 K</b><span class="d">：Q &lt; K 正向移动；Q = K 平衡；Q &gt; K 逆向移动。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>转化率</b><span class="d">：\(\alpha=\dfrac{\text{消耗量}}{\text{起始量}}\times100\%\)；增大一种反应物浓度可提高另一种反应物的转化率，自身转化率降低。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>勒夏特列原理</b><span class="d">：改变影响平衡的一个条件，平衡向能够减弱这种改变的方向移动；平衡移动只能减弱改变，不能完全抵消。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>浓度对平衡的影响</b><span class="d">：增大反应物浓度正向移动，增大生成物浓度逆向移动；减小某物质浓度平衡向补充该物质的方向移动。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>压强对平衡的影响</b><span class="d">：增大压强向气体分子数减小的方向移动；反应前后气体分子数不变（如 H₂ + I₂ ⇌ 2HI）时压强不使平衡移动，但浓度都增大；惰性气体恒温恒容不移动，恒温恒压相当于减压。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>温度对平衡的影响</b><span class="d">：升高温度向吸热方向移动；ΔH &gt; 0 的反应升温 K 增大，ΔH &lt; 0 的反应升温 K 减小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>催化剂</b><span class="d">：同等程度改变正逆反应速率，不影响平衡状态，不改变 K 和转化率，只缩短达到平衡的时间。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学平衡图象</b><span class="d">：速率—时间图、浓度—时间图、转化率—温度/压强图、“先拐先平”判断温度压强高低。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>工业合成氨</b><span class="d">：\(\ce{N2 + 3H2 <=>[催化剂][高温高压] 2NH3}\)，ΔH &lt; 0；选择适宜条件：较高压强、适宜温度（400～500 ℃）、铁触媒、及时分离 NH₃、循环利用原料。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$v=\frac{\Delta c}{\Delta t},\qquad K=\frac{c^p(\mathrm{C})\,c^q(\mathrm{D})}{c^m(\mathrm{A})\,c^n(\mathrm{B})},\qquad \alpha=\frac{\text{已转化}}{\text{起始}}\times100\%$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>不能用固体或纯液体的量表示速率；它们的量改变不影响速率和平衡。</li>
+<li>“混合物平均摩尔质量不变”只有在气体分子数变化的反应中才能作为平衡标志。</li>
+<li>恒温恒容充入惰性气体，各物质浓度不变，平衡不移动；恒温恒压充入惰性气体，体积增大，相当于减压。</li>
+<li>催化剂不使平衡移动，不提高转化率。</li>
+<li>平衡常数只与温度有关，改变浓度、压强 K 不变。</li>
+<li>增大压强不一定是压缩体积，也可能是充入气体，要具体分析。</li>
+</ul></div>
+<details class="example"><summary>密闭容器中 \(\ce{N2 + 3H2 <=> 2NH3}\)，10 s 内 NH₃ 浓度增大 0.4 mol/L，求 v(NH₃)、v(H₂)、v(N₂)</summary>
+<div class="sol">\(v(\ce{NH3})=0.04\ \text{mol/(L·s)}\)；\(v(\ce{H2})=0.06\ \text{mol/(L·s)}\)；\(v(\ce{N2})=0.02\ \text{mol/(L·s)}\)。</div>
+</details>
+<details class="example"><summary>某温度下 \(\ce{H2(g) + I2(g) <=> 2HI(g)}\) 达到平衡时 c(H₂)=0.1 mol/L，c(I₂)=0.1 mol/L，c(HI)=0.6 mol/L，求 K</summary>
+<div class="sol">\(K=\dfrac{0.6^2}{0.1\times0.1}=36\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-11">
+<h2><span class="num">11</span>水溶液中的离子平衡</h2>
+<p class="framework">弱电解质电离平衡 → 水的电离与 pH → 盐类水解 → 三大守恒 → 溶液中离子浓度大小比较 → 沉淀溶解平衡。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>弱电解质的电离平衡</b><span class="d">：电离速率 = 结合速率，分子和离子浓度不变；特征：动、定、变；电离吸热，升温促进电离；加水稀释促进电离，但离子浓度一般减小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电离常数 K<sub>a</sub>、K<sub>b</sub></b><span class="d">：\(\ce{CH3COOH <=> CH3COO- + H+}\)，\(K_a=\dfrac{c(\ce{H+})c(\ce{CH3COO-})}{c(\ce{CH3COOH})}\)；只与温度有关；K 越大酸性越强；多元弱酸分步电离，K₁ ≫ K₂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>水的电离</b><span class="d">：\(\ce{H2O <=> H+ + OH-}\)，\(K_w=c(\ce{H+})\cdot c(\ce{OH-})\)，25 ℃ 时为 \(1\times10^{-14}\)；升温促进水的电离，K<sub>w</sub> 增大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>水的电离的抑制与促进</b><span class="d">：酸、碱抑制水的电离；能水解的盐促进水的电离；任何水溶液中 H⁺ 和 OH⁻ 都存在。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>pH</b><span class="d">：\(\text{pH}=-\lg c(\ce{H+})\)，25 ℃ 时 pH = 7 为中性；pH 试纸不能润湿；pH 计可精确测量。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>pH 的计算</b><span class="d">：强酸：先算 c(H⁺)；强碱：先算 c(OH⁻)，再用 K<sub>w</sub> 求 c(H⁺)；稀释：酸无限稀释 pH 趋近 7 但小于 7，碱趋近 7 但大于 7；混合：先算混合后 c(H⁺) 或 c(OH⁻)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>盐类水解</b><span class="d">：盐的离子与水电离出的 H⁺ 或 OH⁻ 结合生成弱电解质；谁弱谁水解，谁强显谁性；强酸弱碱盐显酸性（NH₄Cl、FeCl₃），强碱弱酸盐显碱性（Na₂CO₃、CH₃COONa）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>水解的特点</b><span class="d">：可逆、微弱、吸热；升温促进水解；加水稀释促进水解（水解程度增大，但离子浓度一般减小）；加酸抑制阳离子水解，加碱抑制阴离子水解。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>水解方程式</b><span class="d">：用“⇌”，不写“↑↓”（除非双水解彻底）；多元弱酸根分步水解（CO₃²⁻ → HCO₃⁻ → H₂CO₃），以第一步为主；弱酸根离子水解程度：CO₃²⁻ &gt; HCO₃⁻。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>双水解</b><span class="d">：Al³⁺ 与 AlO₂⁻、HCO₃⁻、CO₃²⁻、S²⁻、HS⁻；Fe³⁺ 与 AlO₂⁻、HCO₃⁻、CO₃²⁻；彻底水解，用“=”和“↑↓”；Al³⁺ 与 Fe³⁺、AlO₂⁻ 与 Fe²⁺ 等不共存。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三大守恒</b><span class="d">：电荷守恒（阳离子总浓度 = 阴离子总浓度）；物料守恒（某元素各形式浓度之和等于原始浓度）；质子守恒（得质子总数 = 失质子总数）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>离子浓度大小比较</b><span class="d">：先定酸碱性，再比较主要离子，最后用守恒关系验证；注意等浓度的混合或反应后溶质成分。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>沉淀溶解平衡</b><span class="d">：\(\ce{AgCl(s) <=> Ag+(aq) + Cl-(aq)}\)，\(K_{sp}=c(\ce{Ag+})c(\ce{Cl-})\)；K<sub>sp</sub> 只与温度有关；难溶电解质在水中存在溶解平衡。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>溶度积规则</b><span class="d">：Q<sub>c</sub> &gt; K<sub>sp</sub> 生成沉淀；Q<sub>c</sub> = K<sub>sp</sub> 饱和；Q<sub>c</sub> &lt; K<sub>sp</sub> 不饱和，无沉淀；同类型沉淀 K<sub>sp</sub> 越小越难溶（不同类型不能直接比较）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>沉淀的转化与溶解</b><span class="d">：溶解度大的沉淀转化为更难溶的沉淀（AgCl → AgI → Ag₂S）；加酸、加配位剂、氧化还原可促进溶解；分步沉淀（先达到 K<sub>sp</sub> 的先沉淀）。</span></div></li>
+</ul>
+<h3>示例（Na₂CO₃ 溶液）</h3>
+<div class="formula">$$c(\ce{Na+})+c(\ce{H+})=2c(\ce{CO3^2-})+c(\ce{HCO3-})+c(\ce{OH-})\quad \text{（电荷守恒）}$$</div>
+<div class="formula">$$c(\ce{Na+})=2[c(\ce{CO3^2-})+c(\ce{HCO3-})+c(\ce{H2CO3})]\quad \text{（物料守恒）}$$</div>
+<div class="formula">$$c(\ce{OH-})=c(\ce{HCO3-})+2c(\ce{H2CO3})+c(\ce{H+})\quad \text{（质子守恒）}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>盐类水解是中和反应的逆反应，水解是吸热的；升温促进水解。</li>
+<li>稀释弱酸时 c(H⁺) 减小，但电离程度增大；稀释酸时 pH 增大，无限稀释趋于 7。</li>
+<li>相同浓度时，酸的强弱看电离常数；pH 相同时，弱酸的浓度大于强酸。</li>
+<li>比较离子浓度时注意电荷守恒中的系数，如 CO₃²⁻ 带 2 个负电荷。</li>
+<li>K<sub>sp</sub> 不同的沉淀类型不能直接比较溶解度；同类型才能比较。</li>
+<li>书写水解方程式时生成弱电解质不标“↑↓”，但双水解彻底时用“=”并标“↑↓”。</li>
+</ul></div>
+<details class="example"><summary>pH = 2 的盐酸与 pH = 12 的 NaOH 溶液等体积混合，求混合液 pH</summary>
+<div class="sol">c(H⁺) = c(OH⁻) = 0.01 mol/L，等体积混合恰好中和，pH = 7。</div>
+</details>
+<details class="example"><summary>0.1 mol/L CH₃COONa 溶液中各离子浓度大小顺序</summary>
+<div class="sol">溶液显碱性：\(c(\ce{Na+})\gt c(\ce{CH3COO-})\gt c(\ce{OH-})\gt c(\ce{H+})\)。</div>
+</details>
+<details class="example"><summary>已知 K<sub>sp</sub>(AgCl) = 1.8×10⁻¹⁰，求 AgCl 在水中的溶解度（mol/L）</summary>
+<div class="sol">\(s=\sqrt{K_{sp}}=\sqrt{1.8\times10^{-10}}\approx1.34\times10^{-5}\ \text{mol/L}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-12">
+<h2><span class="num">12</span>电化学</h2>
+<p class="framework">原电池（化学能→电能）→ 电解池（电能→化学能）→ 金属腐蚀与防护 → 有关计算。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>原电池</b><span class="d">：化学能转化为电能的装置；构成条件：两个活泼性不同的电极、电解质溶液、闭合回路、能自发进行的氧化还原反应。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>原电池的电极</b><span class="d">：负极：较活泼金属，失电子，发生氧化反应；正极：较不活泼金属或惰性电极，得电子，发生还原反应；电子由负极经外电路流向正极，电流方向相反。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>铜锌原电池（稀硫酸）</b><span class="d">：负极 Zn − 2e⁻ = Zn²⁺；正极 2H⁺ + 2e⁻ = H₂↑；总反应 \(\ce{Zn + 2H+ -> Zn^2+ + H2 ^}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>盐桥</b><span class="d">：连接两个半电池，使溶液保持电中性，形成闭合回路；双液电池可提高能量转化效率。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见化学电源</b><span class="d">：一次电池（碱性锌锰电池）；二次电池（铅蓄电池：Pb + PbO₂ + 2H₂SO₄ ⇌ 2PbSO₄ + 2H₂O，放电时 Pb 为负极）；燃料电池（氢氧燃料电池，碱性：负极 \(\ce{H2 - 2e- + 2OH- -> 2H2O}\)，正极 \(\ce{O2 + 4e- + 2H2O -> 4OH-}\)）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电解池</b><span class="d">：电能转化为化学能的装置；阳极接电源正极，发生氧化反应；阴极接电源负极，发生还原反应；阳离子移向阴极，阴离子移向阳极。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电极反应式的书写</b><span class="d">：先标电子得失，再配电荷（酸性加 H⁺/H₂O，碱性加 OH⁻/H₂O），最后配原子；燃料电池中 O₂ 在正极，H₂ 在负极。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>放电顺序</b><span class="d">：阴极：阳离子氧化性强的先放电（Ag⁺ &gt; Fe³⁺ &gt; Cu²⁺ &gt; H⁺ &gt; Zn²⁺ …；水溶液中活泼金属离子不放电）；阳极（惰性）：S²⁻ &gt; I⁻ &gt; Br⁻ &gt; Cl⁻ &gt; OH⁻ &gt; 含氧酸根；活性电极（除 Pt、Au 外）本身失电子。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电解的应用</b><span class="d">：氯碱工业（电解饱和食盐水）；电镀（镀层金属作阳极）；电解精炼铜（粗铜作阳极）；电冶金（电解熔融 Al₂O₃、NaCl）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电解后溶液 pH 变化</b><span class="d">：只电解水（含氧酸、可溶性碱、活泼金属含氧酸盐）pH 不变/增大/不变；电解产生 H₂ 或 O₂ 之一时 pH 变化；电解 HCl、CuCl₂ 时 pH 增大（H⁺ 或 Cu²⁺ 减少）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电化学计算</b><span class="d">：串联电路中各电极转移电子数相等；以电子守恒为核心计算各电极产物；4 mol e⁻ 对应 1 mol O₂ 或 2 mol H₂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属的腐蚀</b><span class="d">：化学腐蚀与电化学腐蚀（析氢腐蚀：酸性较强；吸氧腐蚀：中性或弱酸性，更普遍）；钢铁腐蚀中铁为负极，碳为正极。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属的防护</b><span class="d">：牺牲阳极的阴极保护法（原电池原理，活泼金属作负极）；外加电流的阴极保护法（电解池原理，被保护金属作阴极）；还有涂保护层、改变内部结构（合金）。</span></div></li>
+</ul>
+<h3>示例</h3>
+<div class="formula">$$\ce{2NaCl + 2H2O ->[通电] 2NaOH + H2 ^ + Cl2 ^}\qquad \text{阳极：}\ce{2Cl- - 2e- -> Cl2 ^}\quad \text{阴极：}\ce{2H2O + 2e- -> H2 ^ + 2OH-}$$</div>
+<div class="formula">$$\text{铅蓄电池放电：负极 }\ce{Pb + SO4^2- - 2e- -> PbSO4}\quad \text{正极 }\ce{PbO2 + 4H+ + SO4^2- + 2e- -> PbSO4 + 2H2O}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>原电池中负极发生氧化反应，电解池中阳极发生氧化反应，名称不要混。</li>
+<li>原电池的电极名称由活泼性决定（一般情况下），电解池的电极名称由电源决定。</li>
+<li>燃料电池的电极反应与电解质溶液的酸碱性有关，酸性条件下不能出现 OH⁻。</li>
+<li>电解时活性电极作阳极，电极本身放电，溶液中阴离子不放电。</li>
+<li>电解质溶液中阳离子移向阴极、阴离子移向阳极，电子不在溶液中移动。</li>
+</ul></div>
+<details class="example"><summary>用惰性电极电解 CuSO₄ 溶液，写出电极反应和总反应，并说明溶液 pH 变化</summary>
+<div class="sol">阳极：\(\ce{2H2O - 4e- -> O2 ^ + 4H+}\)；阴极：\(\ce{2Cu^2+ + 4e- -> 2Cu}\)；总反应：\(\ce{2CuSO4 + 2H2O ->[通电] 2Cu + O2 ^ + 2H2SO4}\)；溶液酸性增强，pH 减小。</div>
+</details>
+<details class="example"><summary>用惰性电极电解 CuSO₄ 溶液，当阴极析出 6.4 g Cu 时，阳极产生多少 mol 气体？</summary>
+<div class="sol">\(n(\ce{Cu})=0.1\ \text{mol}\)，转移电子 0.2 mol；阳极产生 O₂ 转移 4 e⁻/分子，\(n(\ce{O2})=0.05\ \text{mol}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-13">
+<h2><span class="num">13</span>晶体结构与性质</h2>
+<p class="framework">四类晶体（分子、共价、离子、金属）→ 晶胞与计算 → 典型晶体结构。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>晶体与非晶体</b><span class="d">：晶体有自范性、各向异性、固定熔点；非晶体无固定熔点、各向同性；得到晶体的途径：熔融态冷却、气态凝华、溶质从溶液析出。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>晶胞</b><span class="d">：晶体中最小的结构重复单元；一般呈平行六面体；晶体中无隙并置排列；晶胞中粒子数的计算——均摊法：顶点 1/8、棱 1/4、面 1/2、体内 1。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分子晶体</b><span class="d">：分子间靠范德华力（和氢键）结合；熔沸点低、硬度小，固态和液态不导电；如冰、干冰、I₂、大多数有机物。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分子晶体熔沸点比较</b><span class="d">：组成结构相似时，相对分子质量越大越高；有氢键的反常高（H₂O &gt; H₂S，HF &gt; HCl）；有机物同分异构体中支链越多沸点越低。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>共价晶体（原子晶体）</b><span class="d">：原子间以共价键结合形成空间网状结构；熔沸点很高、硬度大、不导电（Si 为半导体）；如金刚石、晶体硅、碳化硅、SiO₂、BN。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>共价晶体熔沸点比较</b><span class="d">：看共价键的强弱（键长、键能）：原子半径越小、键长越短，熔沸点越高；金刚石 &gt; 晶体硅。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>离子晶体</b><span class="d">：阴、阳离子通过离子键结合；熔沸点较高、硬度较大、固态不导电、熔融或溶于水导电；如 NaCl、CsCl、CaF₂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>离子晶体熔沸点比较</b><span class="d">：看晶格能：离子所带电荷越多、离子半径越小，晶格能越大，熔沸点越高；NaCl &lt; MgCl₂ &lt; AlCl₃（但 AlCl₃ 为共价化合物）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属晶体</b><span class="d">：金属阳离子与自由电子通过金属键结合；有导电性、导热性、延展性；金属键强弱与阳离子电荷、半径有关，熔沸点差异大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属晶体的堆积</b><span class="d">：简单立方堆积（Po）、体心立方堆积（碱金属，配位数 8）、六方最密堆积（Mg、Zn、Ti，配位数 12）、面心立方最密堆积（Cu、Ag、Au，配位数 12）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>晶格能</b><span class="d">：气态离子形成 1 mol 离子晶体释放的能量；越大晶体越稳定、熔沸点越高、硬度越大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>典型晶体的晶胞</b><span class="d">：NaCl 晶胞含 4 个 Na⁺ 和 4 个 Cl⁻（配位数 6）；CsCl 晶胞含 1 个 Cs⁺、1 个 Cl⁻（配位数 8）；金刚石晶胞含 8 个 C；干冰晶胞含 4 个 CO₂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>晶体密度计算</b><span class="d">：\(\rho=\dfrac{m_{晶胞}}{V_{晶胞}}=\dfrac{nM}{N_A a^3}\)，n 为晶胞中粒子数，a 为晶胞边长；注意单位换算（1 pm = 10⁻¹⁰ cm）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>混合晶体</b><span class="d">：石墨层内共价键、层间范德华力，还有自由电子，兼具共价晶体、分子晶体和金属晶体的特征。</span></div></li>
+</ul>
+<div class="tbl-wrap"><table>
+<thead><tr><th>晶体类型</th><th>构成粒子</th><th>作用力</th><th>熔沸点</th><th>导电性</th><th>实例</th></tr></thead>
+<tbody>
+<tr><td>分子晶体</td><td>分子</td><td>范德华力（氢键）</td><td>低</td><td>不导电（部分溶于水导电）</td><td>冰、干冰、I₂</td></tr>
+<tr><td>共价晶体</td><td>原子</td><td>共价键</td><td>很高</td><td>不导电（Si 半导体）</td><td>金刚石、SiO₂、SiC</td></tr>
+<tr><td>离子晶体</td><td>阴、阳离子</td><td>离子键</td><td>较高</td><td>固态不导电，熔融/水溶液导电</td><td>NaCl、CsCl、CaF₂</td></tr>
+<tr><td>金属晶体</td><td>金属阳离子、自由电子</td><td>金属键</td><td>差异大</td><td>固态液态都导电</td><td>Fe、Cu、Na</td></tr>
+</tbody>
+</table></div>
+<div class="formula">$$\rho=\frac{nM}{N_Aa^3}\qquad \text{均摊法：顶点 }\frac18,\ \text{棱 }\frac14,\ \text{面 }\frac12,\ \text{体内 }1$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>AlCl₃、FeCl₃ 是共价化合物，熔沸点低，不是离子晶体。</li>
+<li>离子晶体熔沸点看晶格能，不能只看离子半径；先看电荷再看半径。</li>
+<li>分子晶体稳定性看分子内共价键（键能），熔沸点看分子间作用力，二者不同。</li>
+<li>晶胞计算中不同位置的粒子分摊比例不能弄错。</li>
+<li>石墨是混合晶体，不属于某一单纯类型。</li>
+</ul></div>
+<details class="example"><summary>NaCl 晶胞是面心立方结构，求一个晶胞中 Na⁺ 和 Cl⁻ 的数目</summary>
+<div class="sol">以 Cl⁻ 为例：8 个顶点 × 1/8 + 6 个面 × 1/2 = 4；Na⁺ 位于 12 条棱中心和体心：12 × 1/4 + 1 = 4。比 1:1。</div>
+</details>
+<details class="example"><summary>某金属晶体为体心立方堆积，晶胞边长 a pm，金属摩尔质量 M，求晶体密度</summary>
+<div class="sol">晶胞含 2 个原子，\(\rho=\dfrac{2M}{N_A(a\times10^{-10})^3}\ \text{g/cm}^3\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-14">
+<h2><span class="num">14</span>有机化学基础</h2>
+<p class="framework">烃（烷、烯、炔、芳香烃）→ 烃的衍生物（卤代烃、醇、酚、醛、羧酸、酯）→ 有机合成与推断 → 糖类、油脂、蛋白质 → 高分子。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>有机物的结构与分类</b><span class="d">：碳原子四价、可成链成环；按官能团分类；同分异构体（碳链、位置、官能团异构）；饱和碳原子为四面体，双键碳为平面，三键碳为直线。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>烷烃</b><span class="d">：CₙH₂ₙ₊₂；饱和链烃；取代反应（卤代）、氧化（燃烧）、分解；甲烷正四面体，与 Cl₂ 光照取代。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>烯烃</b><span class="d">：CₙH₂ₙ，含 C=C；加成（H₂、X₂、HX、H₂O、Br₂ 的 CCl₄ 溶液褪色）、加聚、氧化（KMnO₄ 褪色）；乙烯平面形，催熟剂，加聚生成聚乙烯。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>炔烃</b><span class="d">：CₙH₂ₙ₋₂，含 C≡C；乙炔直线形，加成、氧化；氧炔焰切割。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>芳香烃</b><span class="d">：苯 C₆H₆ 平面正六边形，无单双键交替；易取代（硝化、磺化、卤代），难加成，难氧化（不使 KMnO₄ 褪色）；苯的同系物 CₙH₂ₙ₋₆（甲苯能使酸性 KMnO₄ 褪色）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>卤代烃</b><span class="d">：—X；水解（NaOH 水溶液，取代）生成醇；消去（NaOH 醇溶液，加热）生成烯烃；检验 X⁻ 需先加硝酸酸化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>醇</b><span class="d">：—OH（与链烃基相连）；乙醇：与 Na 反应、氧化（催化氧化生成乙醛，被 KMnO₄ 氧化）、酯化、消去（浓硫酸 170 ℃）；甲醇有毒。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>酚</b><span class="d">：—OH 直接与苯环相连；苯酚弱酸性（与 NaOH 反应，不与 Na₂CO₃ 反应放出 CO₂）、与浓溴水生成白色沉淀、与 FeCl₃ 显紫色；苯酚易被氧化显粉红色。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>醛</b><span class="d">：—CHO；加成（H₂）生成醇；氧化（银镜反应、新制 Cu(OH)₂ 加热生成红色沉淀、O₂ 催化氧化）生成羧酸；乙醛。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>羧酸</b><span class="d">：—COOH；弱酸性（比碳酸强）、酯化反应；甲酸既有一CHO 又有—COOH，能发生银镜反应；乙酸。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>酯</b><span class="d">：—COO—；水解（酸性可逆，碱性彻底）；油脂是高级脂肪酸甘油酯；低级酯有香味。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>有机反应类型</b><span class="d">：取代（包括酯化、水解）、加成、消去、氧化、还原、加聚、缩聚；同一物质可发生多种反应。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>有机合成与推断</b><span class="d">：官能团的引入与保护；碳骨架的增减；常见信息：银镜反应（醛基/甲酸酯）、FeCl₃ 显色（酚）、Na（醇羟基、酚羟基、羧基）、NaHCO₃（羧基）、Br₂ 水褪色（C=C、酚）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>糖类</b><span class="d">：单糖（葡萄糖：多羟基醛，还原性）、二糖（蔗糖非还原性、麦芽糖还原性）、多糖（淀粉、纤维素，水解最终为葡萄糖）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>油脂与蛋白质</b><span class="d">：油脂水解（酸性生成高级脂肪酸和甘油；碱性皂化）；蛋白质水解生成氨基酸（两性），盐析（可逆）、变性（不可逆）、颜色反应（浓硝酸变黄）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>合成高分子</b><span class="d">：加聚反应（聚乙烯、聚氯乙烯）；缩聚反应（酚醛树脂、涤纶、尼龙）；单体、链节、聚合度。</span></div></li>
+</ul>
+<h3>重要方程式</h3>
+<div class="formula">$$\ce{CH2=CH2 + Br2 -> CH2BrCH2Br}\qquad \ce{nCH2=CH2 ->[\text{催化剂}] \text{-}[CH2-CH2]_n\text{-}}\qquad \ce{CH4 + Cl2 ->[光照] CH3Cl + HCl}$$</div>
+<div class="formula">$$\ce{C2H5OH + 3O2 ->[点燃] 2CO2 + 3H2O}\qquad \ce{2CH3CH2OH + O2 ->[催化剂][\Delta] 2CH3CHO + 2H2O}\qquad \ce{CH3CH2OH ->[浓硫酸][170℃] CH2=CH2 ^ + H2O}$$</div>
+<div class="formula">$$\ce{CH3CHO + 2Ag(NH3)2OH ->[\Delta] CH3COONH4 + 2Ag v + 3NH3 + H2O}\qquad \ce{CH3CHO + 2Cu(OH)2 ->[\Delta] CH3COOH + Cu2O v + 2H2O}$$</div>
+<div class="formula">$$\ce{CH3COOH + C2H5OH <=>[浓硫酸][\Delta] CH3COOC2H5 + H2O}\qquad \ce{C6H5OH + 3Br2 -> C6H2Br3OH v + 3HBr}$$</div>
+<div class="formula">$$\ce{(C6H10O5)n + nH2O ->[催化剂] nC6H12O6}\qquad \ce{C6H12O6 ->[酒化酶] 2C2H5OH + 2CO2 ^}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>苯酚能与 NaOH 反应但酸性弱于碳酸，不能与 NaHCO₃ 反应；乙酸能与 NaHCO₃ 反应。</li>
+<li>苯环上不存在单双键交替结构，不能写成凯库勒式去解释性质。</li>
+<li>乙醇催化氧化生成乙醛而不是乙酸；甲醇氧化生成甲醛。</li>
+<li>能发生银镜反应的除醛外还有甲酸、甲酸酯、葡萄糖、麦芽糖等。</li>
+<li>卤代烃消去反应需要 NaOH 的醇溶液，水解需要 NaOH 的水溶液。</li>
+<li>同分异构体书写不要漏官能团异构（如丙烯醇与丙醛）。</li>
+</ul></div>
+<details class="example"><summary>如何用化学方法鉴别乙醇、苯酚、乙酸、乙醛四种无色溶液？</summary>
+<div class="sol">先加 FeCl₃ 溶液，显紫色的是苯酚；再取剩余三种加新制 Cu(OH)₂ 悬浊液加热，有红色沉淀的是乙醛（加热前悬浊液溶解变蓝的是乙酸）；无明显现象的是乙醇。</div>
+</details>
+<details class="example"><summary>某有机物 A 的分子式为 C₂H₆O，能与 Na 反应放出 H₂，写出结构简式和反应方程式</summary>
+<div class="sol">A 为乙醇 \(\ce{C2H5OH}\)；\(\ce{2C2H5OH + 2Na -> 2C2H5ONa + H2 ^}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hchemistry-15">
+<h2><span class="num">附</span>必背方程式与速记</h2>
+<p class="framework">高中常用化学方程式与离子方程式汇总，以及常见规律口诀。</p>
+<h3>元素化合物</h3>
+<div class="formula">$$\ce{2Na2O2 + 2H2O -> 4NaOH + O2 ^}\qquad \ce{2Na2O2 + 2CO2 -> 2Na2CO3 + O2}\qquad \ce{NaHCO3 + NaOH -> Na2CO3 + H2O}$$</div>
+<div class="formula">$$\ce{Cl2 + H2O <=> HCl + HClO}\qquad \ce{Cl2 + 2NaOH -> NaCl + NaClO + H2O}\qquad \ce{MnO2 + 4HCl(浓) ->[\Delta] MnCl2 + Cl2 ^ + 2H2O}$$</div>
+<div class="formula">$$\ce{2SO2 + O2 <=>[催化剂][\Delta] 2SO3}\qquad \ce{Cu + 2H2SO4(浓) ->[\Delta] CuSO4 + SO2 ^ + 2H2O}\qquad \ce{3NO2 + H2O -> 2HNO3 + NO}$$</div>
+<div class="formula">$$\ce{4NH3 + 5O2 ->[催化剂][\Delta] 4NO + 6H2O}\qquad \ce{3Cu + 8HNO3(稀) -> 3Cu(NO3)2 + 2NO ^ + 4H2O}\qquad \ce{Cu + 4HNO3(浓) -> Cu(NO3)2 + 2NO2 ^ + 2H2O}$$</div>
+<div class="formula">$$\ce{2NH4Cl + Ca(OH)2 ->[\Delta] CaCl2 + 2NH3 ^ + 2H2O}\qquad \ce{NH3 + HCl -> NH4Cl}\qquad \ce{Fe + 4HNO3(稀) -> Fe(NO3)3 + NO ^ + 2H2O}\ \text{（Fe 过量生成 Fe²⁺）}$$</div>
+<h3>离子方程式</h3>
+<div class="formula">$$\ce{2Fe^3+ + Fe -> 3Fe^2+}\qquad \ce{Fe^3+ + 3SCN- -> Fe(SCN)3}\qquad \ce{2Fe^3+ + Cu -> 2Fe^2+ + Cu^2+}\qquad \ce{2Fe^2+ + Cl2 -> 2Fe^3+ + 2Cl-}$$</div>
+<div class="formula">$$\ce{Al^3+ + 3AlO2- + 6H2O -> 4Al(OH)3 v}\qquad \ce{Al^3+ + 3NH3·H2O -> Al(OH)3 v + 3NH4+}\qquad \ce{Al(OH)3 + OH- -> AlO2- + 2H2O}$$</div>
+<div class="formula">$$\ce{AlO2- + CO2 + 2H2O -> Al(OH)3 v + HCO3-}\qquad \ce{AlO2- + 4H+ -> Al^3+ + 2H2O}\qquad \ce{Al^3+ + 4OH- -> AlO2- + 2H2O}\ \text{（OH⁻ 过量）}$$</div>
+<div class="formula">$$\ce{CO3^2- + H+ -> HCO3-}\qquad \ce{HCO3- + H+ -> H2O + CO2 ^}\qquad \ce{CO3^2- + 2H+ -> H2O + CO2 ^}\qquad \ce{CaCO3 + 2H+ -> Ca^2+ + H2O + CO2 ^}$$</div>
+<div class="formula">$$\ce{NH4+ + OH- ->[\Delta] NH3 ^ + H2O}\qquad \ce{Ag+ + Cl- -> AgCl v}\qquad \ce{Ba^2+ + SO4^2- -> BaSO4 v}\qquad \ce{Cu^2+ + 2OH- -> Cu(OH)2 v}$$</div>
+<h3>速记</h3>
+<div class="theorem"><span class="t">物质的量</span>n 是桥梁：\(n=\dfrac{N}{N_A}=\dfrac{m}{M}=\dfrac{V}{V_m}=cV\)。</div>
+<div class="theorem"><span class="t">周期律</span>同周期从左到右：半径减小、金属性减弱、非金属性增强、第一电离能总体增大、电负性增大；同主族从上到下：相反。</div>
+<div class="theorem"><span class="t">盐类水解</span>谁弱谁水解，谁强显谁性；有弱才水解，无弱不水解；都弱都水解，越弱越水解，都强不水解。</div>
+<div class="theorem"><span class="t">电化学</span>原电池：负氧正还（负极氧化、正极还原）；电解池：阳氧阴还；阳离子移向阴极，阴离子移向阳极。</div>
+<div class="theorem"><span class="t">放电顺序</span>阴极：Ag⁺ &gt; Fe³⁺ &gt; Cu²⁺ &gt; H⁺（水溶液中活泼金属离子不放电）；阳极（惰性）：S²⁻ &gt; I⁻ &gt; Br⁻ &gt; Cl⁻ &gt; OH⁻ &gt; 含氧酸根。</div>
+<div class="theorem"><span class="t">有机反应条件</span>浓硫酸 170 ℃ 消去（醇→烯），140 ℃ 取代（醇→醚），加热/催化剂 酯化；NaOH 水溶液水解（取代），NaOH 醇溶液消去。</div>
+<div class="theorem"><span class="t">常见颜色</span>Fe³⁺ 黄、Fe²⁺ 浅绿、Cu²⁺ 蓝、MnO₄⁻ 紫、Fe(SCN)₃ 血红、Cu(OH)₂ 蓝、Fe(OH)₃ 红褐、Cu₂O 砖红、Ag 白（银镜）、I₂ 紫黑（淀粉变蓝）、Br₂ 橙红（水溶液橙黄）。</div>
+</section>
+
+
+
+</main>
+<button class="backtop" aria-label="回到顶部">↑</button>
+<footer class="page">高中数理化总复习 · 化学</footer>
+<script src="assets/katex/katex.min.js"></script>
+<script src="assets/katex/mhchem.min.js"></script>
+<script src="assets/katex/auto-render.min.js"></script>
+<script src="assets/markdown-geo.js"></script>
+<script src="assets/geo.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

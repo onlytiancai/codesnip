@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高中数学总复习 · 高中数理化总复习</title>
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-subject="hmath">
+<header class="topbar"><div class="bar-inner">
+  <a class="home" href="index.html">‹ 首页</a>
+  <h1>高中数学总复习</h1>
+  <div class="progress-track"><div class="progress-fill"></div></div>
+  <div class="progress-text"><span class="n">正在统计…</span><button type="button" data-reset>重置本学科</button></div>
+</div></header>
+<main class="wrap">
+<p class="lead">按人教 A 版（2019）必修第一、二册与选择性必修第一、二、三册整理。每条知识点前的圆圈可勾选「已掌握」，记录保存在本机浏览器里。</p>
+<details class="toc" open><summary>目录（共 15 章）</summary><ol>
+  <li><a href="#hmath-01"><span class="n">01</span>集合与常用逻辑用语</a></li>
+  <li><a href="#hmath-02"><span class="n">02</span>函数的概念与性质</a></li>
+  <li><a href="#hmath-03"><span class="n">03</span>基本初等函数</a></li>
+  <li><a href="#hmath-04"><span class="n">04</span>函数的应用与不等式</a></li>
+  <li><a href="#hmath-05"><span class="n">05</span>三角函数</a></li>
+  <li><a href="#hmath-06"><span class="n">06</span>平面向量与解三角形</a></li>
+  <li><a href="#hmath-07"><span class="n">07</span>数列</a></li>
+  <li><a href="#hmath-08"><span class="n">08</span>不等式</a></li>
+  <li><a href="#hmath-09"><span class="n">09</span>立体几何与空间向量</a></li>
+  <li><a href="#hmath-10"><span class="n">10</span>直线与圆</a></li>
+  <li><a href="#hmath-11"><span class="n">11</span>圆锥曲线</a></li>
+  <li><a href="#hmath-12"><span class="n">12</span>统计与成对数据分析</a></li>
+  <li><a href="#hmath-13"><span class="n">13</span>概率与随机变量</a></li>
+  <li><a href="#hmath-14"><span class="n">14</span>导数及其应用</a></li>
+  <li><a href="#hmath-15"><span class="n">15</span>计数原理</a></li>
+</ol></details>
+
+<section class="chapter" id="hmath-01">
+<h2><span class="num">01</span>集合与常用逻辑用语</h2>
+<p class="framework">集合的表示与运算 → 充分必要条件 → 全称量词与存在量词。集合是高考第一题的考点，逻辑用语贯穿所有证明。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>集合的含义</b><span class="d">：某些确定的、不同的对象组成的整体；元素具有确定性、互异性、无序性。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>集合的表示</b><span class="d">：列举法、描述法、图示法（Venn 图）；常用数集：N（自然数）、Z（整数）、Q（有理数）、R（实数）、N* 或 N₊（正整数）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>元素与集合、集合与集合的关系</b><span class="d">：属于 ∈ / 不属于 ∉；子集 ⊆、真子集 ⊊、相等 =；空集 ∅ 是任何集合的子集，是任何非空集合的真子集。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>集合的运算</b><span class="d">：交集 \(A\cap B=\{x\mid x\in A \text{ 且 } x\in B\}\)；并集 \(A\cup B\)；补集 \(\complement_U A=\{x\mid x\in U, x\notin A\}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>集合运算的性质</b><span class="d">：\(A\cap B\subseteq A\subseteq A\cup B\)；\(A\cap\complement_U A=\varnothing\)，\(A\cup\complement_U A=U\)；\(\complement_U(A\cap B)=(\complement_UA)\cup(\complement_UB)\)（德摩根律）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>子集个数</b><span class="d">：含 n 个元素的集合有 \(2^n\) 个子集，\(2^n-1\) 个真子集，\(2^n-2\) 个非空真子集。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>充分条件与必要条件</b><span class="d">：若 p ⇒ q，则 p 是 q 的充分条件，q 是 p 的必要条件；p ⇔ q 时互为充要条件；p ⇒ q 且 q ⇏ p 时 p 是 q 的充分不必要条件。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>充分必要条件与集合</b><span class="d">：设 p 对应集合 A，q 对应集合 B，A ⊆ B 时 p 是 q 的充分条件；A ⊊ B 时充分不必要；A = B 时充要。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>全称量词与存在量词</b><span class="d">：∀x（所有）、∃x（存在）；全称量词命题 ∀x∈M, p(x) 的否定是 ∃x∈M, ¬p(x)；存在量词命题的否定是全称量词命题。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>充分必要条件的判断方法</b><span class="d">：定义法、集合法、等价转化法（如逆否命题等价）。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$A\cap B\subseteq A\subseteq A\cup B,\qquad \complement_U(A\cup B)=(\complement_UA)\cap(\complement_UB),\qquad \text{子集数}=2^n$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>集合中元素互异，求参数后要代回检验是否满足互异性。</li>
+<li>空集是任何集合的子集，讨论 \(A\subseteq B\) 时不要漏掉 A = ∅ 的情况。</li>
+<li>\(\varnothing\) 与 \(\{\varnothing\}\) 不同，0 与 \{0\} 不同。</li>
+<li>“p 是 q 的充分不必要条件”和“p 的一个充分不必要条件是 q”方向相反。</li>
+<li>命题的否定要同时改变量词和结论。</li>
+</ul></div>
+<details class="example"><summary>已知集合 \(A=\{x\mid a-1\lt x\lt a+1\}\)，\(B=\{x\mid x\lt-2 \text{ 或 } x\gt4\}\)，若 \(A\cap B=\varnothing\)，求 a 的取值范围</summary>
+<div class="sol">需 \(-2\le a-1\) 且 \(a+1\le4\)，即 \(-1\le a\le3\)。</div>
+</details>
+<details class="example"><summary>“\(x\gt1\)”是“\(x^2\gt1\)”的什么条件？</summary>
+<div class="sol">x &gt; 1 ⇒ x² &gt; 1，但 x² &gt; 1 时 x &gt; 1 或 x &lt; −1，故为充分不必要条件。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-02">
+<h2><span class="num">02</span>函数的概念与性质</h2>
+<p class="framework">函数三要素 → 单调性、奇偶性、周期性、对称性 → 幂函数 → 抽象函数。定义域优先是基本意识。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>函数的概念</b><span class="d">：设 A、B 是非空实数集，若对 A 中任意 x，按对应关系 f，B 中有唯一确定的 y 与之对应，则 \(y=f(x)\) 为 A 上的函数；三要素：定义域、对应关系、值域。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>定义域</b><span class="d">：分母不为 0；偶次根式被开方数 ≥ 0；对数真数 &gt; 0；零次幂底数 ≠ 0；实际问题有意义。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>值域的求法</b><span class="d">：配方法、换元法、分离常数法、单调性法、基本不等式法、图象法、判别式法。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>区间</b><span class="d">：开区间、闭区间、半开半闭；∞ 不是数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>函数的表示法</b><span class="d">：解析法、列表法、图象法；分段函数是一个函数，不是几个函数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>单调性</b><span class="d">：\(x_1\lt x_2\Rightarrow f(x_1)\lt f(x_2)\) 为增函数；定义法证明：取值 → 作差 → 变形 → 定号 → 结论；复合函数单调性“同增异减”。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>奇偶性</b><span class="d">：定义域关于原点对称是前提；\(f(-x)=f(x)\) 为偶函数（图象关于 y 轴对称），\(f(-x)=-f(x)\) 为奇函数（关于原点对称）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>周期性</b><span class="d">：\(f(x+T)=f(x)\)（T ≠ 0）则 T 为周期；常见推导：\(f(x+a)=-f(x)\) ⇒ 周期 2a；\(f(x+a)=\dfrac1{f(x)}\) ⇒ 周期 2a；\(f(x+a)=f(x-a)\) ⇒ 周期 2a。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>对称性</b><span class="d">：\(f(a+x)=f(a-x)\) ⇒ 图象关于直线 x = a 对称；\(f(a+x)+f(a-x)=2b\) ⇒ 关于点 (a, b) 对称；奇函数若在 x = 0 有定义则 f(0) = 0。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>幂函数</b><span class="d">：\(y=x^\alpha\)；y = x、y = x²、y = x³、y = x^{1/2}、y = x^{-1} 的图象与性质；α &gt; 0 时在 (0, +∞) 递增，α &lt; 0 时递减；奇偶性由 α 决定。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>函数图象的变换</b><span class="d">：平移（左加右减、上加下减）；对称（关于 x 轴、y 轴、原点）；翻折 \(y=|f(x)|\)、\(y=f(|x|)\)；伸缩。</span></div></li>
+</ul>
+<h3>公式与性质</h3>
+<div class="formula">$$f(-x)=f(x)\ (\text{偶}),\quad f(-x)=-f(x)\ (\text{奇}),\quad f(x+T)=f(x)\ (\text{周期}),\quad f(a+x)=f(a-x)\ (\text{轴对称 }x=a)$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>判断奇偶性先看定义域是否关于原点对称。</li>
+<li>单调区间之间不能并（用“和”或逗号），并集可能不单调。</li>
+<li>\(f(x+a)=-f(x)\) 推出周期 2a，不要写成 a。</li>
+<li>求定义域时复合函数要同时满足内层和外层的限制。</li>
+<li>分段函数求值要按 x 的范围选对应的解析式。</li>
+</ul></div>
+<details class="example"><summary>求函数 \(f(x)=\dfrac{\sqrt{x-1}}{x-2}+\ln(3-x)\) 的定义域</summary>
+<div class="sol">\(x-1\ge0\)，\(x-2\neq0\)，\(3-x\gt0\)，得 \([1,2)\cup(2,3)\)。</div>
+</details>
+<details class="example"><summary>已知 \(f(x)\) 是定义在 R 上的奇函数，当 x &gt; 0 时 \(f(x)=x^2-2x\)，求 x &lt; 0 时的解析式</summary>
+<div class="sol">设 x &lt; 0，则 −x &gt; 0，\(f(-x)=(-x)^2+2x=x^2+2x\)；由奇函数 \(f(x)=-f(-x)=-x^2-2x\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-03">
+<h2><span class="num">03</span>基本初等函数</h2>
+<p class="framework">指数与对数 → 指数函数、对数函数、幂函数的图象与性质 → 反函数 → 比较大小。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>指数幂的运算</b><span class="d">：\(a^m\cdot a^n=a^{m+n}\)，\((a^m)^n=a^{mn}\)，\((ab)^n=a^nb^n\)，\(a^0=1\)，\(a^{-n}=\dfrac1{a^n}\)，\(a^{\frac mn}=\sqrt[n]{a^m}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>对数的概念</b><span class="d">：\(a^x=N\iff x=\log_aN\)（a &gt; 0 且 a ≠ 1，N &gt; 0）；\(\log_a1=0\)，\(\log_aa=1\)；常用对数 lg，自然对数 ln。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>对数的运算</b><span class="d">：\(\log_a(MN)=\log_aM+\log_aN\)，\(\log_a\dfrac MN=\log_aM-\log_aN\)，\(\log_aM^n=n\log_aM\)，换底公式 \(\log_ab=\dfrac{\log_cb}{\log_ca}\)，\(\log_ab\cdot\log_ba=1\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>指数函数</b><span class="d">：\(y=a^x\)（a &gt; 0 且 a ≠ 1）；定义域 R，值域 (0, +∞)，恒过 (0, 1)；a &gt; 1 时递增，0 &lt; a &lt; 1 时递减。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>对数函数</b><span class="d">：\(y=\log_ax\)；定义域 (0, +∞)，值域 R，恒过 (1, 0)；a &gt; 1 时递增，0 &lt; a &lt; 1 时递减。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>指数、对数函数图象的规律</b><span class="d">：底数越大，a &gt; 1 时指数图象越靠近 y 轴（在第一象限越靠上），对数图象越靠近 x 轴；0 &lt; a &lt; 1 时相反。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>反函数</b><span class="d">：指数函数与对数函数互为反函数，图象关于 y = x 对称；互为反函数时定义域、值域互换。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>比较大小</b><span class="d">：同底用单调性；不同底同指数用幂函数或指数函数；中间量法（与 0、1 比较）；作差、作商法。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>函数零点附近的增长</b><span class="d">：x 很大时，指数增长远快于幂函数，幂函数远快于对数函数；存在交点问题常用图象分析。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$\log_a(MN)=\log_aM+\log_aN,\quad \log_a\frac MN=\log_aM-\log_aN,\quad \log_ab=\frac{\log_cb}{\log_ca},\quad a^{\log_aN}=N$$</div>
+<figure class="geo" data-cap="图 3-1 指数函数 y = 2ˣ、y = (1/2)ˣ 与对数函数 y = log₂x 的图象"><script type="text/geo">
+grid step=1 style=grid
+axes xlabel="x" ylabel="y"
+dots off
+point E0 -4 0.06
+point E1 -3 0.125
+point E2 -2 0.25
+point E3 -1 0.5
+point E4 0 1
+point E5 1 2
+point E6 2 4
+point E7 2.5 5.66
+poly E0 E1 E2 E3 E4 E5 E6 E7 style=pkc
+point F0 -4 5.66
+point F1 -3 4
+point F2 -2 2
+point F3 -1 1
+point F4 0 0.5
+point F5 1 0.25
+point F6 2 0.125
+point F7 3 0.06
+poly F0 F1 F2 F3 F4 F5 F6 F7 style=aux
+point G0 0.25 -2
+point G1 0.5 -1
+point G2 1 0
+point G3 2 1
+point G4 4 2
+point G5 8 3
+poly G0 G1 G2 G3 G4 G5 style=soft
+text 2.6 5.2 "y=2^x"
+text 2.6 -1.2 "y=(1/2)^x"
+text 4.6 2.8 "y=log₂x"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>对数的真数必须大于 0，底数大于 0 且不等于 1。</li>
+<li>\(\log_a(MN)\neq\log_aM\cdot\log_aN\)；\(\log_a(M+N)\neq\log_aM+\log_aN\)。</li>
+<li>指数函数、对数函数的底数范围要分类讨论（a &gt; 1 与 0 &lt; a &lt; 1）。</li>
+<li>比较 1 与底数、真数的大小时，利用中间量 0 和 1。</li>
+<li>\(\log_{a^n}b^m=\dfrac mn\log_ab\)，注意系数。</li>
+</ul></div>
+<details class="example"><summary>计算：\(\log_2 8+\log_3 9+\log_5 25+\lg 100\)</summary>
+<div class="sol">= 3 + 2 + 2 + 2 = 9。</div>
+</details>
+<details class="example"><summary>比较 \(a=2^{0.3}\)、\(b=0.3^2\)、\(c=\log_2 0.3\) 的大小</summary>
+<div class="sol">a &gt; 1，0 &lt; b &lt; 1，c &lt; 0，所以 c &lt; b &lt; a。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-04">
+<h2><span class="num">04</span>函数的应用与不等式</h2>
+<p class="framework">函数的零点 → 二分法 → 函数模型 → 二次函数与一元二次不等式 → 基本不等式。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>函数的零点</b><span class="d">：使 f(x) = 0 的实数 x；零点是数不是点；方程 f(x) = 0 的实根 ⇔ 函数 y = f(x) 的零点 ⇔ 图象与 x 轴交点的横坐标。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>零点存在定理</b><span class="d">：f 在 [a, b] 上连续且 f(a)·f(b) &lt; 0，则 (a, b) 内至少有一个零点；只能判断存在，不能判断个数，条件是充分不必要条件。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>零点个数的判断</b><span class="d">：直接求方程；图象法（两个函数图象交点）；单调性 + 零点存在定理。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二分法</b><span class="d">：对连续函数，每次取区间中点，根据 f(中点) 的符号缩小零点所在区间；精确度为 ε 时停止。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>函数模型</b><span class="d">：一次、二次、指数、对数、幂函数模型；增长速度比较：指数 &gt; 幂 &gt; 对数（远期）；拟合与选择。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>一元二次不等式</b><span class="d">：先看二次项系数符号，化为 a &gt; 0；Δ &gt; 0 时“大于取两边，小于取中间”；Δ = 0、Δ &lt; 0 时据开口判断解集。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二次方程根的分布</b><span class="d">：结合图象，用判别式、对称轴位置、端点函数值三个条件；常用于含参不等式恒成立问题。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>基本不等式</b><span class="d">：\(a+b\ge2\sqrt{ab}\)（a, b &gt; 0），当且仅当 a = b 时取等；变形 \(ab\le\left(\dfrac{a+b}{2}\right)^2\)；\(\dfrac{2}{\dfrac1a+\dfrac1b}\le\sqrt{ab}\le\dfrac{a+b}{2}\le\sqrt{\dfrac{a^2+b^2}{2}}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>基本不等式的应用</b><span class="d">：和定积最大，积定和最小；“一正二定三相等”；常见变形：\(x+\dfrac{k}{x}\ge2\sqrt k\)（x &gt; 0）；“乘 1 法”。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分式不等式与高次不等式</b><span class="d">：分式化为整式（移项通分）；高次不等式用穿针引线法，注意重根（偶次幂不穿过）。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$a+b\ge2\sqrt{ab}\ (a,b\gt0),\qquad ax^2+bx+c\gt0\ (a\gt0):\ x\lt x_1 \text{ 或 } x\gt x_2;\quad ax^2+bx+c\lt0:\ x_1\lt x\lt x_2$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>零点存在定理只保证存在，不保证唯一；f(a)·f(b) &gt; 0 时也可能有零点。</li>
+<li>二次不等式含参数时先讨论二次项系数是否为 0。</li>
+<li>基本不等式要求 a、b 均为正，且要注意能否取等号；取不到等号时用单调性求最值。</li>
+<li>“恒成立”问题：\(f(x)\gt a\) 恒成立 ⇔ f(x)<sub>min</sub> &gt; a；\(f(x)\lt a\) 恒成立 ⇔ f(x)<sub>max</sub> &lt; a。</li>
+<li>分式不等式不能直接去分母，要先移项通分。</li>
+</ul></div>
+<details class="example"><summary>求 \(y=x+\dfrac{4}{x-1}\)（x &gt; 1）的最小值</summary>
+<div class="sol">\(y=(x-1)+\dfrac4{x-1}+1\ge2\sqrt4+1=5\)，当 \(x-1=\dfrac4{x-1}\) 即 x = 3 时取等，最小值 5。</div>
+</details>
+<details class="example"><summary>方程 \(|x^2-2x|=a\) 有四个不同实根，求 a 的取值范围</summary>
+<div class="sol">作出 \(y=|x^2-2x|\) 的图象，它有最小值 0（x = 0, 2）和局部最大值 1（x = 1）。水平线 y = a 与图象有 4 个交点需 0 &lt; a &lt; 1。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-05">
+<h2><span class="num">05</span>三角函数</h2>
+<p class="framework">任意角与弧度制 → 三角函数定义 → 诱导公式 → 图象与性质 → 恒等变换 → y = A sin(ωx + φ)。化简与图象变换是重点。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>任意角与弧度制</b><span class="d">：正角、负角、零角；\(1\ \text{rad}=\dfrac{180^\circ}{\pi}\)，\(180^\circ=\pi\ \text{rad}\)；弧长 \(l=|\alpha|r\)，扇形面积 \(S=\dfrac12lr=\dfrac12|\alpha|r^2\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三角函数的定义</b><span class="d">：角 α 终边上一点 P(x, y)，\(r=\sqrt{x^2+y^2}\)，\(\sin\alpha=\dfrac yr\)，\(\cos\alpha=\dfrac xr\)，\(\tan\alpha=\dfrac yx\)；各象限符号“一全正、二正弦、三正切、四余弦”。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>同角关系</b><span class="d">：\(\sin^2\alpha+\cos^2\alpha=1\)，\(\dfrac{\sin\alpha}{\cos\alpha}=\tan\alpha\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>诱导公式</b><span class="d">：奇变偶不变，符号看象限；\(\sin(\pi-\alpha)=\sin\alpha\)，\(\cos(\pi-\alpha)=-\cos\alpha\)，\(\tan(\pi-\alpha)=-\tan\alpha\)，\(\sin(\alpha+\pi)=-\sin\alpha\)，\(\sin\left(\dfrac\pi2-\alpha\right)=\cos\alpha\) 等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正弦、余弦函数的图象与性质</b><span class="d">：定义域 R，值域 [−1, 1]，周期 2π，正切函数周期 π；正弦函数在 \(\left[-\dfrac\pi2+2k\pi,\dfrac\pi2+2k\pi\right]\) 上递增；五点法作图。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>图象变换</b><span class="d">：\(y=A\sin(\omega x+\varphi)\)（A &gt; 0, ω &gt; 0）：振幅 A，周期 \(\dfrac{2\pi}{\omega}\)，相位 ωx + φ，初相 φ；先平移再伸缩与先伸缩再平移的量不同（平移量按 x 的系数换算）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>和差角公式</b><span class="d">：\(\sin(\alpha\pm\beta)=\sin\alpha\cos\beta\pm\cos\alpha\sin\beta\)；\(\cos(\alpha\pm\beta)=\cos\alpha\cos\beta\mp\sin\alpha\sin\beta\)；\(\tan(\alpha\pm\beta)=\dfrac{\tan\alpha\pm\tan\beta}{1\mp\tan\alpha\tan\beta}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二倍角公式</b><span class="d">：\(\sin2\alpha=2\sin\alpha\cos\alpha\)，\(\cos2\alpha=\cos^2\alpha-\sin^2\alpha=2\cos^2\alpha-1=1-2\sin^2\alpha\)，\(\tan2\alpha=\dfrac{2\tan\alpha}{1-\tan^2\alpha}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>降幂与半角公式</b><span class="d">：\(\sin^2\alpha=\dfrac{1-\cos2\alpha}{2}\)，\(\cos^2\alpha=\dfrac{1+\cos2\alpha}{2}\)；\(\sin\alpha\cos\alpha=\dfrac12\sin2\alpha\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>辅助角公式</b><span class="d">：\(a\sin x+b\cos x=\sqrt{a^2+b^2}\sin(x+\varphi)\)，\(\tan\varphi=\dfrac ba\)；是求周期、最值、单调区间的关键。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>积化和差、和差化积</b><span class="d">：\(\sin\alpha\cos\beta=\dfrac12[\sin(\alpha+\beta)+\sin(\alpha-\beta)]\) 等，了解即可。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta,\quad \cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta$$</div>
+<div class="formula">$$\cos2\alpha=2\cos^2\alpha-1=1-2\sin^2\alpha,\quad a\sin x+b\cos x=\sqrt{a^2+b^2}\sin(x+\varphi),\quad T=\frac{2\pi}{\omega}$$</div>
+<figure class="geo mid" data-cap="图 5-1 y = sin x、y = cos x 在 [0, 2π] 上的图象"><script type="text/geo">
+grid step=1 style=grid
+axes xlabel="x" ylabel="y"
+dots off
+point S0 0 0
+point S1 0.5 0.7
+point S2 1 1
+point S3 1.5 0.7
+point S4 2 0
+point S5 2.5 -0.7
+point S6 3 -1
+point S7 3.5 -0.7
+point S8 4 0
+point S9 4.5 0.7
+point S10 5 1
+point S11 5.5 0.7
+point S12 6 0
+poly S0 S1 S2 S3 S4 S5 S6 S7 S8 S9 S10 S11 S12 style=pkc
+point C0 0 1
+point C1 0.5 0.7
+point C2 1 0
+point C3 1.5 -0.7
+point C4 2 -1
+point C5 2.5 -0.7
+point C6 3 0
+point C7 3.5 0.7
+point C8 4 1
+point C9 4.5 0.7
+point C10 5 0
+point C11 5.5 -0.7
+point C12 6 -1
+poly C0 C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 style=aux
+text 5.6 1.3 "y=sin x"
+text 4.2 -1.4 "y=cos x"
+text 3.1 -0.4 "π"
+text 6.2 0.3 "2π"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>诱导公式中“奇变偶不变”指 \(\dfrac\pi2\) 的奇数倍变名，偶数倍不变名。</li>
+<li>\(y=A\sin(\omega x+\varphi)\) 的平移是针对 x 本身：由 y = sin ωx 平移得到 y = sin(ωx + φ) 需左移 \(\left|\dfrac{\varphi}{\omega}\right|\)。</li>
+<li>先用辅助角公式化一，再求周期和最值。</li>
+<li>给值求角时注意角的范围，可能有多解。</li>
+<li>正切函数的定义域不含 \(\dfrac\pi2+k\pi\)，图象不连续。</li>
+</ul></div>
+<details class="example"><summary>化简 \(f(x)=\sin2x+2\sqrt3\cos^2x-\sqrt3\)</summary>
+<div class="sol">\(f(x)=\sin2x+\sqrt3(2\cos^2x-1)=\sin2x+\sqrt3\cos2x=2\sin\left(2x+\dfrac\pi3\right)\)。周期 π，最大值 2。</div>
+</details>
+<details class="example"><summary>已知 \(\sin\alpha=\dfrac35\)，α 是第二象限角，求 \(\cos2\alpha\) 和 \(\sin\left(\alpha+\dfrac\pi4\right)\)</summary>
+<div class="sol">\(\cos\alpha=-\dfrac45\)；\(\cos2\alpha=1-2\sin^2\alpha=1-\dfrac{18}{25}=\dfrac7{25}\)；\(\sin\left(\alpha+\dfrac\pi4\right)=\dfrac{\sqrt2}{2}(\sin\alpha+\cos\alpha)=\dfrac{\sqrt2}{2}\cdot\left(-\dfrac15\right)=-\dfrac{\sqrt2}{10}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-06">
+<h2><span class="num">06</span>平面向量与解三角形</h2>
+<p class="framework">向量概念与线性运算 → 数量积 → 坐标运算 → 正弦定理、余弦定理 → 三角形面积与形状判断。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>向量的概念</b><span class="d">：既有大小又有方向；单位向量、零向量、平行（共线）向量、相等向量、相反向量；向量不能比较大小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>线性运算</b><span class="d">：三角形法则、平行四边形法则；\(\lambda\vec a\)；运算律与实数类似。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>共线定理</b><span class="d">：\(\vec a\parallel\vec b\iff\vec a=\lambda\vec b\)（\(\vec b\ne\vec0\)）；三点共线条件：\(\overrightarrow{AB}=\lambda\overrightarrow{AC}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>基底与分解</b><span class="d">：平面内任意两个不共线的向量可作基底，任一向量可唯一表示为 \(\vec p=\lambda\vec a+\mu\vec b\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>数量积</b><span class="d">：\(\vec a\cdot\vec b=|\vec a||\vec b|\cos\theta\)，θ 为夹角；几何意义：\(|\vec a|\) 与 \(\vec b\) 在 \(\vec a\) 方向上的投影的乘积；结果为实数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>数量积的性质</b><span class="d">：\(\vec a\perp\vec b\iff\vec a\cdot\vec b=0\)；\(\cos\theta=\dfrac{\vec a\cdot\vec b}{|\vec a||\vec b|}\)；\(|\vec a|=\sqrt{\vec a\cdot\vec a}\)；\(|\vec a\cdot\vec b|\le|\vec a||\vec b|\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>坐标运算</b><span class="d">：\(\vec a=(x_1,y_1)\)，\(\vec b=(x_2,y_2)\)：\(\vec a\pm\vec b=(x_1\pm x_2,y_1\pm y_2)\)，\(\vec a\cdot\vec b=x_1x_2+y_1y_2\)，\(|\vec a|=\sqrt{x_1^2+y_1^2}\)；平行 ⇔ \(x_1y_2-x_2y_1=0\)，垂直 ⇔ \(x_1x_2+y_1y_2=0\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>投影向量</b><span class="d">：\(\vec a\) 在 \(\vec b\) 方向上的投影向量为 \(\dfrac{\vec a\cdot\vec b}{|\vec b|^2}\vec b\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正弦定理</b><span class="d">：\(\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}=2R\)（R 为外接圆半径）；已知两角一边、两边及对角（可能两解）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>余弦定理</b><span class="d">：\(a^2=b^2+c^2-2bc\cos A\)；\(\cos A=\dfrac{b^2+c^2-a^2}{2bc}\)；已知三边、两边及夹角；判断三角形形状。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三角形面积公式</b><span class="d">：\(S=\dfrac12ab\sin C=\dfrac12bc\sin A=\dfrac12ac\sin B\)；\(S=\dfrac{abc}{4R}\)；\(S=\dfrac12(a+b+c)r\)（r 为内切圆半径）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>解三角形的常见结论</b><span class="d">：A + B + C = π；\(A\gt B\iff a\gt b\iff\sin A\gt\sin B\)；锐角三角形需三个角均为锐角。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>实际应用</b><span class="d">：测量高度、距离（基线法）、航海方位角问题。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}=2R,\qquad a^2=b^2+c^2-2bc\cos A,\qquad S=\frac12ab\sin C$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>向量数量积的运算不满足结合律：\((\vec a\cdot\vec b)\vec c\neq\vec a(\vec b\cdot\vec c)\)。</li>
+<li>\(\vec a\parallel\vec b\) 与 \(\vec a\perp\vec b\) 的坐标条件不要混淆。</li>
+<li>用正弦定理解“边边角”时要注意多解性，先判断解的个数。</li>
+<li>判断三角形形状时，等式两边约去 \(\sin\) 或 \(\cos\) 前要确认不为零。</li>
+<li>夹角是两向量起点相同时的角，范围 [0, π]。</li>
+</ul></div>
+<details class="example"><summary>已知 \(\vec a=(1,2)\)，\(\vec b=(-3,1)\)，求 \(\vec a\cdot\vec b\) 及夹角</summary>
+<div class="sol">\(\vec a\cdot\vec b=-3+2=-1\)；\(|\vec a|=\sqrt5\)，\(|\vec b|=\sqrt{10}\)，\(\cos\theta=\dfrac{-1}{\sqrt{50}}=-\dfrac{\sqrt2}{10}\)，\(\theta=\pi-\arccos\dfrac{\sqrt2}{10}\)。</div>
+</details>
+<details class="example"><summary>△ABC 中，a = 3，b = 5，C = 60°，求 c 及三角形面积</summary>
+<div class="sol">\(c^2=9+25-2\cdot3\cdot5\cdot\dfrac12=19\)，\(c=\sqrt{19}\)；\(S=\dfrac12\cdot3\cdot5\cdot\dfrac{\sqrt3}{2}=\dfrac{15\sqrt3}{4}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-07">
+<h2><span class="num">07</span>数列</h2>
+<p class="framework">数列的概念 → 等差数列 → 等比数列 → 数列求和方法 → 由递推求通项 → 数列不等式。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>数列的概念</b><span class="d">：按一定顺序排列的数；通项公式 \(a_n\)、递推公式；\(a_n\) 与 \(S_n\) 的关系：\(a_n=\begin{cases}S_1,&n=1\\S_n-S_{n-1},&n\ge2\end{cases}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等差数列</b><span class="d">：\(a_{n+1}-a_n=d\)（常数）；通项 \(a_n=a_1+(n-1)d=a_m+(n-m)d\)；中项 \(2a_{n+1}=a_n+a_{n+2}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等差数列前 n 项和</b><span class="d">：\(S_n=\dfrac{a_1+a_n}{2}n=na_1+\dfrac{n(n-1)}2d\)；\(S_n\) 是 n 的二次函数（d ≠ 0），无常数项。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等差数列的性质</b><span class="d">：若 m + n = p + q 则 \(a_m+a_n=a_p+a_q\)；\(S_n\)、\(S_{2n}-S_n\)、\(S_{3n}-S_{2n}\) 成等差数列；\(a_n\) 为等差的充要条件 \(S_n=An^2+Bn\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等比数列</b><span class="d">：\(\dfrac{a_{n+1}}{a_n}=q\)（q ≠ 0，各项不为 0）；通项 \(a_n=a_1q^{n-1}=a_mq^{n-m}\)；中项 \(a_{n+1}^2=a_na_{n+2}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等比数列前 n 项和</b><span class="d">：\(S_n=\dfrac{a_1(1-q^n)}{1-q}\)（q ≠ 1），q = 1 时 \(S_n=na_1\)；要讨论 q = 1。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等比数列的性质</b><span class="d">：若 m + n = p + q 则 \(a_ma_n=a_pa_q\)；\(S_n\)、\(S_{2n}-S_n\)、\(S_{3n}-S_{2n}\) 成等比数列（\(S_n\neq0\)）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>由递推求通项</b><span class="d">：累加法（\(a_{n+1}=a_n+f(n)\)）；累乘法（\(a_{n+1}=a_nf(n)\)）；构造法（\(a_{n+1}=pa_n+q\)，构造等比 \(\{a_n+\frac{q}{p-1}\}\)）；倒数变换法（\(a_{n+1}=\dfrac{a_n}{pa_n+q}\)）；取倒数或对数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分组求和</b><span class="d">：把数列拆成等差 + 等比分别求和；含 \((-1)^n\) 的分奇偶讨论。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>裂项相消</b><span class="d">：\(\dfrac1{n(n+1)}=\dfrac1n-\dfrac1{n+1}\)；\(\dfrac1{n(n+k)}=\dfrac1k\left(\dfrac1n-\dfrac1{n+k}\right)\)；\(\dfrac1{\sqrt n+\sqrt{n+1}}=\sqrt{n+1}-\sqrt n\)；\(\dfrac1{(2n-1)(2n+1)}=\dfrac12\left(\dfrac1{2n-1}-\dfrac1{2n+1}\right)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>错位相减</b><span class="d">：等差 × 等比型数列，乘公比后相减；注意最后项的符号和除以 (1 − q)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>倒序相加</b><span class="d">：首尾对称的数列，如 \(1+2+\cdots+n\) 的求法。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>数列不等式与放缩</b><span class="d">：证明 \(S_n\lt a\) 常用裂项放缩（分母缩小）；比较 \(a_n\) 与 \(b_n\) 常用作差或作商。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$a_n=a_1+(n-1)d,\quad S_n=\frac{(a_1+a_n)n}{2},\quad a_n=a_1q^{n-1},\quad S_n=\frac{a_1(1-q^n)}{1-q}\ (q\neq1)$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>应用 \(a_n=S_n-S_{n-1}\) 后要验证 n = 1 是否满足，不满足则分段写。</li>
+<li>等比数列求和必须讨论 q = 1。</li>
+<li>等比数列各项均不为 0；常数列是等差数列，非零常数列也是等比数列。</li>
+<li>错位相减时最后别漏项，结果化简后再下结论。</li>
+<li>\(a_n\ge a_{n+1}\) 不是递减数列的严格定义，严格递减要求 \(a_n\gt a_{n+1}\)。</li>
+</ul></div>
+<details class="example"><summary>数列 \(\{a_n\}\) 满足 \(a_1=1\)，\(a_{n+1}=2a_n+1\)，求通项</summary>
+<div class="sol">构造：\(a_{n+1}+1=2(a_n+1)\)，所以 \(a_n+1=2^n\)，\(a_n=2^n-1\)。</div>
+</details>
+<details class="example"><summary>求和：\(S_n=\dfrac1{1\cdot2}+\dfrac1{2\cdot3}+\cdots+\dfrac1{n(n+1)}\)</summary>
+<div class="sol">裂项：\(S_n=1-\dfrac12+\dfrac12-\dfrac13+\cdots+\dfrac1n-\dfrac1{n+1}=1-\dfrac1{n+1}=\dfrac n{n+1}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-08">
+<h2><span class="num">08</span>不等式的性质、证明与放缩</h2>
+<p class="framework">不等式的性质 → 绝对值不等式 → 不等式的证明（比较法、综合法、分析法）→ 常用放缩。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>不等式的性质</b><span class="d">：同向可加；同向同正可乘；两边同乘负数变号；a &gt; b ⇔ a⁻¹ &lt; b⁻¹（a, b &gt; 0）；a &gt; b &gt; 0 ⇒ aⁿ &gt; bⁿ。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>绝对值不等式</b><span class="d">：\(|ab|=|a||b|\)；\(|a|-|b|\le|a\pm b|\le|a|+|b|\)；\(|x|\lt a\iff-a\lt x\lt a\)，\(|x|\gt a\iff x\lt-a\) 或 x &gt; a。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>绝对值三角不等式</b><span class="d">：\(|a+b|\le|a|+|b|\)，当且仅当 ab ≥ 0 时取等；\(|a|-|b|\le|a-b|\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>|x − a| + |x − b| 的最小值</b><span class="d">：当 a ≤ x ≤ b 时取最小值 |a − b|；\(|x-a|-|x-b|\) 的最大值为 |a − b|。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>作差比较法</b><span class="d">：作差 → 变形（因式分解、配方、通分）→ 判断符号 → 结论；变形到能判断符号为止。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>作商比较法</b><span class="d">：两数均为正时，作商与 1 比较。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>综合法与分析法</b><span class="d">：综合法由因导果（从已知、定理出发）；分析法执果索因（要证…只需证…）；分析法的书写格式要规范。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>反证法</b><span class="d">：先假设结论不成立，推出矛盾；适用于“至少”“至多”“唯一”型命题。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常用放缩</b><span class="d">：\(\dfrac1{n^2}\lt\dfrac1{n(n-1)}=\dfrac1{n-1}-\dfrac1n\)（n ≥ 2）；\(\ln x\lt x-1\)（x &gt; 0）；\(e^x\ge x+1\)；\(\sqrt{n(n+1)}\lt n+\dfrac12\)；\(\dfrac{1}{\sqrt n}\lt\dfrac{2}{\sqrt n+\sqrt{n-1}}=2(\sqrt n-\sqrt{n-1})\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>恒成立与能成立</b><span class="d">：\(f(x)\gt a\) 恒成立 ⇔ f<sub>min</sub> &gt; a；存在 x 使 f(x) &gt; a ⇔ f<sub>max</sub> &gt; a；双变量问题常转化为函数最值。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$|a|-|b|\le|a\pm b|\le|a|+|b|,\qquad \frac1{n^2}\lt\frac1{n-1}-\frac1n,\qquad \ln x\le x-1,\quad e^x\ge x+1$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>同向不等式只能相加，不能相减；同向同正才能相乘。</li>
+<li>\(|x-a|+|x-b|\) 的最小值在 a、b 之间取得，不是在端点。</li>
+<li>分析法每一步都要是“只需证”的等价或充分关系。</li>
+<li>放缩时要注意放缩方向和能否求和（裂项）。</li>
+<li>“存在”与“恒成立”的转化方向相反。</li>
+</ul></div>
+<details class="example"><summary>求 \(f(x)=|x-1|+|x+2|\) 的最小值</summary>
+<div class="sol">几何意义：到 1 和 −2 的距离之和，当 −2 ≤ x ≤ 1 时最小，为 3。</div>
+</details>
+<details class="example"><summary>证明：\(a,b\gt0\) 时 \(\dfrac{a}{\sqrt b}+\dfrac{b}{\sqrt a}\ge\sqrt a+\sqrt b\)</summary>
+<div class="sol">分析法：只需证 \(\dfrac{a\sqrt a+b\sqrt b}{\sqrt{ab}}\ge\sqrt a+\sqrt b\)，即 \(a\sqrt a+b\sqrt b\ge\sqrt{ab}(\sqrt a+\sqrt b)=a\sqrt b+b\sqrt a\)，即 \((a-b)(\sqrt a-\sqrt b)\ge0\)，显然成立。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-09">
+<h2><span class="num">09</span>立体几何与空间向量</h2>
+<p class="framework">空间几何体（柱、锥、台、球）→ 位置关系与判定 → 空间向量 → 线线、线面、面面的夹角与距离。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>空间几何体的表面积与体积</b><span class="d">：柱体 \(V=Sh\)；锥体 \(V=\dfrac13Sh\)；台体 \(V=\dfrac13(S+\sqrt{SS'}+S')h\)；球 \(V=\dfrac43\pi R^3\)，\(S=4\pi R^2\)；圆锥侧面积 \(\pi rl\)，圆台侧面积 \(\pi(r+r')l\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>斜二测画法</b><span class="d">：x 轴水平、y 轴与 x 轴成 45°（或 135°），长度减半，z 轴竖直；直观图面积是原图的 \(\dfrac{\sqrt2}{4}\) 倍。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三视图</b><span class="d">：正视图、侧视图、俯视图，长对正、高平齐、宽相等；由三视图还原几何体。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平面的基本性质</b><span class="d">：三个公理：不共线三点确定一个平面；直线在平面内的判定；两平面相交则交线为一条直线；推论：两条相交（平行）直线确定一个平面。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>空间直线的位置关系</b><span class="d">：相交、平行、异面；异面直线所成的角（平移后求，范围 (0, 90°]）；公理 4：平行于同一直线的两直线平行；等角定理。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直线与平面平行</b><span class="d">：判定：平面外一条直线与平面内一条直线平行；性质：线面平行则线与交线平行。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直线与平面垂直</b><span class="d">：判定：直线垂直于平面内两条相交直线；性质：垂直则垂直于平面内所有直线；三垂线定理及其逆定理。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平面与平面平行</b><span class="d">：判定：一个平面内两条相交直线分别平行于另一个平面；性质：平行则分别与第三个平面的交线平行。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平面与平面垂直</b><span class="d">：判定：一个平面经过另一个平面的一条垂线；性质：垂直则一个平面内垂直于交线的直线垂直于另一个平面。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>空间向量</b><span class="d">：坐标运算 \(\vec a\pm\vec b\)，\(\vec a\cdot\vec b=x_1x_2+y_1y_2+z_1z_2\)；\(|\vec a|=\sqrt{x^2+y^2+z^2}\)；共线 \(\vec a=\lambda\vec b\)；共面 \(\vec p=x\vec a+y\vec b\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>法向量</b><span class="d">：垂直于平面的向量；设 \(\vec n=(x,y,z)\) 与平面内两条相交直线的方向向量垂直，解方程组取一组解。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>线面角</b><span class="d">：直线与平面所成角 θ 满足 \(\sin\theta=\dfrac{|\vec a\cdot\vec n|}{|\vec a||\vec n|}\)（\(\vec a\) 为方向向量，\(\vec n\) 为法向量）；范围 [0, 90°]。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二面角</b><span class="d">：\(\cos\theta=\dfrac{\vec n_1\cdot\vec n_2}{|\vec n_1||\vec n_2|}\)，需要结合图形判断取 θ 还是 π − θ；范围 [0, 180°]。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>点到平面的距离</b><span class="d">：\(d=\dfrac{|\overrightarrow{PA}\cdot\vec n|}{|\vec n|}\)，P 为平面外一点，A 为平面内一点。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>球的截面与内切外接</b><span class="d">：截面圆半径 \(r=\sqrt{R^2-d^2}\)；长方体外接球 \(2R=\sqrt{a^2+b^2+c^2}\)；正方体内切球半径为棱长一半；直棱柱外接球：底面外接圆半径 R₁ 与高 h，\(R^2=R_1^2+\left(\dfrac h2\right)^2\)。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$V_{球}=\frac43\pi R^3,\quad S_{球}=4\pi R^2,\quad \sin\theta_{线面}=\frac{|\vec a\cdot\vec n|}{|\vec a||\vec n|},\quad \cos\theta_{二面角}=\frac{\vec n_1\cdot\vec n_2}{|\vec n_1||\vec n_2|},\quad d=\frac{|\overrightarrow{PA}\cdot\vec n|}{|\vec n|}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>线面角用正弦，二面角用余弦；二面角要判断是锐角还是钝角。</li>
+<li>“直线垂直于平面内无数条直线”不能推出线面垂直，必须是两条相交直线。</li>
+<li>异面直线所成角范围是 (0°, 90°]，平移求角后若为钝角取其补角。</li>
+<li>建系时坐标轴选在三条两两垂直的棱上，写出点的坐标要准确。</li>
+<li>三视图中的虚线表示不可见轮廓，不能遗漏。</li>
+</ul></div>
+<details class="example"><summary>正方体 ABCD-A₁B₁C₁D₁ 棱长为 1，求直线 BD₁ 与平面 ABCD 所成角</summary>
+<div class="sol">建系 D(0,0,0)，A(1,0,0)，B(1,1,0)，C(0,1,0)，D₁(0,0,1)；\(\overrightarrow{BD_1}=(-1,-1,1)\)，平面 ABCD 法向量 \(\vec n=(0,0,1)\)；\(\sin\theta=\dfrac{1}{\sqrt3}=\dfrac{\sqrt3}{3}\)，\(\theta=\arcsin\dfrac{\sqrt3}{3}\)。</div>
+</details>
+<details class="example"><summary>长方体的长、宽、高分别为 3、4、5，求外接球的表面积</summary>
+<div class="sol">\(2R=\sqrt{9+16+25}=\sqrt{50}\)，\(R^2=\dfrac{50}{4}=12.5\)，\(S=4\pi R^2=50\pi\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-10">
+<h2><span class="num">10</span>直线与圆</h2>
+<p class="framework">直线的方程 → 位置关系 → 距离公式 → 圆的方程 → 直线与圆、圆与圆的位置关系。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直线的倾斜角与斜率</b><span class="d">：倾斜角范围 [0°, 180°)；斜率 \(k=\tan\alpha=\dfrac{y_2-y_1}{x_2-x_1}\)（x₁ ≠ x₂）；垂直于 x 轴的直线斜率不存在。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直线方程的五种形式</b><span class="d">：点斜式 \(y-y_0=k(x-x_0)\)；斜截式 \(y=kx+b\)；两点式；截距式；一般式 \(Ax+By+C=0\)（A、B 不同时为 0）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>两条直线的位置关系</b><span class="d">：平行 ⇔ \(k_1=k_2\) 且 \(b_1\neq b_2\)；垂直 ⇔ \(k_1k_2=-1\)；一般式：平行 ⇔ \(\dfrac{A_1}{A_2}=\dfrac{B_1}{B_2}\neq\dfrac{C_1}{C_2}\)，垂直 ⇔ \(A_1A_2+B_1B_2=0\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>夹角与到角</b><span class="d">：\(\tan\theta=\left|\dfrac{k_2-k_1}{1+k_1k_2}\right|\)（夹角）；\(\tan\varphi=\dfrac{k_2-k_1}{1+k_1k_2}\)（l₁ 到 l₂ 的角）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>距离公式</b><span class="d">：两点间 \(d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\)；点到直线 \(d=\dfrac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}\)；两平行线间 \(d=\dfrac{|C_1-C_2|}{\sqrt{A^2+B^2}}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>圆的方程</b><span class="d">：标准式 \((x-a)^2+(y-b)^2=r^2\)；一般式 \(x^2+y^2+Dx+Ey+F=0\)（\(D^2+E^2-4F\gt0\)），圆心 \(\left(-\dfrac D2,-\dfrac E2\right)\)，半径 \(\dfrac12\sqrt{D^2+E^2-4F}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直线与圆的位置关系</b><span class="d">：几何法：圆心到直线的距离 d 与 r 比较（d &lt; r 相交，d = r 相切，d &gt; r 相离）；代数法：判别式；弦长 \(=2\sqrt{r^2-d^2}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>圆与圆的位置关系</b><span class="d">：圆心距 d 与 r₁、r₂ 比较：d &gt; r₁ + r₂ 外离，d = r₁ + r₂ 外切，|r₁ − r₂| &lt; d &lt; r₁ + r₂ 相交，d = |r₁ − r₂| 内切，d &lt; |r₁ − r₂| 内含；公共弦方程：两圆方程相减。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>切线方程</b><span class="d">：过圆上一点 (x₀, y₀) 的切线：\((x_0-a)(x-a)+(y_0-b)(y-b)=r^2\)；过圆外一点设切线方程，用 d = r 求斜率（注意斜率不存在的切线）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>与圆有关的最值</b><span class="d">：圆上点到直线的距离最值：d ± r；过定点的弦长最值；利用圆的几何性质（对称、垂径定理）。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$d=\frac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}},\qquad (x-a)^2+(y-b)^2=r^2,\qquad \text{弦长}=2\sqrt{r^2-d^2}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>设直线方程点斜式时不要遗漏斜率不存在的直线。</li>
+<li>圆的一般式要满足 D² + E² − 4F &gt; 0。</li>
+<li>用几何法判断直线与圆的位置关系比代数法简便，优先用几何法。</li>
+<li>两圆相交时公共弦所在直线方程由两圆方程相减得到（二次项系数需相同）。</li>
+<li>过圆外一点求切线有两条，斜率不存在的情况要单独讨论。</li>
+</ul></div>
+<details class="example"><summary>求过点 (1, 2) 且与圆 \(x^2+y^2=5\) 相切的直线方程</summary>
+<div class="sol">点在圆上，切线方程 \(x+2y=5\)，即 x + 2y − 5 = 0。</div>
+</details>
+<details class="example"><summary>直线 \(y=x+1\) 与圆 \(x^2+y^2=4\) 相交，求弦长</summary>
+<div class="sol">圆心到直线距离 \(d=\dfrac{1}{\sqrt2}\)，弦长 \(=2\sqrt{4-\dfrac12}=2\sqrt{\dfrac72}=\sqrt{14}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-11">
+<h2><span class="num">11</span>圆锥曲线</h2>
+<p class="framework">椭圆 → 双曲线 → 抛物线 → 直线与圆锥曲线 → 弦长、中点弦、定点定值、范围最值问题。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>椭圆的定义</b><span class="d">：到两定点 F₁、F₂ 的距离之和为常数 2a（2a &gt; |F₁F₂|）的点的轨迹；\(a^2=b^2+c^2\)；离心率 \(e=\dfrac ca\in(0,1)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>椭圆的标准方程</b><span class="d">：\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)（焦点在 x 轴）；\(\dfrac{y^2}{a^2}+\dfrac{x^2}{b^2}=1\)（焦点在 y 轴）；a &gt; b &gt; 0。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>双曲线的定义</b><span class="d">：到两定点距离之差的绝对值为常数 2a（0 &lt; 2a &lt; |F₁F₂|）的点的轨迹；\(c^2=a^2+b^2\)；\(e=\dfrac ca\gt1\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>双曲线的标准方程与渐近线</b><span class="d">：\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)，渐近线 \(y=\pm\dfrac ba x\)；等轴双曲线 e = √2；离心率与渐近线倾斜角的关系 \(\sin\theta=\dfrac{b}{c}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>抛物线的定义与方程</b><span class="d">：到定点 F 与定直线 l 距离相等的点的轨迹；\(y^2=2px\)（焦点 \(\left(\dfrac p2,0\right)\)，准线 \(x=-\dfrac p2\)）；\(y^2=-2px\)，\(x^2=2py\)，\(x^2=-2py\)；e = 1。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>抛物线的焦点弦</b><span class="d">：\(y^2=2px\) 的焦点弦长 \(=x_1+x_2+p=\dfrac{2p}{\sin^2\theta}\)（θ 为倾斜角）；\(|AF\|=x_A+\dfrac p2\)；\(\dfrac1{|AF|}+\dfrac1{|BF|}=\dfrac2p\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>统一定义</b><span class="d">：到定点与定直线距离之比为常数 e 的点的轨迹；e &lt; 1 椭圆，e = 1 抛物线，e &gt; 1 双曲线；第二定义（准线）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直线与圆锥曲线的位置关系</b><span class="d">：联立方程，用判别式；注意二次项系数是否为 0（直线与双曲线渐近线平行、与抛物线对称轴平行时只有一个交点）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>弦长公式</b><span class="d">：\(|AB|=\sqrt{1+k^2}\,|x_1-x_2|=\sqrt{1+k^2}\sqrt{(x_1+x_2)^2-4x_1x_2}\)；也可 \(\sqrt{1+\dfrac1{k^2}}|y_1-y_2|\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中点弦（点差法）</b><span class="d">：椭圆 \(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\) 中，弦的中点 (x₀, y₀) 与斜率满足 \(k=-\dfrac{b^2x_0}{a^2y_0}\)；双曲线 \(k=\dfrac{b^2x_0}{a^2y_0}\)；抛物线 \(y^2=2px\) 中 \(k=\dfrac p{y_0}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>韦达定理设而不求</b><span class="d">：联立后得 \(x_1+x_2\)、\(x_1x_2\)，将目标量化为 x₁+x₂、x₁x₂ 的式子；注意 Δ &gt; 0 的检验。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>定点、定值、最值问题</b><span class="d">：特殊值探路再证明；设参数表示直线；用函数或不等式求最值；面积问题的常用表达 \(\dfrac12|AB|\cdot d\)。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$\frac{x^2}{a^2}+\frac{y^2}{b^2}=1\ (a^2=b^2+c^2),\quad \frac{x^2}{a^2}-\frac{y^2}{b^2}=1\ (c^2=a^2+b^2),\quad y^2=2px,\quad |AB|=\sqrt{1+k^2}\,|x_1-x_2|$$</div>
+<div class="tbl-wrap"><table>
+<thead><tr><th>曲线</th><th>标准方程</th><th>焦点</th><th>离心率</th><th>范围</th></tr></thead>
+<tbody>
+<tr><td>椭圆</td><td>\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</td><td>(±c, 0)</td><td>\(e=\dfrac ca\lt1\)</td><td>|x| ≤ a，|y| ≤ b</td></tr>
+<tr><td>双曲线</td><td>\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)</td><td>(±c, 0)</td><td>\(e=\dfrac ca\gt1\)</td><td>|x| ≥ a</td></tr>
+<tr><td>抛物线</td><td>\(y^2=2px\)</td><td>\(\left(\dfrac p2,0\right)\)</td><td>e = 1</td><td>x ≥ 0</td></tr>
+</tbody>
+</table></div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>椭圆中 a² − c² = b²，双曲线中 c² − a² = b²，不要混淆；a、b、c 的大小关系不同。</li>
+<li>椭圆焦点位置看分母大小，双曲线看谁的系数为正，抛物线看一次项。</li>
+<li>联立方程后必须验证 Δ &gt; 0 及二次项系数不为 0。</li>
+<li>双曲线中 a 与 b 没有大小关系，不要套用椭圆的 a &gt; b。</li>
+<li>抛物线的焦点弦公式、点差法结论要记准。</li>
+</ul></div>
+<details class="example"><summary>椭圆 \(\dfrac{x^2}{4}+y^2=1\) 的左右焦点为 F₁、F₂，P 为椭圆上一点，|PF₁| = 1，求 |PF₂|</summary>
+<div class="sol">由定义 |PF₁| + |PF₂| = 2a = 4，所以 |PF₂| = 3。</div>
+</details>
+<details class="example"><summary>过点 (1, 0) 的直线 l 与抛物线 y² = 4x 交于 A、B 两点，求 \(\overrightarrow{OA}\cdot\overrightarrow{OB}\)</summary>
+<div class="sol">设 l: x = my + 1，代入 y² = 4(my + 1) 得 y² − 4my − 4 = 0，y₁y₂ = −4，x₁x₂ = (y₁²/4)(y₂²/4) = (y₁y₂)²/16 = 1；\(\overrightarrow{OA}\cdot\overrightarrow{OB}=x_1x_2+y_1y_2=1-4=-3\)（定点）。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-12">
+<h2><span class="num">12</span>统计与成对数据分析</h2>
+<p class="framework">随机抽样 → 用样本估计总体 → 百分位数 → 成对数据的统计相关性与回归分析 → 一元线性回归模型。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>随机抽样</b><span class="d">：简单随机抽样（抽签法、随机数法）；分层抽样（按比例抽取）；分层抽样中各层样本数之比等于各层个体数之比。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>频率分布直方图</b><span class="d">：纵轴为频率/组距，各矩形面积之和为 1；频率 = 矩形面积；小矩形越高表示数据越集中。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>数字特征</b><span class="d">：众数、中位数、平均数、方差、标准差；直方图中众数取最高矩形底边中点，中位数左侧面积等于 0.5；方差 \(s^2=\dfrac1n\sum(x_i-\bar x)^2\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>百分位数</b><span class="d">：第 p 百分位数：有 p% 的数据小于等于它；计算时先排序，再找位置 \(n\cdot p\%\)（整数取平均）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>样本平均数与方差的线性变换</b><span class="d">：\(y_i=ax_i+b\) 时 \(\bar y=a\bar x+b\)，\(s_y^2=a^2s_x^2\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>成对数据的相关关系</b><span class="d">：散点图；正相关、负相关；相关系数 \(r=\dfrac{\sum(x_i-\bar x)(y_i-\bar y)}{\sqrt{\sum(x_i-\bar x)^2\sum(y_i-\bar y)^2}}\)，|r| ≤ 1，|r| 越大线性相关越强。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>一元线性回归模型</b><span class="d">：\(\hat y=\hat bx+\hat a\)，\(\hat b=\dfrac{\sum(x_i-\bar x)(y_i-\bar y)}{\sum(x_i-\bar x)^2}\)，\(\hat a=\bar y-\hat b\bar x\)；回归直线过样本中心点 \((\bar x,\bar y)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>独立性检验</b><span class="d">：2×2 列联表；\(\chi^2=\dfrac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}\)；与临界值比较判断是否有关（犯错误的概率）。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$\bar x=\frac1n\sum x_i,\quad s^2=\frac1n\sum(x_i-\bar x)^2,\quad \hat b=\frac{\sum(x_i-\bar x)(y_i-\bar y)}{\sum(x_i-\bar x)^2},\quad \hat a=\bar y-\hat b\bar x,\quad \chi^2=\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>频率分布直方图的纵轴是频率/组距，不是频率。</li>
+<li>方差说明数据的离散程度，方差越小越稳定。</li>
+<li>回归直线不一定经过样本数据点，但一定经过 \((\bar x,\bar y)\)。</li>
+<li>相关系数 r 与回归系数 \(\hat b\) 同号。</li>
+<li>独立性检验的结论是“有 X% 的把握认为相关”，不是“一定相关”。</li>
+</ul></div>
+<details class="example"><summary>样本数据 2, 4, 6, 8 的平均数与方差</summary>
+<div class="sol">平均数 5；方差 \(=\dfrac14[(−3)^2+(−1)^2+1^2+3^2]=5\)。</div>
+</details>
+</section>
+
+<!-- CHAPTERS -->
+
+</main>
+<button class="backtop" aria-label="回到顶部">↑</button>
+<footer class="page">高中数理化总复习 · 数学</footer>
+<script src="assets/katex/katex.min.js"></script>
+<script src="assets/katex/mhchem.min.js"></script>
+<script src="assets/katex/auto-render.min.js"></script>
+<script src="assets/markdown-geo.js"></script>
+<script src="assets/geo.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

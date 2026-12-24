@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高中物理总复习 · 高中数理化总复习</title>
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-subject="hphysics">
+<header class="topbar"><div class="bar-inner">
+  <a class="home" href="index.html">‹ 首页</a>
+  <h1>高中物理总复习</h1>
+  <div class="progress-track"><div class="progress-fill"></div></div>
+  <div class="progress-text"><span class="n">正在统计…</span><button type="button" data-reset>重置本学科</button></div>
+</div></header>
+<main class="wrap">
+<p class="lead">按人教版（2019）必修第一、二册与选择性必修第一、二、三册整理，公式均附单位。每条知识点前的圆圈可勾选「已掌握」，记录保存在本机浏览器里。</p>
+<details class="toc" open><summary>目录（共 16 章）</summary><ol>
+  <li><a href="#hphysics-01"><span class="n">01</span>运动的描述</a></li>
+  <li><a href="#hphysics-02"><span class="n">02</span>匀变速直线运动</a></li>
+  <li><a href="#hphysics-03"><span class="n">03</span>相互作用——力</a></li>
+  <li><a href="#hphysics-04"><span class="n">04</span>牛顿运动定律</a></li>
+  <li><a href="#hphysics-05"><span class="n">05</span>曲线运动</a></li>
+  <li><a href="#hphysics-06"><span class="n">06</span>万有引力与航天</a></li>
+  <li><a href="#hphysics-07"><span class="n">07</span>机械能守恒定律</a></li>
+  <li><a href="#hphysics-08"><span class="n">08</span>动量守恒定律</a></li>
+  <li><a href="#hphysics-09"><span class="n">09</span>机械振动</a></li>
+  <li><a href="#hphysics-10"><span class="n">10</span>机械波</a></li>
+  <li><a href="#hphysics-11"><span class="n">11</span>光</a></li>
+  <li><a href="#hphysics-12"><span class="n">12</span>安培力与洛伦兹力</a></li>
+  <li><a href="#hphysics-13"><span class="n">13</span>电磁感应</a></li>
+  <li><a href="#hphysics-14"><span class="n">14</span>交变电流与电磁振荡</a></li>
+  <li><a href="#hphysics-15"><span class="n">15</span>热学</a></li>
+  <li><a href="#hphysics-16"><span class="n">16</span>原子物理</a></li>
+</ol></details>
+
+<section class="chapter" id="hphysics-01">
+<h2><span class="num">01</span>运动的描述</h2>
+<p class="framework">质点、参考系、坐标系 → 位移与路程 → 速度与速率 → 加速度。区分矢量与标量是本章的关键。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>质点</b><span class="d">：用来代替物体的有质量的点，是理想化模型；物体的大小、形状在所研究问题中可忽略时可视为质点。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>参考系</b><span class="d">：描述运动时选作标准的另一物体；同一物体相对不同参考系的运动可能不同，通常取地面。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>时刻与时间间隔</b><span class="d">：时刻对应时间轴上的一点，时间间隔对应一段；“第 3 s 内”是时间间隔，“第 3 s 末”是时刻。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>位移与路程</b><span class="d">：位移是由初位置指向末位置的有向线段（矢量），路程是轨迹长度（标量）；只有单向直线运动时两者大小相等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>矢量与标量</b><span class="d">：既有大小又有方向的量是矢量（位移、速度、力、加速度）；只有大小没有方向的量是标量（路程、时间、质量、功、能量）；矢量的合成遵循平行四边形定则。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>速度</b><span class="d">：位移与所用时间之比 \(v=\dfrac{\Delta x}{\Delta t}\)，是矢量，方向为运动方向；单位 m/s。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平均速度与瞬时速度</b><span class="d">：平均速度对应一段位移或时间；瞬时速度对应某一时刻或位置；速率是瞬时速度的大小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平均速率</b><span class="d">：路程与时间之比，是标量；不等于平均速度的大小（除单向直线运动外）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>加速度</b><span class="d">：速度变化量与所用时间之比 \(a=\dfrac{\Delta v}{\Delta t}\)，是矢量，方向与 Δv 方向相同；单位 m/s²；描述速度变化的快慢。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>速度、加速度的关系</b><span class="d">：a 与 v 同向时加速，反向时减速；a 大不代表速度大，v 大不代表 a 大；a = 0 时速度不变。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>x-t 图象</b><span class="d">：斜率表示速度；水平直线表示静止，倾斜直线表示匀速运动，曲线表示变速运动。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>v-t 图象</b><span class="d">：斜率表示加速度；面积表示位移；图线相交表示速度相同（不是相遇）。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$v=\frac{\Delta x}{\Delta t},\qquad a=\frac{\Delta v}{\Delta t}=\frac{v-v_0}{t}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>质点不是“很小的点”，地球绕太阳公转时可视为质点，研究自转时不能。</li>
+<li>位移是矢量，路程是标量；位移的大小 ≤ 路程。</li>
+<li>平均速度不是速度的平均值，必须用总位移除以总时间。</li>
+<li>加速度方向与速度变化量方向相同，不一定与速度方向相同；减速时 a 与 v 反向。</li>
+<li>“速度变化大”不等于“加速度大”，还要看时间。</li>
+</ul></div>
+<details class="example"><summary>某物体沿直线从 A 到 B 再返回 A，全程 400 m，用时 40 s，求全程的位移和平均速度、平均速率</summary>
+<div class="sol">回到出发点，位移为 0，平均速度为 0；路程 400 m，平均速率 = 400 ÷ 40 = 10 m/s。</div>
+</details>
+<details class="example"><summary>一物体速度从 3 m/s 增加到 9 m/s 用了 3 s，求加速度；若 3 s 内从 9 m/s 减到 3 m/s 呢？</summary>
+<div class="sol">加速：\(a=(9-3)/3=2\ \text{m/s}^2\)，方向与速度同向；减速：\(a=(3-9)/3=-2\ \text{m/s}^2\)，负号表示与初速度方向相反。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-02">
+<h2><span class="num">02</span>匀变速直线运动</h2>
+<p class="framework">三个基本公式 + 两个重要推论 + 自由落体。图象法和逆向思维是解题利器。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>匀变速直线运动</b><span class="d">：加速度恒定不变的直线运动；a 与 v 同向为匀加速，反向为匀减速。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>速度公式</b><span class="d">：\(v=v_0+at\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>位移公式</b><span class="d">：\(x=v_0t+\dfrac12at^2\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>速度—位移关系</b><span class="d">：\(v^2-v_0^2=2ax\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平均速度推论</b><span class="d">：\(\bar v=\dfrac{v_0+v}{2}=\dfrac{x}{t}\)，匀变速直线运动中平均速度等于中间时刻的瞬时速度。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中间位置速度</b><span class="d">：\(v_{x/2}=\sqrt{\dfrac{v_0^2+v^2}{2}}\)，且 \(v_{x/2}\ge v_{t/2}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>连续相等时间内的位移差</b><span class="d">：\(\Delta x=aT^2\)（恒量），可推广 \(x_m-x_n=(m-n)aT^2\)；用打点计时器测加速度。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>初速度为零的匀加速直线运动的比例关系</b><span class="d">：1T 末、2T 末、3T 末速度之比 1:2:3；前 1T、前 2T、前 3T 位移之比 1:4:9；第 1T、第 2T、第 3T 内位移之比 1:3:5。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>自由落体运动</b><span class="d">：初速度为零、只受重力的运动，\(v=gt\)，\(h=\dfrac12gt^2\)，\(v^2=2gh\)；g 取 9.8 m/s²。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>竖直上抛运动</b><span class="d">：加速度为 g 的匀减速直线运动；上升时间 \(t=v_0/g\)，最大高度 \(h=v_0^2/2g\)，落回原处速度大小与初速度相同；可分段处理或整体用匀变速公式（取向上为正）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>刹车问题</b><span class="d">：先求停车时间 \(t=v_0/a\)，若所给时间超过停车时间，位移按停车时间计算。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>打点计时器</b><span class="d">：电磁打点计时器用 4～6 V 交流电，电火花计时器用 220 V 交流电；每 2 个间隔取一个计数点时 T = 0.1 s；先释放纸带再接通电源是错误操作。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>追及相遇问题</b><span class="d">：速度相等时距离最远（追不上）或最近；相遇条件是位移关系满足 \(x_1=x_0+x_2\)；可用图象辅助。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$v=v_0+at,\quad x=v_0t+\frac12at^2,\quad v^2-v_0^2=2ax,\quad \bar v=\frac{v_0+v}{2}$$</div>
+<div class="formula">$$\Delta x=aT^2,\qquad h=\frac12gt^2,\quad v=gt,\quad v^2=2gh$$</div>
+<figure class="geo mid" data-cap="图 2-1 v-t 图象：斜率为加速度，图线与时间轴围成的面积为位移"><script type="text/geo">
+grid step=1 style=grid
+axes xlabel="t/s" ylabel="v/(m·s⁻¹)"
+dots off
+point O 0 1
+point P 5 5
+segment O P style=pkc
+segment O P style=pkc
+point Q 5 1
+segment O Q style=aux
+point R 5 1
+text 2.2 2.6 "斜率 = a"
+text 2.5 0.3 "面积 = 位移 x"
+text 5.3 5 "v"
+text 0.4 0.7 "v₀"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>公式都是矢量式，先规定正方向，与正方向相反的量取负值。</li>
+<li>刹车问题要先判断是否已停下，不能直接代位移公式。</li>
+<li>v-t 图象中图线相交表示速度相等，不是相遇；x-t 图象中相交才是相遇。</li>
+<li>\(\bar v=\dfrac{v_0+v}{2}\) 只适用于匀变速直线运动。</li>
+<li>逆向处理匀减速到零的运动，可视为初速度为零的匀加速运动。</li>
+</ul></div>
+<details class="example"><summary>汽车以 20 m/s 行驶，刹车后以 5 m/s² 的加速度减速，求 6 s 内的位移</summary>
+<div class="sol">停车时间 \(t=20/5=4\ \text{s}\lt6\ \text{s}\)，所以 6 s 内位移 = 4 s 内位移：\(x=\dfrac{v_0^2}{2a}=\dfrac{400}{10}=40\ \text{m}\)。</div>
+</details>
+<details class="example"><summary>物体从静止开始做匀加速直线运动，第 3 s 内位移为 15 m，求加速度和前 3 s 的位移</summary>
+<div class="sol">第 3 s 内位移 \(=\dfrac12a(3^2-2^2)=\dfrac52a=15\)，\(a=6\ \text{m/s}^2\)；前 3 s 位移 \(\dfrac12\times6\times9=27\ \text{m}\)。</div>
+</details>
+<details class="example"><summary>小球从 45 m 高处自由下落，g 取 10 m/s²，求落地时间和落地速度</summary>
+<div class="sol">\(h=\dfrac12gt^2\)，\(t=\sqrt{2h/g}=3\ \text{s}\)；\(v=gt=30\ \text{m/s}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-03">
+<h2><span class="num">03</span>相互作用——力</h2>
+<p class="framework">重力、弹力、摩擦力三种常见力 → 力的合成与分解 → 共点力平衡。受力分析是整个力学的基础。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>重力</b><span class="d">：\(G=mg\)，方向竖直向下；重心不一定在物体上；g 随纬度和高度变化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>弹力</b><span class="d">：发生弹性形变的物体对与之接触的物体产生的作用力；方向与形变方向相反、垂直于接触面（或沿绳）；压力、支持力、拉力都是弹力。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>弹力有无的判断</b><span class="d">：条件是直接接触且发生弹性形变；可用假设法（撤去某物看状态是否改变）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>胡克定律</b><span class="d">：弹性限度内，弹簧的弹力与形变量成正比 \(F=kx\)；k 是劲度系数，单位 N/m。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>摩擦力</b><span class="d">：滑动摩擦力 \(F=\mu F_N\)，方向与相对运动方向相反；μ 是动摩擦因数，与材料和粗糙程度有关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>静摩擦力</b><span class="d">：大小介于 0 和最大静摩擦力之间，由平衡条件或牛顿第二定律求解；方向与相对运动趋势方向相反。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>摩擦力方向</b><span class="d">：与相对运动（趋势）方向相反，不一定与运动方向相反；摩擦力可以是动力。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>力的合成</b><span class="d">：平行四边形定则：以两力为邻边作平行四边形，对角线表示合力；合力范围 \(|F_1-F_2|\le F\le F_1+F_2\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>两个力合成的大小</b><span class="d">：\(F=\sqrt{F_1^2+F_2^2+2F_1F_2\cos\theta}\)；θ = 90° 时 \(F=\sqrt{F_1^2+F_2^2}\)；θ = 120° 且 \(F_1=F_2\) 时 F = F₁ = F₂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>力的分解</b><span class="d">：力的合成的逆运算；按实际效果分解，常用正交分解法：把力沿 x、y 轴分解为 \(F_x=F\cos\theta\)、\(F_y=F\sin\theta\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>共点力平衡</b><span class="d">：物体所受合力为零，即 \(\sum F=0\)，正交分解后 \(\sum F_x=0\)、\(\sum F_y=0\)；三力平衡时任意两力的合力与第三个力等大反向。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>动态平衡</b><span class="d">：可用图解法（力的三角形）、解析法或相似三角形法分析某个力变化时各力的变化。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$F=kx,\qquad F=\mu F_N,\qquad F=\sqrt{F_1^2+F_2^2+2F_1F_2\cos\theta},\qquad \sum F_x=0,\ \sum F_y=0$$</div>
+<figure class="geo mid" data-cap="图 3-1 力的合成：平行四边形定则，F 为 F₁ 与 F₂ 的合力"><script type="text/geo">
+point O 0 0
+point A 3 0
+point B 1 2
+point C 4 2
+segment O A style=pkc
+segment O B style=pkc
+segment O C style=ink
+segment A C style=soft
+segment B C style=soft
+text 1.4 -0.4 "F₁"
+text 0.1 1.3 "F₂"
+text 2.3 1.2 "F"
+label O "O" pos=belowleft
+label A "A" pos=belowright
+label B "B" pos=aboveleft
+label C "C" pos=aboveright
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>摩擦力方向与相对运动方向相反，不是与运动方向相反；传送带上的物体可能受与运动方向相同的摩擦力。</li>
+<li>滑动摩擦力 \(F=\mu F_N\) 中 \(F_N\) 是正压力，不一定等于重力。</li>
+<li>合力不一定大于分力；两力大小不变时，夹角越大合力越小。</li>
+<li>弹力方向垂直于接触面，绳的拉力沿绳指向绳收缩的方向，杆的弹力不一定沿杆（只能是"杆"为二力杆时沿杆）。</li>
+<li>受力分析按“重力 → 弹力 → 摩擦力 → 其他力”的顺序，不漏力、不多力。</li>
+</ul></div>
+<details class="example"><summary>两个大小均为 10 N 的力，夹角为 120°，求合力</summary>
+<div class="sol">\(F=\sqrt{10^2+10^2+2\times10\times10\times\cos120^\circ}=\sqrt{100+100-100}=10\ \text{N}\)，方向沿两力夹角的角平分线。</div>
+</details>
+<details class="example"><summary>质量为 2 kg 的物体静止在倾角为 30° 的斜面上，求物体受到的支持力和摩擦力（g 取 10 m/s²）</summary>
+<div class="sol">\(F_N=mg\cos30^\circ=20\times\dfrac{\sqrt3}{2}=17.3\ \text{N}\)；静摩擦力 \(F=mg\sin30^\circ=10\ \text{N}\)，沿斜面向上。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-04">
+<h2><span class="num">04</span>牛顿运动定律</h2>
+<p class="framework">牛顿第一、第二、第三定律 → 两类动力学问题 → 超重与失重 → 连接体与传送带。受力分析 + a 是解题通法。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>牛顿第一定律（惯性定律）</b><span class="d">：一切物体总保持匀速直线运动状态或静止状态，除非作用在它上面的力迫使它改变这种状态；揭示了惯性和力的含义。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>惯性</b><span class="d">：物体保持原有运动状态的性质，只与质量有关，与速度、受力无关；惯性不是力。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>牛顿第二定律</b><span class="d">：\(F_{合}=ma\)，加速度方向与合力方向相同；瞬时对应、矢量对应、独立对应（每个力独立产生加速度）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>牛顿第三定律</b><span class="d">：两个物体之间的作用力与反作用力大小相等、方向相反、作用在同一条直线上；作用在两个物体上，同时产生、同时消失，性质相同，与平衡力不同。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>两类基本问题</b><span class="d">：已知受力求运动（受力分析 → 求 a → 运动学公式）；已知运动求受力（运动学公式 → a → 求合力 → 求未知力）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>超重与失重</b><span class="d">：加速度向上（加速上升或减速下降）时视重大于重力，超重；加速度向下时失重；a = g 时完全失重；视重 \(F_N=m(g\pm a)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>单位制</b><span class="d">：力学基本量：长度 m、质量 kg、时间 s；其余为导出单位；计算时统一用国际单位制。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>整体法与隔离法</b><span class="d">：求加速度或外力时用整体法，求物体间相互作用力时用隔离法。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>瞬时性问题</b><span class="d">：绳、面接触的弹力可以突变；弹簧的弹力不能突变（形变恢复需要时间）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>传送带问题</b><span class="d">：判断物体相对传送带的运动方向，确定滑动摩擦力方向；共速后可能一起匀速或继续相对滑动，需重新判断。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>板块模型</b><span class="d">：分别对滑块和木板受力分析求加速度，注意两者速度相同后摩擦力是否变化。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$F_{合}=ma,\qquad F_N=m(g+a)\ \text{（超重）},\quad F_N=m(g-a)\ \text{（失重）}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>牛顿第二定律中 F 是合外力，不是某一个力；先受力分析再列方程。</li>
+<li>作用力与反作用力等大反向，但作用在两个物体上，不能抵消。</li>
+<li>超重、失重时物体的实际重力不变，只是视重（测力计读数、支持力）变化。</li>
+<li>绳剪断瞬间，弹簧弹力不变，绳的拉力突变为零。</li>
+<li>斜面问题要建立沿斜面和垂直斜面的坐标系再正交分解。</li>
+</ul></div>
+<details class="example"><summary>质量为 4 kg 的物体在水平面上受 20 N 水平拉力，动摩擦因数 0.3，求加速度（g 取 10 m/s²）</summary>
+<div class="sol">摩擦力 \(F=\mu mg=0.3\times40=12\ \text{N}\)，\(a=(20-12)/4=2\ \text{m/s}^2\)，方向与拉力相同。</div>
+</details>
+<details class="example"><summary>电梯中质量 50 kg 的人，电梯以 2 m/s² 加速下降，求人对电梯的压力（g 取 10 m/s²）</summary>
+<div class="sol">人受重力与支持力，加速度向下：\(mg-F_N=ma\)，\(F_N=m(g-a)=50\times8=400\ \text{N}\)；由牛顿第三定律，人对电梯的压力为 400 N，方向向下，处于失重状态。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-05">
+<h2><span class="num">05</span>曲线运动</h2>
+<p class="framework">曲线运动的条件 → 运动的合成与分解 → 平抛运动 → 匀速圆周运动。小船渡河、关联速度是常见模型。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>曲线运动的条件</b><span class="d">：物体所受合力（或加速度）方向与速度方向不在同一直线上；轨迹夹在速度方向与合力方向之间，合力指向轨迹的凹侧。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>曲线运动的速度方向</b><span class="d">：沿轨迹的切线方向，所以曲线运动一定是变速运动，一定有加速度。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>运动的合成与分解</b><span class="d">：分运动与合运动具有等时性、独立性；合成与分解遵循平行四边形定则。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>小船渡河</b><span class="d">：船头垂直河岸时渡河时间最短 \(t_{min}=d/v_{船}\)；船头指向上游使合速度垂直河岸时位移最短（\(v_{船}\gt v_{水}\)）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平抛运动</b><span class="d">：只受重力、初速度水平的匀变速曲线运动；水平方向匀速直线，竖直方向自由落体。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平抛运动的规律</b><span class="d">：\(x=v_0t\)，\(y=\dfrac12gt^2\)，\(v_x=v_0\)，\(v_y=gt\)；飞行时间由高度决定 \(t=\sqrt{2h/g}\)，与初速度无关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平抛运动的推论</b><span class="d">：速度偏向角 \(\tan\theta=v_y/v_x=gt/v_0\)，位移偏向角 \(\tan\alpha=y/x=gt/2v_0\)，\(\tan\theta=2\tan\alpha\)；任意时刻速度的反向延长线交于水平位移的中点。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>斜抛运动</b><span class="d">：分解为水平匀速和竖直上抛；最高点和落回同一水平面时速度大小相等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>匀速圆周运动</b><span class="d">：线速度大小不变的运动；\(v=\dfrac{2\pi r}{T}\)，角速度 \(\omega=\dfrac{2\pi}{T}\)，\(v=\omega r\)，周期 T，转速 n（r/s），\(\omega=2\pi n\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>向心加速度</b><span class="d">：\(a=\dfrac{v^2}{r}=\omega^2r=\dfrac{4\pi^2r}{T^2}\)，方向始终指向圆心，只改变速度方向，不改变速度大小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>向心力</b><span class="d">：\(F=m\dfrac{v^2}{r}=m\omega^2r\)，是效果力，由某个力或某几个力的合力提供，不能与重力、弹力并列。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>圆周运动中的临界问题</b><span class="d">：绳模型最高点最小速度 \(v=\sqrt{gr}\)（只有重力提供向心力）；杆模型最高点速度可以为零；汽车过拱桥最高点 \(mg-F_N=mv^2/r\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>离心运动</b><span class="d">：合力突然消失或不足以提供所需向心力时，物体做逐渐远离圆心的运动；应用：洗衣机脱水、离心机。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>同轴传动与皮带传动</b><span class="d">：同轴转动角速度相同；皮带传动（不打滑）边缘线速度相同。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$x=v_0t,\quad y=\frac12gt^2,\quad t=\sqrt{\frac{2h}{g}},\quad \tan\theta=\frac{gt}{v_0}$$</div>
+<div class="formula">$$v=\omega r,\quad a=\frac{v^2}{r}=\omega^2r=\frac{4\pi^2r}{T^2},\quad F=m\frac{v^2}{r}=m\omega^2r$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>曲线运动一定是变速运动，但不一定是匀变速运动（平抛是匀变速，匀速圆周不是）。</li>
+<li>向心力是效果力，受力分析时不能再画“向心力”。</li>
+<li>平抛运动的时间只由高度决定；初速度越大落得越远，时间不变。</li>
+<li>皮带传动两轮边缘线速度相同，角速度与半径成反比。</li>
+<li>圆周运动最高点临界速度要区分“绳（只能拉）”和“杆（可压可拉）”。</li>
+</ul></div>
+<details class="example"><summary>从 5 m 高处以 10 m/s 水平抛出一个小球，g 取 10 m/s²，求飞行时间、水平距离和落地速度</summary>
+<div class="sol">\(t=\sqrt{2h/g}=1\ \text{s}\)；\(x=10\ \text{m}\)；\(v_y=gt=10\ \text{m/s}\)，落地速度 \(v=\sqrt{10^2+10^2}=10\sqrt2\ \text{m/s}\)，与水平方向成 45°。</div>
+</details>
+<details class="example"><summary>长 0.5 m 的细绳一端拴质量 0.2 kg 小球在竖直面内做圆周运动，最高点最小速度是多少？</summary>
+<div class="sol">最高点只有重力提供向心力时速度最小：\(mg=mv^2/r\)，\(v=\sqrt{gr}=\sqrt{5}\approx2.24\ \text{m/s}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-06">
+<h2><span class="num">06</span>万有引力与航天</h2>
+<p class="framework">开普勒定律 → 万有引力定律 → 重力与万有引力 → 卫星运动 → 宇宙速度。核心思路：万有引力提供向心力。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>开普勒三定律</b><span class="d">：轨道定律（椭圆，太阳在焦点）；面积定律（相等时间扫过相等面积）；周期定律 \(\dfrac{a^3}{T^2}=k\)（k 只与中心天体有关）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>万有引力定律</b><span class="d">：\(F=G\dfrac{m_1m_2}{r^2}\)，G = 6.67×10⁻¹¹ N·m²/kg²；适用于质点间、均匀球体间（r 为球心距）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>重力与万有引力</b><span class="d">：不计自转时 \(GMm/R^2=mg\)，得 \(GM=gR^2\)（黄金代换）；考虑自转时重力是万有引力的一个分力，赤道处 g 最小、两极处 g 最大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>计算天体质量</b><span class="d">：由卫星（或近地卫星）的周期或速度：\(G\dfrac{Mm}{r^2}=m\dfrac{4\pi^2}{T^2}r\)，得 \(M=\dfrac{4\pi^2r^3}{GT^2}\)；平均密度 \(\rho=\dfrac{M}{\frac43\pi R^3}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>卫星的线速度、角速度、周期与半径</b><span class="d">：\(v=\sqrt{\dfrac{GM}{r}}\)，\(\omega=\sqrt{\dfrac{GM}{r^3}}\)，\(T=2\pi\sqrt{\dfrac{r^3}{GM}}\)；轨道越高，v、ω 越小，T 越大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三宇宙速度</b><span class="d">：第一宇宙速度 \(v_1=\sqrt{gR}=7.9\ \text{km/s}\)（近地卫星的环绕速度，最大的环绕速度）；第二宇宙速度 11.2 km/s（脱离地球）；第三宇宙速度 16.7 km/s（脱离太阳系）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>同步卫星</b><span class="d">：周期等于地球自转周期 24 h，轨道在赤道平面，高度约 3.6×10⁴ km，速度约 3.1 km/s；所有同步卫星轨道相同。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>卫星变轨</b><span class="d">：加速（点火）后做离心运动，轨道升高；在椭圆轨道近地点速度大于远地点；高轨道上稳定运行的速度更小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>赤道上的物体与近地卫星</b><span class="d">：赤道上的物体角速度与同步卫星相同，向心力由万有引力和支持力的合力提供，不是由万有引力完全提供。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>双星系统</b><span class="d">：两星角速度相同，向心力由相互的万有引力提供，\(m_1\omega^2r_1=m_2\omega^2r_2\)，轨道半径与质量成反比。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$F=G\frac{m_1m_2}{r^2},\qquad GM=gR^2,\qquad G\frac{Mm}{r^2}=\frac{mv^2}{r}=m\omega^2r=m\frac{4\pi^2}{T^2}r$$</div>
+<div class="formula">$$v=\sqrt{\frac{GM}{r}},\quad T=2\pi\sqrt{\frac{r^3}{GM}},\quad v_1=\sqrt{\frac{GM}{R}}=\sqrt{gR}=7.9\ \text{km/s}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>万有引力公式中的 r 是两球心的距离，不是到表面的高度；卫星轨道高度 h 对应 r = R + h。</li>
+<li>“重力加速度”在高空不再是 9.8：\(g'=\dfrac{GM}{r^2}\)。</li>
+<li>卫星运行速度随高度升高而减小；第一宇宙速度是最大的环绕速度，也是最小的发射速度。</li>
+<li>赤道上的物体不是“近地卫星”，它不处于完全失重状态。</li>
+<li>同步卫星必须在赤道上空，不可能在北京上空。</li>
+</ul></div>
+<details class="example"><summary>已知地球半径 R = 6.4×10⁶ m，表面重力加速度 g = 10 m/s²，求第一宇宙速度</summary>
+<div class="sol">\(v_1=\sqrt{gR}=\sqrt{10\times6.4\times10^6}=8\times10^3\ \text{m/s}=8\ \text{km/s}\)。</div>
+</details>
+<details class="example"><summary>两颗卫星 A、B 绕地球做匀速圆周运动，A 的轨道半径是 B 的 2 倍，求它们的线速度之比和周期之比</summary>
+<div class="sol">\(v\propto\dfrac{1}{\sqrt r}\)，\(v_A:v_B=1:\sqrt2\)；\(T\propto\sqrt{r^3}\)，\(T_A:T_B=\sqrt8:1=2\sqrt2:1\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-07">
+<h2><span class="num">07</span>机械能守恒定律</h2>
+<p class="framework">功和功率 → 动能定理 → 重力势能与弹性势能 → 机械能守恒 → 能量守恒。动能定理是应用最广的规律。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>功</b><span class="d">：\(W=Fl\cos\alpha\)，α 为力与位移方向的夹角；α &lt; 90° 做正功，α = 90° 不做功，α &gt; 90° 做负功；功是标量，单位焦耳。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>总功</b><span class="d">：各个力做功的代数和，等于合力做的功。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>功率</b><span class="d">：\(P=\dfrac{W}{t}\)，平均功率；\(P=Fv\cos\alpha\)，v 为瞬时速度时为瞬时功率；单位瓦特（W）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>机车的两种启动方式</b><span class="d">：恒定功率启动，牵引力随速度增大而减小，加速度减小，最终匀速（\(v_{max}=P/f\)）；恒定加速度启动，先匀加速，达到额定功率后再变加速。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>动能</b><span class="d">：\(E_k=\dfrac12mv^2\)，是标量，与速度方向无关，恒为正。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>动能定理</b><span class="d">：合力做的功等于物体动能的变化，\(W_{合}=\dfrac12mv_2^2-\dfrac12mv_1^2\)；适用于直线、曲线运动，也适用于变力做功（只看初末状态）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>重力势能</b><span class="d">：\(E_p=mgh\)，与参考平面选取有关，有正负；重力做正功重力势能减少，\(W_G=-\Delta E_p\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>弹性势能</b><span class="d">：弹簧形变越大弹性势能越大；\(E_p=\dfrac12kx^2\)（会用于计算弹性碰撞）；弹力做正功弹性势能减少。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>机械能守恒定律</b><span class="d">：只有重力或弹力做功时，物体的动能和势能相互转化，机械能总量保持不变；\(E_{k1}+E_{p1}=E_{k2}+E_{p2}\) 或 \(\Delta E_k=-\Delta E_p\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>机械能守恒的条件</b><span class="d">：只有重力或弹力做功（可以有其他力，但其他力不做功或做功代数和为零）；受摩擦力做功、有外力做功时机械能不守恒。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>能量守恒定律</b><span class="d">：能量不会凭空产生或消失，只会转化或转移，总量不变；摩擦生热 \(Q=F_f\cdot\Delta s_{相对}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>功能关系</b><span class="d">：重力做功对应重力势能变化，合外力做功对应动能变化，除重力弹力外其他力做功对应机械能变化，滑动摩擦力对系统做的总功对应内能变化。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$W=Fl\cos\alpha,\qquad P=\frac{W}{t}=Fv\cos\alpha,\qquad E_k=\frac12mv^2,\qquad E_p=mgh$$</div>
+<div class="formula">$$W_{合}=\frac12mv_2^2-\frac12mv_1^2,\qquad \frac12mv_1^2+mgh_1=\frac12mv_2^2+mgh_2,\qquad Q=F_f\,\Delta s_{相对}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>功是标量，但分正负；正负只表示动力还是阻力，不表示方向。</li>
+<li>摩擦力可以做正功（传送带带动）、负功，一对滑动摩擦力对系统做的总功一定是负功。</li>
+<li>动能定理对应的是合力的功，不能只算某一个力。</li>
+<li>机械能守恒的条件是“只有重力或弹力做功”，不是“只受重力或弹力”。</li>
+<li>应用动能定理时，位移、速度都要相对同一参考系（通常为地面）。</li>
+</ul></div>
+<details class="example"><summary>质量 2 kg 的物体从高 5 m 的光滑斜面顶端由静止滑下，求到达底端时的速度（g 取 10 m/s²）</summary>
+<div class="sol">机械能守恒：\(mgh=\dfrac12mv^2\)，\(v=\sqrt{2gh}=10\ \text{m/s}\)。</div>
+</details>
+<details class="example"><summary>质量为 m 的物体以初速度 \(v_0\) 水平滑上粗糙水平面，动摩擦因数为 μ，求滑行距离</summary>
+<div class="sol">动能定理：\(-\mu mgx=0-\dfrac12mv_0^2\)，\(x=\dfrac{v_0^2}{2\mu g}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-08">
+<h2><span class="num">08</span>动量守恒定律</h2>
+<p class="framework">动量与冲量 → 动量定理 → 动量守恒定律 → 碰撞与爆炸 → 子弹打木块、弹簧模型。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>动量</b><span class="d">：\(p=mv\)，矢量，方向与速度方向相同；单位 kg·m/s；动量与动能的关系 \(E_k=\dfrac{p^2}{2m}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>冲量</b><span class="d">：\(I=Ft\)，力与作用时间的乘积，矢量，方向与力的方向相同；单位 N·s；变力的冲量可用图象面积或动量定理求。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>动量定理</b><span class="d">：合外力的冲量等于物体动量的变化，\(I_{合}=\Delta p=p'-p\)；适用于恒力、变力、曲线运动。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>动量守恒定律</b><span class="d">：系统不受外力或所受外力的矢量和为零时，系统总动量保持不变；\(m_1v_1+m_2v_2=m_1v_1'+m_2v_2'\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>动量守恒的条件</b><span class="d">：系统不受外力；合外力为零；内力远大于外力（碰撞、爆炸瞬间）；某一方向合外力为零，该方向动量守恒。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>动量守恒的“四性”</b><span class="d">：系统性（对象是系统）、矢量性（先规定正方向）、同时性（等式两侧是同一时刻）、相对性（速度相对同一参考系）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>弹性碰撞</b><span class="d">：碰撞前后动能无损失；一动一静弹性碰撞：\(v_1'=\dfrac{m_1-m_2}{m_1+m_2}v_1\)，\(v_2'=\dfrac{2m_1}{m_1+m_2}v_1\)；\(m_1=m_2\) 时交换速度。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>非弹性碰撞与完全非弹性碰撞</b><span class="d">：有动能损失的碰撞；碰后粘在一起共同运动的是完全非弹性碰撞，动能损失最大：\(v_{共}=\dfrac{m_1v_1}{m_1+m_2}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>碰撞的三个判据</b><span class="d">：动量守恒；动能不增加（碰后总动能 ≤ 碰前总动能）；速度要合理（不穿透、不反向违背物理情境）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>子弹打木块模型</b><span class="d">：动量守恒，动能损失 = 摩擦生热 \(Q=F_fd_{相对}\)，d 为子弹相对木块滑行的距离。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>人船模型</b><span class="d">：系统动量守恒且总动量为零，\(m_1x_1=m_2x_2\)，\(x_1+x_2=L\)（相对位移）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>反冲</b><span class="d">：系统内力作用下两部分反向运动，动量守恒；火箭、射击后坐都是反冲现象。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$p=mv,\quad I=Ft,\quad Ft=\Delta p=mv'-mv$$</div>
+<div class="formula">$$m_1v_1+m_2v_2=m_1v_1'+m_2v_2'\qquad v_1'=\frac{m_1-m_2}{m_1+m_2}v_1,\quad v_2'=\frac{2m_1}{m_1+m_2}v_1$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>动量、冲量都是矢量，列方程前必须规定正方向。</li>
+<li>动量守恒的条件是“系统所受合外力为零”，不是“系统内力为零”。</li>
+<li>所有速度必须相对同一惯性参考系，通常选地面。</li>
+<li>动能是标量，动量是矢量：动量不变动能不一定不变（匀速圆周运动）。</li>
+<li>碰撞后系统的总动能不可能增加。</li>
+</ul></div>
+<details class="example"><summary>质量 2 kg 的物体以 10 m/s 水平运动，受到反向 20 N 的恒力作用 0.5 s，求作用后的速度</summary>
+<div class="sol">取初速度方向为正，\(-20\times0.5=2v-2\times10\)，\(v=5\ \text{m/s}\)，方向与初速度相同。</div>
+</details>
+<details class="example"><summary>质量为 m 的小球以速度 v 与静止的质量为 3m 的小球发生弹性正碰，求碰后两球速度</summary>
+<div class="sol">\(v_1'=\dfrac{m-3m}{m+3m}v=-\dfrac12v\)（反弹），\(v_2'=\dfrac{2m}{4m}v=\dfrac12v\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-09">
+<h2><span class="num">09</span>机械振动</h2>
+<p class="framework">简谐运动的定义与特征 → 描述振动的物理量 → 单摆 → 振动图象 → 受迫振动与共振。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>机械振动</b><span class="d">：物体在平衡位置附近所做的往复运动；平衡位置是振动物体静止时所在的位置，回复力为零。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>回复力</b><span class="d">：使物体回到平衡位置的力，是效果力，由物体所受合力沿振动方向的分力提供。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>简谐运动</b><span class="d">：回复力与偏离平衡位置的位移成正比且方向相反 \(F=-kx\)；是变加速运动，加速度、速度都周期性变化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>振幅 A</b><span class="d">：振动物体离开平衡位置的最大距离，标量，表示振动强弱；振幅等于最大位移的大小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>周期 T 与频率 f</b><span class="d">：完成一次全振动所需时间；\(f=\dfrac1T\)，单位 Hz；T、f 由振动系统本身决定（固有周期），与振幅无关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>相位</b><span class="d">：描述振动状态的物理量；简谐运动表达式 \(x=A\sin(\omega t+\varphi)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>弹簧振子</b><span class="d">：周期 \(T=2\pi\sqrt{\dfrac{m}{k}}\)；水平、竖直放置周期相同（重力只改变平衡位置）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>单摆</b><span class="d">：小角度（&lt;5°）摆动可视为简谐运动；周期 \(T=2\pi\sqrt{\dfrac{L}{g}}\)，与摆球质量、振幅无关，L 为摆长（悬点到球心）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>用单摆测重力加速度</b><span class="d">：\(g=\dfrac{4\pi^2L}{T^2}\)；测周期应测 30～50 次全振动的时间取平均，摆长 = 线长 + 摆球半径。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>振动图象（x-t 图）</b><span class="d">：正弦曲线；可读出振幅、周期、某时刻的位移和速度方向、加速度方向；图象不是运动轨迹。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>简谐运动的能量</b><span class="d">：动能与势能相互转化，平衡位置动能最大，最大位移处势能最大；无阻尼时机械能守恒。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>阻尼振动</b><span class="d">：振幅逐渐减小的振动，机械能逐渐减少，但周期不变（频率不变）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>受迫振动</b><span class="d">：在周期性驱动力作用下的振动；稳定后的频率等于驱动力的频率，与固有频率无关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>共振</b><span class="d">：驱动力频率等于固有频率时振幅最大；应用（共振筛、共振测速）与防止（桥梁、机器底座）。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$F=-kx,\qquad x=A\sin(\omega t+\varphi),\qquad T=2\pi\sqrt{\frac{L}{g}},\qquad f=\frac1T$$</div>
+<figure class="geo mid" data-cap="图 9-1 简谐运动的 x-t 图象：振幅 A、周期 T；斜率为速度"><script type="text/geo">
+grid step=1 style=grid
+axes xlabel="t" ylabel="x"
+dots off
+point P0 0 0
+point P1 0.5 1.4
+point P2 1 2
+point P3 1.5 1.4
+point P4 2 0
+point P5 2.5 -1.4
+point P6 3 -2
+point P7 3.5 -1.4
+point P8 4 0
+point P9 4.5 1.4
+point P10 5 2
+point P11 5.5 1.4
+point P12 6 0
+poly P0 P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 P12 style=pkc
+text 1 -2.5 "T"
+text 6.3 2 "A"
+text 4.6 -2.4 "x = A sin(ωt)"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>回复力是按效果命名的力，不是新的性质的力。</li>
+<li>单摆的周期与摆球质量和振幅无关（小角度），与摆长和重力加速度有关。</li>
+<li>振动图象是位移随时间的变化，不是轨迹；位移是相对平衡位置的有向线段。</li>
+<li>受迫振动稳定后的频率等于驱动力频率，不是固有频率。</li>
+<li>振幅是标量，位移是矢量；振幅等于最大位移的大小，不是任意时刻的位移。</li>
+</ul></div>
+<details class="example"><summary>单摆摆长 1 m，g 取 9.8 m/s²，π² ≈ 9.8，求周期</summary>
+<div class="sol">\(T=2\pi\sqrt{L/g}=2\pi\sqrt{1/9.8}\approx2\ \text{s}\)。</div>
+</details>
+<details class="example"><summary>把单摆从地面移到月球表面（g 约为地球的 1/6），周期变为原来的多少倍？</summary>
+<div class="sol">\(T\propto\dfrac{1}{\sqrt g}\)，\(T'=\sqrt6T\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-10">
+<h2><span class="num">10</span>机械波</h2>
+<p class="framework">波的形成与传播 → 波长、频率、波速 → 波动图象与振动图象 → 波的干涉与衍射 → 多普勒效应。两种图象的结合是难点。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>机械波</b><span class="d">：机械振动在介质中的传播；传播的是振动形式和能量，质点本身不随波迁移；需要介质，不能在真空中传播。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>横波与纵波</b><span class="d">：质点振动方向与传播方向垂直是横波（有波峰波谷，只能在固体中传播）；平行是纵波（有疏部密部，固液气都能传播）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>波长 λ</b><span class="d">：相邻两个振动相位总是相同的质点间的距离；横波中相邻波峰（或波谷）间距离，一个周期内波传播的距离。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>波速、频率、波长</b><span class="d">：\(v=\dfrac{\lambda}{T}=\lambda f\)；频率由波源决定，波速由介质决定，波长由二者共同决定。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>波的图象（y-x 图）</b><span class="d">：某时刻各质点的位移；可读波长、振幅、各质点位移和速度方向（“上下坡法”或“同侧法”）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>振动图象与波动图象的区别</b><span class="d">：振动图象描述一个质点在不同时刻的位移；波动图象描述某一时刻各个质点的位移；横轴分别是 t 和 x。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>波的传播方向与质点振动方向</b><span class="d">：沿传播方向，“上坡”处质点向下振动，“下坡”处质点向上振动；反过来可判断传播方向。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>波的周期性</b><span class="d">：经过时间 Δt，波传播距离 Δx = vΔt；质点振动 nT + Δt 与振动 Δt 状态相同；波形平移 λ 的整数倍不变。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>波的反射与折射</b><span class="d">：反射时频率不变；折射时频率不变、波速和波长改变。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>波的衍射</b><span class="d">：波绕过障碍物继续传播的现象；障碍物或孔的尺寸与波长相当或更小时衍射明显。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>波的干涉</b><span class="d">：两列频率相同的波叠加时，某些区域振动加强、某些区域振动减弱且互相间隔；加强点到两波源距离差为波长的整数倍，减弱点为半波长的奇数倍。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>干涉的条件</b><span class="d">：两列波频率相同、相位差恒定；加强点始终加强，减弱点始终减弱；加强点的位移也在做简谐运动，不是始终最大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>多普勒效应</b><span class="d">：波源与观察者相互靠近时接收频率变高，远离时变低；波源频率不变。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$v=\frac{\lambda}{T}=\lambda f,\qquad \Delta x=v\,\Delta t,\qquad \text{加强：}\Delta r=n\lambda,\quad \text{减弱：}\Delta r=(2n+1)\frac{\lambda}{2}$$</div>
+<figure class="geo mid" data-cap="图 10-1 某时刻的波形图：相邻波峰间距为波长 λ"><script type="text/geo">
+grid step=1 style=grid
+axes xlabel="x" ylabel="y"
+dots off
+point P0 0 0
+point P1 0.5 1.4
+point P2 1 2
+point P3 1.5 1.4
+point P4 2 0
+point P5 2.5 -1.4
+point P6 3 -2
+point P7 3.5 -1.4
+point P8 4 0
+point P9 4.5 1.4
+point P10 5 2
+point P11 5.5 1.4
+point P12 6 0
+poly P0 P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 P12 style=pkc
+point L1 1 2.6
+point L2 5 2.6
+segment L1 L2 style=aux
+text 3 3 "λ"
+text 5.6 2.2 "波峰"
+text 3 -2.4 "波谷"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>质点只在平衡位置附近振动，不随波迁移；波传播的是振动形式和能量。</li>
+<li>波的频率由波源决定，波速由介质决定，二者都不随波长变化。</li>
+<li>波动图象上质点的振动方向要结合传播方向判断，“上坡下，下坡上”。</li>
+<li>干涉中“加强”指振幅最大，不是位移始终最大。</li>
+<li>发生明显衍射的条件是障碍物尺寸与波长相差不多或比波长小，不是“比波长越小越明显”的反面。</li>
+</ul></div>
+<details class="example"><summary>一列波的频率为 5 Hz，波速为 20 m/s，求波长；某质点完成 20 次全振动波传播了多远？</summary>
+<div class="sol">\(\lambda=v/f=4\ \text{m}\)；20 次全振动用时间 \(t=20T=4\ \text{s}\)，波传播 \(s=vt=80\ \text{m}\)。</div>
+</details>
+<details class="example"><summary>两列相干波源 S₁、S₂ 相距 4λ，某点到 S₁ 距离 6λ，到 S₂ 距离 3.5λ，该点是加强点还是减弱点？</summary>
+<div class="sol">路程差 \(\Delta r=6\lambda-3.5\lambda=2.5\lambda=\dfrac52\lambda\)，是半波长的奇数倍，为减弱点。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-11">
+<h2><span class="num">11</span>光</h2>
+<p class="framework">折射定律 → 全反射 → 光的干涉、衍射、偏振 → 光的电磁本质。光路计算通常结合几何知识。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>折射定律</b><span class="d">：入射角的正弦与折射角的正弦之比为常数 \(n=\dfrac{\sin\theta_1}{\sin\theta_2}\)（光从真空或空气进入介质）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>折射率</b><span class="d">：\(n=\dfrac{c}{v}\)，c 为真空光速，v 为介质中光速；n &gt; 1；折射率越大，光在该介质中越慢、偏折越厉害。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>光密介质与光疏介质</b><span class="d">：折射率大的是光密介质；光从光疏进入光密，折射角小于入射角。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>全反射</b><span class="d">：光从光密介质射向光疏介质，入射角大于等于临界角时，光全部反射回原介质；临界角 \(\sin C=\dfrac1n\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>全反射的条件</b><span class="d">：光从光密介质到光疏介质；入射角 ≥ 临界角；二者缺一不可。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>光纤</b><span class="d">：利用全反射传递光信号；光导纤维内芯折射率大于外层。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>光的干涉</b><span class="d">：相干光（频率相同）叠加形成明暗相间条纹；双缝干涉相邻亮条纹间距 \(\Delta x=\dfrac{L\lambda}{d}\)；薄膜干涉（肥皂泡、增透膜）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>双缝干涉条纹特点</b><span class="d">：条纹等间距；波长越长条纹间距越大；红光条纹比紫光宽；白光干涉为彩色条纹。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>光的衍射</b><span class="d">：光绕过障碍物或孔继续传播；单缝衍射条纹中央宽而亮、两侧窄而暗；泊松亮斑是衍射的证据。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>干涉与衍射的区别</b><span class="d">：干涉条纹等间距，衍射条纹不等间距；二者都证明光具有波动性。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>光的偏振</b><span class="d">：横波特有的现象，证明光是横波；应用：偏振太阳镜、立体电影、摄影偏振滤光片。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>光的电磁本质</b><span class="d">：光是电磁波；电磁波谱（无线电波、红外线、可见光、紫外线、X 射线、γ 射线）按频率增大排列；可见光波长范围 400～760 nm。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>测定玻璃折射率实验</b><span class="d">：用插针法确定光路，作图量出入射角和折射角；入射角不宜过大或过小。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$n=\frac{\sin\theta_1}{\sin\theta_2}=\frac{c}{v},\qquad \sin C=\frac1n,\qquad \Delta x=\frac{L\lambda}{d}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>折射率公式中的入射角、折射角都是与法线的夹角，不是与界面的夹角。</li>
+<li>全反射只能发生在光从光密介质射向光疏介质时，光疏到光密不可能发生。</li>
+<li>光的频率由光源决定，进入不同介质频率不变，波长和波速改变。</li>
+<li>干涉需要相干光源；两盏独立的灯不能产生干涉。</li>
+<li>双缝干涉中相邻亮条纹间距与波长成正比，红光比紫光条纹宽。</li>
+</ul></div>
+<details class="example"><summary>光从空气射入某玻璃，入射角 45°，折射角 30°，求玻璃的折射率和光在其中的速度</summary>
+<div class="sol">\(n=\dfrac{\sin45^\circ}{\sin30^\circ}=\dfrac{\sqrt2/2}{1/2}=\sqrt2\)；\(v=c/n\approx2.12\times10^8\ \text{m/s}\)。</div>
+</details>
+<details class="example"><summary>水的折射率 1.33，光从水中射向空气的临界角是多少？</summary>
+<div class="sol">\(\sin C=1/1.33\approx0.75\)，\(C\approx48.8^\circ\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-12">
+<h2><span class="num">12</span>安培力与洛伦兹力</h2>
+<p class="framework">磁场 → 安培力 → 洛伦兹力 → 带电粒子在磁场中的圆周运动。左手定则和圆心、半径、时间的确定是关键。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>磁场</b><span class="d">：磁体、电流周围存在的特殊物质；对放入其中的磁体或电流有力的作用；磁感线从 N 极出发回到 S 极（外部），切线方向为磁场方向。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>磁感应强度 B</b><span class="d">：描述磁场强弱和方向，\(B=\dfrac{F}{IL}\)（I 与 B 垂直时）；单位特斯拉（T）；方向为小磁针 N 极受力方向。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>安培定则（右手螺旋定则）</b><span class="d">：直导线：大拇指指向电流方向，四指弯曲方向为磁感线方向；螺线管：四指指向电流方向，大拇指指向 N 极。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>安培力</b><span class="d">：磁场对通电导线的作用力，\(F=BIL\sin\theta\)（θ 为导线与磁场方向的夹角）；垂直时 \(F=BIL\)，平行时为零。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>左手定则</b><span class="d">：伸开左手，让磁感线穿入手心，四指指向电流方向，大拇指所指方向即安培力方向；安培力垂直于 B 和 I 决定的平面。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>洛伦兹力</b><span class="d">：磁场对运动电荷的作用力，\(F=qvB\sin\theta\)；垂直于磁场方向进入时 \(F=qvB\)；方向用左手定则（正电荷四指指向 v 方向，负电荷相反）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>洛伦兹力的特点</b><span class="d">：始终垂直于速度方向，对电荷不做功，不改变动能，只改变速度方向。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>带电粒子在匀强磁场中的圆周运动</b><span class="d">：速度垂直于 B 时做匀速圆周运动，\(qvB=\dfrac{mv^2}{r}\)，半径 \(r=\dfrac{mv}{qB}\)，周期 \(T=\dfrac{2\pi m}{qB}\)，与速度无关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>速度选择器</b><span class="d">：电场与磁场正交，\(qE=qvB\)，\(v=E/B\)，与电荷种类无关，只选择速度。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>质谱仪与回旋加速器</b><span class="d">：质谱仪利用圆周运动半径测比荷 \(q/m=v/(Br)\)；回旋加速器利用磁场回旋、电场加速，最大动能由 D 形盒半径决定 \(E_{k}=\dfrac{q^2B^2R^2}{2m}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>霍尔效应</b><span class="d">：磁场中导体通电流时，垂直于电流和磁场方向产生电压 \(U=\dfrac{IB}{nqd}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>圆周运动问题的解题步骤</b><span class="d">：定圆心（两速度垂线的交点）、求半径（几何关系）、算时间（圆心角与周期）。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$B=\frac{F}{IL},\quad F=BIL\sin\theta,\quad F=qvB\sin\theta,\quad r=\frac{mv}{qB},\quad T=\frac{2\pi m}{qB},\quad v=\frac EB$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>安培力、洛伦兹力的方向用左手定则，电流的磁场方向用右手（安培定则），不要混淆。</li>
+<li>洛伦兹力永远不做功，安培力可以做功。</li>
+<li>负电荷受洛伦兹力方向与正电荷相反。</li>
+<li>粒子速度与磁场平行时不受洛伦兹力，做匀速直线运动。</li>
+<li>圆周运动的周期与速度、半径无关，只由比荷和 B 决定；但轨道半径与速度成正比。</li>
+</ul></div>
+<details class="example"><summary>质子以 \(2\times10^6\) m/s 垂直进入 0.5 T 的匀强磁场，求轨道半径（质子质量 1.67×10⁻²⁷ kg，电荷量 1.6×10⁻¹⁹ C）</summary>
+<div class="sol">\(r=\dfrac{mv}{qB}=\dfrac{1.67\times10^{-27}\times2\times10^6}{1.6\times10^{-19}\times0.5}\approx4.2\times10^{-2}\ \text{m}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-13">
+<h2><span class="num">13</span>电磁感应</h2>
+<p class="framework">感应电流产生的条件 → 楞次定律 → 法拉第电磁感应定律 → 动生电动势 → 自感与涡流。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电磁感应现象</b><span class="d">：穿过闭合电路的磁通量发生变化时，电路中产生感应电流；磁通量变化是产生感应电流的根本原因。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>磁通量</b><span class="d">：\(\Phi=BS\cos\theta\)，θ 为 B 与平面法线的夹角；单位韦伯（Wb）；B ⊥ S 时 Φ = BS；是标量，有正负（相对某个方向）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>感应电流产生的条件</b><span class="d">：电路闭合 + 穿过电路的磁通量发生变化；电路不闭合时只有感应电动势，没有感应电流。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>楞次定律</b><span class="d">：感应电流的磁场总要阻碍引起感应电流的磁通量的变化；“增反减同”；阻碍不是阻止，变化仍能进行。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>楞次定律的推论</b><span class="d">：来拒去留（阻碍相对运动）；增缩减扩（阻碍磁通量变化）；自感现象中“阻碍电流变化”。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>右手定则</b><span class="d">：导体切割磁感线时，伸开右手让磁感线穿入手心，大拇指指向导体运动方向，四指所指即感应电流方向。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>法拉第电磁感应定律</b><span class="d">：感应电动势大小与磁通量变化率成正比 \(E=n\dfrac{\Delta\Phi}{\Delta t}\)，n 为线圈匝数；平均电动势对应平均电流。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>动生电动势</b><span class="d">：\(E=BLv\sin\theta\)，θ 为 v 与 B 的夹角；垂直切割时 \(E=BLv\)；v 为瞬时速度时 E 为瞬时值。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>导体棒在导轨上滑动</b><span class="d">：\(E=BLv\)，\(I=\dfrac{BLv}{R}\)，安培力 \(F=BIL=\dfrac{B^2L^2v}{R}\)；达到稳定时 a = 0，匀速运动；能量转化：外力做功 = 电能 + 摩擦热。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电磁感应中的电量</b><span class="d">：\(q=\bar I\,\Delta t=\dfrac{n\Delta\Phi}{R}\)，只与磁通量变化和电阻有关，与时间无关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>自感现象</b><span class="d">：线圈自身电流变化引起感应电动势；通电自感阻碍电流增大（灯泡逐渐变亮），断电自感阻碍电流减小（灯泡闪亮一下再熄灭）；自感系数 L 与线圈匝数、形状、有无铁芯有关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>涡流与电磁阻尼</b><span class="d">：块状金属中的感应电流；应用：电磁灶、金属探测器；电磁阻尼使仪表指针快速稳定；电磁驱动。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$\Phi=BS\cos\theta,\qquad E=n\frac{\Delta\Phi}{\Delta t},\qquad E=BLv\sin\theta,\qquad q=\frac{n\Delta\Phi}{R}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>磁通量变化才有感应电流，磁通量大不一定有感应电流。</li>
+<li>楞次定律是“阻碍变化”，不是“与原磁场方向相反”。</li>
+<li>\(E=n\dfrac{\Delta\Phi}{\Delta t}\) 求的是平均电动势，求电量用平均电流，求热量用电流的有效值（或能量守恒）。</li>
+<li>楞次定律本质是能量守恒的体现：克服安培力做功把其他形式的能转化为电能。</li>
+<li>自感电动势阻碍电流变化，不能阻止；断电自感中灯泡闪亮的条件是线圈电流原来大于灯泡电流。</li>
+</ul></div>
+<details class="example"><summary>匝数 100 的线圈，磁通量在 0.2 s 内从 0 均匀增加到 0.05 Wb，求感应电动势；线圈电阻 10 Ω，求感应电流和电量</summary>
+<div class="sol">\(E=n\dfrac{\Delta\Phi}{\Delta t}=100\times\dfrac{0.05}{0.2}=25\ \text{V}\)；\(I=E/R=2.5\ \text{A}\)；\(q=It=0.5\ \text{C}\)。</div>
+</details>
+<details class="example"><summary>长 0.5 m 的导体棒在 0.4 T 的匀强磁场中以 10 m/s 垂直切割磁感线，接 2 Ω 电阻，求电动势、电流和棒受到的安培力</summary>
+<div class="sol">\(E=BLv=0.4\times0.5\times10=2\ \text{V}\)；\(I=1\ \text{A}\)；\(F=BIL=0.4\times1\times0.5=0.2\ \text{N}\)，方向与运动方向相反。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-14">
+<h2><span class="num">14</span>交变电流与电磁振荡</h2>
+<p class="framework">正弦交流电的产生与描述 → 有效值 → 电感和电容 → 变压器 → 远距离输电 → 电磁振荡。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正弦交流电的产生</b><span class="d">：矩形线圈在匀强磁场中匀速转动；线圈平面与磁场垂直时（中性面）磁通量最大、电动势为零；与磁场平行时电动势最大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>瞬时值表达式</b><span class="d">：\(e=E_m\sin\omega t\)，\(E_m=nBS\omega\)；从中性面开始计时；\(u=U_m\sin\omega t\)，\(i=I_m\sin\omega t\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>周期与频率</b><span class="d">：\(\omega=2\pi f\)，我国民用交流电 f = 50 Hz，T = 0.02 s，方向每秒改变 100 次。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>有效值</b><span class="d">：与交流电热效应相同的直流值；正弦交流电 \(E=\dfrac{E_m}{\sqrt2}\)，\(U=\dfrac{U_m}{\sqrt2}\)，\(I=\dfrac{I_m}{\sqrt2}\)；用电器标称值、电表读数都是有效值。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>有效值的计算</b><span class="d">：非正弦交流电按“相同时间内产生相同热量”定义计算 \(Q=I^2Rt\)；不能对非正弦交流电套用 \(1/\sqrt2\) 关系。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电感和电容对交流电的作用</b><span class="d">：电感“通直流、阻交流，通低频、阻高频”（感抗 \(X_L=2\pi fL\)）；电容“通交流、隔直流，通高频、阻低频”（容抗 \(X_C=\dfrac{1}{2\pi fC}\)）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>理想变压器</b><span class="d">：\(\dfrac{U_1}{U_2}=\dfrac{n_1}{n_2}\)（电压比等于匝数比）；\(P_1=P_2\)（输入功率等于输出功率）；单副线圈时 \(\dfrac{I_1}{I_2}=\dfrac{n_2}{n_1}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>变压器的作用</b><span class="d">：改变交流电压，不能改变直流电压；不能改变功率；多副线圈时 \(P_入=\sum P_出\)，电流比要用功率关系求。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>远距离输电</b><span class="d">：\(P_{损}=I^2R_{线}\)，提高电压可减小电流从而减小损耗；输电电压升高 n 倍，损耗功率降为原来的 1/n²。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电磁振荡</b><span class="d">：LC 回路中电场能与磁场能周期性转化；周期 \(T=2\pi\sqrt{LC}\)，频率 \(f=\dfrac{1}{2\pi\sqrt{LC}}\)；电容器放电完毕时电流最大，充电完毕时电流为零。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电磁波</b><span class="d">：变化的电场产生磁场，变化的磁场产生电场；电磁波是横波，真空中速度 \(c=3\times10^8\ \text{m/s}\)；\(c=\lambda f\)。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$e=E_m\sin\omega t,\quad E_m=nBS\omega,\quad E=\frac{E_m}{\sqrt2},\quad \frac{U_1}{U_2}=\frac{n_1}{n_2},\quad P_1=P_2,\quad P_{损}=I^2R_{线}$$</div>
+<div class="formula">$$T=2\pi\sqrt{LC},\qquad X_L=2\pi fL,\qquad X_C=\frac{1}{2\pi fC}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>中性面时磁通量最大但电动势为零，因为磁通量变化率为零。</li>
+<li>有效值与最大值的关系 \(I=I_m/\sqrt2\) 只适用于正弦（余弦）交流电。</li>
+<li>电表读数、保险丝熔断电流、用电器额定电压都是有效值；电容器的耐压值对应最大值。</li>
+<li>变压器只能改变交流电压，原线圈接直流时副线圈无输出（开关通断瞬间除外）。</li>
+<li>理想变压器输出功率决定输入功率，副线圈负载变化会引起原线圈电流变化。</li>
+</ul></div>
+<details class="example"><summary>正弦交流电电压瞬时值 \(u=311\sin100\pi t\ \text{V}\)，求最大值、有效值、周期和 t = 1/600 s 时的瞬时值</summary>
+<div class="sol">\(U_m=311\ \text{V}\)，\(U=311/\sqrt2=220\ \text{V}\)；\(\omega=100\pi\)，\(T=0.02\ \text{s}\)；\(u=311\sin(100\pi/600)=311\sin30^\circ=155.5\ \text{V}\)。</div>
+</details>
+<details class="example"><summary>发电站输出功率 100 kW，输电电压 10 kV，输电线电阻 10 Ω，求输电线上的功率损耗；若输电电压提高到 100 kV 呢？</summary>
+<div class="sol">\(I=10^5/10^4=10\ \text{A}\)，\(P_{损}=I^2R=1000\ \text{W}\)；升压后 \(I=1\ \text{A}\)，\(P_{损}=10\ \text{W}\)，降为原来的 1/100。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-15">
+<h2><span class="num">15</span>热学</h2>
+<p class="framework">分子动理论 → 内能 → 气体实验定律与理想气体状态方程 → 热力学第一、第二定律。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分子动理论</b><span class="d">：物质由大量分子组成；分子永不停息地做无规则热运动；分子间存在引力和斥力。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>阿伏加德罗常数</b><span class="d">：\(N_A=6.02\times10^{23}\ \text{mol}^{-1}\)；分子数 \(N=nN_A\)；分子质量 \(m_0=M/N_A\)；可估算分子大小（油膜法、球模型）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>布朗运动</b><span class="d">：悬浮在液体中的固体微粒的无规则运动；反映液体分子的无规则运动；微粒越小、温度越高越明显；不是分子运动。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分子间作用力</b><span class="d">：引力和斥力同时存在，都随距离增大而减小，斥力变化更快；r = r₀（约 10⁻¹⁰ m）时合力为零，r &lt; r₀ 表现为斥力，r &gt; r₀ 表现为引力，r &gt; 10r₀ 时可忽略。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分子动能与分子势能</b><span class="d">：温度是分子平均动能的标志；分子势能与分子间距离有关，r = r₀ 时最小；内能是所有分子动能和势能的总和。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>改变内能的两种方式</b><span class="d">：做功和热传递；二者等效但本质不同。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>气体压强的微观解释</b><span class="d">：大量分子频繁碰撞器壁产生；与分子平均动能（温度）和分子密集程度有关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>玻意耳定律</b><span class="d">：等温变化 \(p_1V_1=p_2V_2\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>查理定律</b><span class="d">：等容变化 \(\dfrac{p_1}{T_1}=\dfrac{p_2}{T_2}\)（T 为热力学温度）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>盖—吕萨克定律</b><span class="d">：等压变化 \(\dfrac{V_1}{T_1}=\dfrac{V_2}{T_2}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>理想气体状态方程</b><span class="d">：\(\dfrac{pV}{T}=C\)（一定质量）；\(pV=nRT\) 或 \(pV=NkT\)；热力学温度 \(T=t+273\ \text{K}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>热力学第一定律</b><span class="d">：\(\Delta U=W+Q\)，外界对气体做功 W 取正，气体吸热 Q 取正；能量守恒在热学中的表述。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>热力学第二定律</b><span class="d">：热量不能自发地从低温物体传到高温物体（克劳修斯表述）；不可能从单一热源吸热全部用来做功而不产生其他影响（开尔文表述）；宏观过程有方向性。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>热机效率</b><span class="d">：\(\eta=\dfrac{W}{Q_1}\)，永远小于 1；第二类永动机不可能制成。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$p_1V_1=p_2V_2,\qquad \frac{p_1}{T_1}=\frac{p_2}{T_2},\qquad \frac{V_1}{T_1}=\frac{V_2}{T_2},\qquad \frac{pV}{T}=C,\qquad \Delta U=W+Q$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>温度是分子平均动能的标志，不是内能的标志；内能还与分子数和分子势能有关。</li>
+<li>布朗运动是微粒的运动，不是分子运动，但反映了分子运动。</li>
+<li>气体实验定律中的温度必须是热力学温度。</li>
+<li>热力学第一定律符号规定：气体对外做功 W 为负，放热 Q 为负。</li>
+<li>理想气体没有分子势能，内能只与温度有关。</li>
+</ul></div>
+<details class="example"><summary>一定质量气体在 27 ℃ 时压强 1×10⁵ Pa，体积 2 L，保持温度不变压缩到 1 L，求压强；再保持体积不变加热到 87 ℃，求压强</summary>
+<div class="sol">等温：\(p_2=p_1V_1/V_2=2\times10^5\ \text{Pa}\)。等容：\(p_3=p_2T_3/T_2=2\times10^5\times\dfrac{360}{300}=2.4\times10^5\ \text{Pa}\)。</div>
+</details>
+<details class="example"><summary>气体对外做功 200 J，同时吸热 300 J，气体内能变化多少？</summary>
+<div class="sol">\(\Delta U=W+Q=-200+300=100\ \text{J}\)，内能增加 100 J。</div>
+</details>
+</section>
+
+<section class="chapter" id="hphysics-16">
+<h2><span class="num">16</span>原子物理</h2>
+<p class="framework">光电效应 → 波粒二象性 → 原子结构（核式结构、玻尔模型）→ 原子核（衰变、核反应、质能方程）。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>光电效应</b><span class="d">：光照射金属表面打出电子的现象；发生条件：入射光频率 ≥ 金属的极限频率（截止频率），与光照强度无关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>光电效应规律</b><span class="d">：存在极限频率；光电子最大初动能随频率增大而增大，与光强无关；瞬时发生（不超过 10⁻⁹ s）；饱和光电流与光强成正比。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>爱因斯坦光电效应方程</b><span class="d">：\(E_k=h\nu-W_0\)，\(W_0=h\nu_0\) 为逸出功；\(h=6.63\times10^{-34}\ \text{J·s}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>遏止电压</b><span class="d">：\(eU_c=E_{km}\)，\(U_c=\dfrac{h\nu-W_0}{e}\)，与频率成线性关系，与光强无关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>光子说</b><span class="d">：光的能量是一份一份的，\(E=h\nu\)；光子动量 \(p=\dfrac{h}{\lambda}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>波粒二象性</b><span class="d">：光是电磁波也是粒子；大量光子表现为波动性，个别光子表现为粒子性；频率越高粒子性越明显。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>物质波</b><span class="d">：德布罗意波，\(\lambda=\dfrac{h}{p}\)，一切运动物体都有波动性；电子衍射实验证实。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>原子的核式结构</b><span class="d">：卢瑟福 α 粒子散射实验：绝大多数 α 粒子几乎不偏转，少数大角度偏转，极少数被弹回 → 原子中心有很小、很重的带正电的原子核。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>玻尔模型</b><span class="d">：轨道量子化；定态不辐射能量；跃迁时 \(h\nu=E_m-E_n\)；氢原子基态能量 −13.6 eV，\(E_n=\dfrac{E_1}{n^2}\)，\(r_n=n^2r_1\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氢原子能级跃迁</b><span class="d">：一群处于 n 能级的氢原子可发出 \(\dfrac{n(n-1)}2\) 种频率的光；从 n 跃迁到基态，最大频率对应 n→1，最小频率对应 n→n−1。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>原子核的组成</b><span class="d">：质子和中子（统称核子）；核电荷数 = 质子数 = 原子序数；质量数 A = 质子数 Z + 中子数 N；同位素质子数相同、中子数不同。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>天然放射现象</b><span class="d">：α 衰变 \({}^{A}_{Z}X\to{}^{A-4}_{Z-2}Y+{}^4_2He\)；β 衰变 \({}^{A}_{Z}X\to{}^{A}_{Z+1}Y+{}^0_{-1}e\)（中子转变为质子）；γ 射线伴随产生。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三种射线的性质</b><span class="d">：α（氦核，电离能力最强，穿透最弱）；β（高速电子）；γ（电磁波，穿透最强）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>半衰期</b><span class="d">：半数原子核发生衰变所需时间，\(N=N_0\left(\dfrac12\right)^{t/T}\)，\(m=m_0\left(\dfrac12\right)^{t/T}\)；由原子核内部因素决定，与温度、压强、化学状态无关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>核反应</b><span class="d">：质量数守恒、核电荷数守恒；人工核转变（卢瑟福发现质子、查德威克发现中子）；裂变（链式反应、核反应堆）；聚变（太阳、氢弹）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>质能方程</b><span class="d">：\(E=mc^2\)；核反应中质量亏损 \(\Delta m\) 对应释放能量 \(\Delta E=\Delta mc^2\)；1 u ≈ 931.5 MeV。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>结合能与比结合能</b><span class="d">：原子核分解成核子需要的能量；比结合能越大原子核越稳定；中等质量数的核比结合能最大，裂变和聚变都朝比结合能增大的方向进行。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$E_k=h\nu-W_0,\qquad eU_c=E_{km},\qquad \lambda=\frac{h}{p},\qquad h\nu=E_m-E_n$$</div>
+<div class="formula">$$N=N_0\left(\frac12\right)^{\frac{t}{T}},\qquad \Delta E=\Delta mc^2,\qquad 1\ \text{u}=1.66\times10^{-27}\ \text{kg}=931.5\ \text{MeV}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>能否发生光电效应只由光的频率决定，与光强、照射时间无关；光强只影响饱和光电流。</li>
+<li>β 衰变放出的电子来自原子核内的中子，不是核外电子。</li>
+<li>半衰期是统计规律，对少量原子核无意义。</li>
+<li>核反应中质量数、电荷数守恒，但质量不守恒（有质量亏损）。</li>
+<li>一群氢原子跃迁发出的光频率数为 \(\dfrac{n(n-1)}2\)，一个氢原子最多发出 n−1 种。</li>
+</ul></div>
+<details class="example"><summary>某金属逸出功为 2.5 eV，用频率 1×10¹⁵ Hz 的光照射，能否发生光电效应？（h = 6.63×10⁻³⁴ J·s，1 eV = 1.6×10⁻¹⁹ J）</summary>
+<div class="sol">光子能量 \(E=h\nu=6.63\times10^{-19}\ \text{J}\approx4.14\ \text{eV}\gt2.5\ \text{eV}\)，能发生；最大初动能 \(E_k=4.14-2.5=1.64\ \text{eV}\)。</div>
+</details>
+<details class="example"><summary>放射性元素半衰期为 8 天，经过 24 天剩余原来的几分之几？</summary>
+<div class="sol">经历 3 个半衰期，剩余 \(\left(\dfrac12\right)^3=\dfrac18\)。</div>
+</details>
+</section>
+
+
+
+</main>
+<button class="backtop" aria-label="回到顶部">↑</button>
+<footer class="page">高中数理化总复习 · 物理</footer>
+<script src="assets/katex/katex.min.js"></script>
+<script src="assets/katex/mhchem.min.js"></script>
+<script src="assets/katex/auto-render.min.js"></script>
+<script src="assets/markdown-geo.js"></script>
+<script src="assets/geo.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
