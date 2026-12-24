@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>初中数理化总复习</title>
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="bar-inner">
+  <h1>初中数理化总复习</h1>
+  <div class="progress-text"><span class="n overall">正在读取进度…</span></div>
+</div></header>
+<main class="wrap">
+<div class="hero">
+  <p class="lead">按人教版章节整理全部知识点、定理、公式和化学方程式，配有几何图、物理示意图与易错点、例题。<br>每条知识点前都有勾选框，勾选「已掌握」后本页会显示各科进度和最薄弱的章节。</p>
+</div>
+
+<div class="subjects">
+  <a class="subject-card math" href="math.html">
+    <div class="top"><div class="icon">数</div><div><div class="name">数学</div><div class="sub">27 章</div></div>
+      <div class="ring"><svg viewBox="0 0 56 56" width="56" height="56"><circle cx="28" cy="28" r="24" fill="none" stroke="#e5e7eb" stroke-width="5"/><circle class="bar" cx="28" cy="28" r="24" fill="none" stroke="#2563eb" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 150.8"/></svg><div class="pct">0%</div></div>
+    </div>
+    <p class="desc">有理数、整式与方程、函数、三角形、四边形、圆、相似、统计与概率。含 25 张几何图与 2 个互动图。</p>
+  </a>
+  <a class="subject-card physics" href="physics.html">
+    <div class="top"><div class="icon">理</div><div><div class="name">物理</div><div class="sub">19 章</div></div>
+      <div class="ring"><svg viewBox="0 0 56 56" width="56" height="56"><circle cx="28" cy="28" r="24" fill="none" stroke="#e5e7eb" stroke-width="5"/><circle class="bar" cx="28" cy="28" r="24" fill="none" stroke="#059669" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 150.8"/></svg><div class="pct">0%</div></div>
+    </div>
+    <p class="desc">声、光、热、力、压强、浮力、简单机械、电路、欧姆定律、电功率、电与磁。公式全部附单位，含 3 个互动图。</p>
+  </a>
+  <a class="subject-card chemistry" href="chemistry.html">
+    <div class="top"><div class="icon">化</div><div><div class="name">化学</div><div class="sub">12 章 + 附录</div></div>
+      <div class="ring"><svg viewBox="0 0 56 56" width="56" height="56"><circle cx="28" cy="28" r="24" fill="none" stroke="#e5e7eb" stroke-width="5"/><circle class="bar" cx="28" cy="28" r="24" fill="none" stroke="#ea580c" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 150.8"/></svg><div class="pct">0%</div></div>
+    </div>
+    <p class="desc">空气与氧气、物质构成、水、化学方程式、碳、金属、溶液、酸碱盐。附录汇总 55 条必背方程式与口诀。</p>
+  </a>
+</div>
+
+<div class="weak">
+  <h2>最薄弱的章节</h2>
+  <p class="empty" hidden>打开过学科页面并勾选后，这里会列出掌握率最低的章节。</p>
+  <ol></ol>
+</div>
+
+<div class="weak">
+  <h2>怎么用</h2>
+  <ol class="howto">
+    <li>先打开一科，从头到尾读一遍知识点，<b>能不看课本就解释清楚的再勾选</b>，不要凭印象勾。</li>
+    <li>每章后面的「易错点」对照自己以前的错题，错过的项即使知识点已勾选也要再想一遍。</li>
+    <li>例题先自己做，再点开看解析；做错的回到对应知识点重新勾选为未掌握。</li>
+    <li>回到本页看进度环和「最薄弱的章节」，优先补掌握率最低的几章。</li>
+    <li>进度保存在本机浏览器里（localStorage），换设备或清除浏览器数据后会丢失；每科顶部有「重置本学科」按钮。</li>
+  </ol>
+</div>
+
+<div class="weak">
+  <h2>说明</h2>
+  <p class="howto">章节按人教版教材顺序整理，覆盖义务教育课程标准（2022 年版）的初中阶段内容；图形为矢量图，可缩放；公式用 KaTeX 排版，化学方程式用 mhchem 排版。所有脚本和字体都在本地 <code>assets/</code> 目录，不依赖网络。</p>
+</div>
+</main>
+<footer class="page">初中数理化总复习 · 首页</footer>
+<script src="assets/katex/katex.min.js"></script>
+<script src="assets/katex/auto-render.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

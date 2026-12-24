@@ -1,0 +1,5 @@
+appId: wbapp_JZ3fqgWUHwRuJYK0m1pHuk
+name: 初中数理化总复习
+localDir: /Users/huhao/src/codesnip/python/ai/042-test/zhongkao-review
+appType: web
+entryHtml: index.html

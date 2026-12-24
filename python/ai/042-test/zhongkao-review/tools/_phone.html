@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#888}iframe{display:block;width:390px;height:2400px;border:0;background:#fff}</style></head>
+<body><iframe id="f"></iframe>
+<script>
+const p=new URLSearchParams(location.search);const src=p.get('p')||'../math.html';
+document.getElementById('f').src=src+'?t='+Date.now();
+</script>
+</body></html>

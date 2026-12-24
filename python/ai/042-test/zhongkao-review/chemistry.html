@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>化学总复习 · 初中数理化总复习</title>
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-subject="chemistry">
+<header class="topbar"><div class="bar-inner">
+  <a class="home" href="index.html">‹ 首页</a>
+  <h1>化学总复习</h1>
+  <div class="progress-track"><div class="progress-fill"></div></div>
+  <div class="progress-text"><span class="n">正在统计…</span><button type="button" data-reset>重置本学科</button></div>
+</div></header>
+<main class="wrap">
+<p class="lead">按人教版九年级章节整理，化学方程式用 mhchem 语法排版。每条知识点前的圆圈可勾选「已掌握」，记录保存在本机浏览器里。</p>
+<details class="toc" open><summary>目录（共 12 章 + 附录）</summary><ol>
+  <li><a href="#chemistry-01"><span class="n">01</span>走进化学世界</a></li>
+  <li><a href="#chemistry-02"><span class="n">02</span>我们周围的空气</a></li>
+  <li><a href="#chemistry-03"><span class="n">03</span>物质构成的奥秘</a></li>
+  <li><a href="#chemistry-04"><span class="n">04</span>自然界的水</a></li>
+  <li><a href="#chemistry-05"><span class="n">05</span>化学方程式</a></li>
+  <li><a href="#chemistry-06"><span class="n">06</span>碳和碳的氧化物</a></li>
+  <li><a href="#chemistry-07"><span class="n">07</span>燃料及其利用</a></li>
+  <li><a href="#chemistry-08"><span class="n">08</span>金属和金属材料</a></li>
+  <li><a href="#chemistry-09"><span class="n">09</span>溶液</a></li>
+  <li><a href="#chemistry-10"><span class="n">10</span>酸和碱</a></li>
+  <li><a href="#chemistry-11"><span class="n">11</span>盐 化肥</a></li>
+  <li><a href="#chemistry-12"><span class="n">12</span>化学与生活</a></li>
+  <li><a href="#chemistry-13"><span class="n">附</span>必背方程式与速记</a></li>
+</ol></details>
+
+<section class="chapter" id="chemistry-01">
+<h2><span class="num">01</span>走进化学世界</h2>
+<p class="framework">化学是研究物质的组成、结构、性质及变化规律的学科。分清物理变化/化学变化、物理性质/化学性质是第一个考点。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学研究的对象</b><span class="d">：物质的组成、结构、性质、变化规律以及物质的制备和用途。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>物理变化</b><span class="d">：没有生成新物质的变化，如冰熔化、汽油挥发、灯泡发光；形状、状态变化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学变化（化学反应）</b><span class="d">：有新物质生成的变化，如燃烧、生锈、食物腐败、呼吸作用。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学变化的特征</b><span class="d">：有新物质生成；常伴随发光、放热、变色、放出气体、生成沉淀等现象，但这些现象不能作为判断依据。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>物理性质</b><span class="d">：不需要发生化学变化就表现出来的性质：颜色、状态、气味、熔点、沸点、硬度、密度、溶解性、挥发性、导电性、导热性。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学性质</b><span class="d">：在化学变化中表现出来的性质：可燃性、助燃性、氧化性、还原性、稳定性、酸碱性、活泼性。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>药品的取用</b><span class="d">：不能用手接触药品，不要把鼻孔凑到容器口闻气味，不得尝任何药品的味道；固体用药匙或镊子，液体用倾倒法（瓶塞倒放、标签向手心）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>取用药品的量</b><span class="d">：没有规定用量时取最少量：液体 1～2 mL，固体盖满试管底部即可；剩余药品不能放回原瓶。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>托盘天平的使用</b><span class="d">：左物右码，精确到 0.1 g；腐蚀性药品放在玻璃器皿（小烧杯、表面皿）中称量。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>加热</b><span class="d">：用外焰加热；试管内液体不超过容积的 1/3，试管夹夹在距管口约 1/3 处，管口不对人；给固体加热时管口略向下倾斜。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>洗涤仪器</b><span class="d">：玻璃仪器洗净的标准是内壁附着的水既不聚成水滴也不成股流下。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见仪器</b><span class="d">：试管、烧杯、量筒、酒精灯、胶头滴管、锥形瓶、集气瓶、漏斗；量筒不能加热、不能作反应容器、不能配制溶液。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>实验安全</b><span class="d">：浓酸浓碱的处理、酒精灯的使用（不能用一盏酒精灯引燃另一盏，不能用嘴吹灭）。</span></div></li>
+</ul>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>有发光放热的变化不一定是化学变化（灯泡发光是物理变化），判断的唯一依据是是否有新物质生成。</li>
+<li>“性质”与“变化”不同：“铁能生锈”是化学性质，“铁生锈了”是化学变化。</li>
+<li>量筒读数时俯视读数偏大、仰视读数偏小。</li>
+<li>胶头滴管不能伸入容器内，也不能平放或倒置。</li>
+<li>闻气体气味应用手在瓶口轻轻扇动，让少量气体飘进鼻孔。</li>
+</ul></div>
+<details class="example"><summary>下列变化属于化学变化的是：A. 冰雪融化 B. 钢铁生锈 C. 酒精挥发 D. 灯泡发光</summary>
+<div class="sol">B。钢铁生锈生成了新物质铁锈，其余三项都没有新物质生成。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-02">
+<h2><span class="num">02</span>我们周围的空气</h2>
+<p class="framework">空气的组成 → 氧气的性质与制取 → 催化剂 → 反应类型（化合、分解、氧化）。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>空气的组成</b><span class="d">：按体积计氮气约 78%、氧气约 21%、稀有气体约 0.94%、二氧化碳约 0.03%、其他气体和杂质约 0.03%。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>测定空气中氧气含量</b><span class="d">：红磷燃烧消耗氧气，冷却后打开止水夹，进入集气瓶的水约占容积的 1/5。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>实验成功的关键</b><span class="d">：红磷要足量；装置气密性良好；冷却到室温后再打开止水夹；不能用木炭、硫代替红磷（生成气体）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氮气和稀有气体</b><span class="d">：化学性质不活泼，可作保护气；稀有气体通电发出不同颜色的光，可制成霓虹灯。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧气的物理性质</b><span class="d">：无色无味的气体，密度比空气略大，不易溶于水，液态、固态为淡蓝色。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧气的化学性质</b><span class="d">：比较活泼，能支持燃烧（助燃性），供给呼吸；本身不能燃烧。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧气与金属的反应</b><span class="d">：镁（耀眼白光，白色固体）、铝（表面生成致密氧化膜）、铁（剧烈燃烧，火星四射，黑色固体）、铜（加热生成黑色氧化铜）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧气与非金属的反应</b><span class="d">：碳（二氧化碳）、硫（蓝紫色火焰，刺激性气味气体）、磷（大量白烟，五氧化二磷）、氢气（淡蓝色火焰，水）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧化反应与缓慢氧化</b><span class="d">：物质与氧发生的反应；燃烧是剧烈的氧化反应，铁生锈、食物腐败、呼吸是缓慢氧化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化合反应与分解反应</b><span class="d">：化合反应“多变一”（A + B → AB）；分解反应“一变多”（AB → A + B）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>实验室制氧气的三种方法</b><span class="d">：加热高锰酸钾、加热氯酸钾与二氧化锰混合物、分解过氧化氢（二氧化锰催化）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>催化剂</b><span class="d">：在化学反应中能改变其他物质的反应速率，而本身的质量和化学性质在反应前后都没有变化的物质；“一变两不变”。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧气的收集</b><span class="d">：排水法（不易溶于水，较纯净）或向上排空气法（密度比空气大，较干燥）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氧气的检验与验满</b><span class="d">：检验：带火星的木条伸入瓶内复燃；验满：带火星的木条放在瓶口复燃。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{4P + 5O2 ->[点燃] 2P2O5}$$</div>
+<div class="formula">$$\ce{2H2O2 ->[MnO2] 2H2O + O2 ^}\qquad \ce{2KMnO4 ->[\Delta] K2MnO4 + MnO2 + O2 ^}\qquad \ce{2KClO3 ->[MnO2][\Delta] 2KCl + 3O2 ^}$$</div>
+<div class="formula">$$\ce{2Mg + O2 ->[点燃] 2MgO}\qquad \ce{3Fe + 2O2 ->[点燃] Fe3O4}\qquad \ce{S + O2 ->[点燃] SO2}\qquad \ce{C + O2 ->[点燃] CO2}$$</div>
+<div class="formula">$$\ce{2H2 + O2 ->[点燃] 2H2O}\qquad \ce{2Cu + O2 ->[\Delta] 2CuO}\qquad \ce{4Al + 3O2 -> 2Al2O3}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>测定空气中氧气含量时，进入水的体积少于 1/5 的原因：红磷不足、装置漏气、未冷却就读数。</li>
+<li>氧气有助燃性，但本身不可燃；不能说“氧气是可燃物”。</li>
+<li>铁丝在氧气中燃烧的现象是“剧烈燃烧、火星四射、生成黑色固体”，不是“生成四氧化三铁”（现象不能说出生成物名称）。</li>
+<li>催化剂改变的是反应速率，不改变生成物的质量；“改变”包括加快和减慢。</li>
+<li>二氧化锰在过氧化氢分解中是催化剂，在高锰酸钾分解中是生成物。</li>
+<li>硫在空气中燃烧是淡蓝色火焰，在氧气中是蓝紫色火焰。</li>
+</ul></div>
+<details class="example"><summary>用高锰酸钾制氧气并用排水法收集，实验结束时为什么要先把导管移出水面，再熄灭酒精灯？</summary>
+<div class="sol">防止水槽中的水倒吸入热的试管，使试管炸裂。</div>
+</details>
+<details class="example"><summary>如何鉴别一瓶无色气体是氧气还是空气？</summary>
+<div class="sol">把带火星的木条伸入瓶中，若木条复燃，则是氧气；若无明显变化，则是空气。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-03">
+<h2><span class="num">03</span>物质构成的奥秘</h2>
+<p class="framework">分子、原子、离子 → 原子结构 → 元素与元素周期表 → 化合价 → 化学式。本章是整个化学的“语法”。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分子</b><span class="d">：保持物质化学性质的最小粒子；分子的质量和体积都很小，在不断运动，分子之间有间隔；同种分子性质相同。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>原子</b><span class="d">：化学变化中的最小粒子，在化学变化中不能再分；由原子核（质子、中子）和核外电子构成。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分子的构成</b><span class="d">：分子由原子构成；一个水分子由 2 个氢原子和 1 个氧原子构成。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学变化的实质</b><span class="d">：分子分裂成原子，原子重新组合成新的分子；原子的种类、数目、质量不变。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>离子</b><span class="d">：带电的原子（或原子团）；阳离子带正电（如 Na⁺、Mg²⁺），阴离子带负电（如 Cl⁻、O²⁻）；离子也是构成物质的粒子（NaCl 由 Na⁺ 和 Cl⁻ 构成）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>原子结构</b><span class="d">：原子核由质子和中子构成（氢原子核无中子），核外电子绕核运动；核电荷数 = 质子数 = 核外电子数 = 原子序数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>相对原子质量</b><span class="d">：以一种碳原子质量的 1/12 为标准，其他原子质量与它的比值；相对原子质量 ≈ 质子数 + 中子数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>核外电子排布</b><span class="d">：第一层最多 2 个，第二层最多 8 个，最外层最多 8 个（第一层为最外层时最多 2 个）；最外层电子数决定化学性质。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>最外层电子与性质</b><span class="d">：最外层电子数 &lt; 4 易失电子（金属元素）；&gt; 4 易得电子（非金属元素）；= 8（He 为 2）是稳定结构（稀有气体）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>元素</b><span class="d">：质子数（核电荷数）相同的一类原子的总称；元素只讲种类、不讲个数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>元素符号的意义</b><span class="d">：表示一种元素，也表示这种元素的一个原子；金属、稀有气体、固态非金属的元素符号还表示该物质。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>元素周期表</b><span class="d">：7 个周期（横行）、16 个族（纵列）；原子序数 = 质子数；每种元素都按“原子序数、元素符号、元素名称、相对原子质量”排列。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>元素的分类</b><span class="d">：金属元素（带“钅”）、非金属元素（带“石”“气”“氵”）、稀有气体元素；地壳中含量最多的元素是氧，最多的金属元素是铝。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化合价</b><span class="d">：表示一种元素的原子与其他元素的原子化合时所表现出的性质；有正价、负价；单质中元素化合价为 0，化合物中各元素正负化合价代数和为 0。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见元素的化合价</b><span class="d">：一价钾钠氯氢银，二价氧钙钡镁锌，三铝四硅五价磷，二三铁、二四碳，二四六硫都齐全，铜汞二价最常见。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>原子团的化合价</b><span class="d">：OH⁻ −1，NO₃⁻ −1，SO₄²⁻ −2，CO₃²⁻ −2，HCO₃⁻ −1，NH₄⁺ +1，PO₄³⁻ −3。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学式</b><span class="d">：用元素符号和数字表示物质组成的式子；表示一种物质、该物质的元素组成、一个分子及分子中原子的构成。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学式的书写与读法</b><span class="d">：氧化物氧在后，读作“某化某”；金属在前非金属在后；根据化合价书写并检验代数和为 0。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>相对分子质量</b><span class="d">：化学式中各原子的相对原子质量之和；元素质量比 = 相对原子质量 × 原子个数之比。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>元素的质量分数</b><span class="d">：某元素质量分数 = （该元素相对原子质量 × 原子个数）÷ 相对分子质量 × 100%。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$\text{相对分子质量}=\sum(\text{相对原子质量}\times\text{原子个数})\qquad \text{元素质量分数}=\frac{A_r\times n}{M_r}\times100\%$$</div>
+<div class="theorem"><span class="t">原子中</span>核电荷数 = 质子数 = 核外电子数 = 原子序数；相对原子质量 ≈ 质子数 + 中子数。</div>
+<figure class="fig"><svg viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img">
+<g fill="none" stroke="#1f2430" stroke-width="2">
+<circle cx="60" cy="80" r="12"/><circle cx="60" cy="80" r="26"/><circle cx="60" cy="80" r="40"/>
+<circle cx="180" cy="80" r="12"/><circle cx="180" cy="80" r="26"/><circle cx="180" cy="80" r="40"/>
+<circle cx="300" cy="80" r="12"/><circle cx="300" cy="80" r="26"/>
+</g>
+<g font-size="13" font-weight="700" text-anchor="middle" font-family="inherit">
+<text x="60" y="85">+11</text><text x="60" y="52">2</text><text x="60" y="26">8</text><text x="60" y="5">1</text>
+<text x="180" y="85">+17</text><text x="180" y="52">2</text><text x="180" y="26">8</text><text x="180" y="5">7</text>
+<text x="300" y="85">+17</text><text x="300" y="52">2</text><text x="300" y="26">8</text><text x="300" y="5">8</text>
+</g>
+<g font-size="13" fill="#4a5262" text-anchor="middle" font-family="inherit"><text x="60" y="140">钠原子 Na</text><text x="180" y="140">氯原子 Cl</text><text x="300" y="140">氯离子 Cl⁻</text></g>
+</svg><figcaption>图 3-1 原子结构示意图：圆圈内数字为质子数，弧线上数字为各层电子数</figcaption></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>“由分子构成”和“由原子构成”的物质：水由水分子构成，铁由铁原子构成，氯化钠由离子构成。</li>
+<li>元素只讲种类不讲个数，原子既讲种类又讲个数。</li>
+<li>化学变化中原子的种类、数目、质量不变，分子的种类一定改变。</li>
+<li>最外层电子数为 8 的是稳定结构（He 为 2）；离子的最外层电子数与原子不同。</li>
+<li>标化合价时标在元素符号正上方，标离子电荷时标在右上角，不要混淆。</li>
+</ul></div>
+<details class="example"><summary>求硝酸铵 NH₄NO₃ 中氮元素的质量分数（相对原子质量 N:14，H:1，O:16）</summary>
+<div class="sol">\(M_r=14+4\times1+14+3\times16=80\)，氮元素质量分数 \(=\dfrac{14\times2}{80}\times100\%=35\%\)。</div>
+</details>
+<details class="example"><summary>某氧化物的化学式为 RO₂，其中 R 的质量分数为 50%，求 R 的相对原子质量</summary>
+<div class="sol">\(\dfrac{A_r}{A_r+32}=0.5\)，解得 \(A_r=32\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-04">
+<h2><span class="num">04</span>自然界的水</h2>
+<p class="framework">水的组成（电解水）→ 水的净化 → 硬水与软水 → 爱护水资源。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电解水实验</b><span class="d">：正极产生氧气，负极产生氢气，体积比 V<sub>O₂</sub>:V<sub>H₂</sub> ≈ 1:2；说明水由氢元素和氧元素组成。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>电解水的检验</b><span class="d">：正极气体使带火星木条复燃（氧气）；负极气体能燃烧，产生淡蓝色火焰（氢气）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氢气的性质</b><span class="d">：无色无味，密度最小的气体，难溶于水，具有可燃性；点燃前必须验纯。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>水的性质</b><span class="d">：物理：无色无味、4 ℃ 密度最大（1 g/cm³）、凝固点 0 ℃、沸点 100 ℃；化学：通电分解、与 CO₂ 反应、与 CaO 反应。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>水的净化方法</b><span class="d">：沉淀（加明矾吸附悬浮杂质）、过滤（分离不溶性固体与液体）、吸附（活性炭吸附色素和异味）、蒸馏（净化程度最高，得纯水）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>过滤的操作要点</b><span class="d">：“一贴二低三靠”：滤纸紧贴漏斗内壁；滤纸边缘低于漏斗边缘、液面低于滤纸边缘；烧杯口靠玻璃棒、玻璃棒靠三层滤纸、漏斗下端靠烧杯内壁。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>硬水与软水</b><span class="d">：含较多可溶性钙、镁化合物的水是硬水，不含或含较少的是软水；用肥皂水鉴别：泡沫多为软水，泡沫少浮渣多为硬水。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>硬水的危害与软化</b><span class="d">：用硬水洗衣服浪费肥皂、锅炉结垢；生活中用煮沸降低硬度，实验室用蒸馏。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>爱护水资源</b><span class="d">：节约用水（农业改漫灌为喷灌、滴灌）；防治水体污染（工业废水处理达标后排放、农业合理使用化肥农药）。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{2H2O ->[通电] 2H2 ^ + O2 ^}\qquad \ce{2H2 + O2 ->[点燃] 2H2O}$$</div>
+<div class="formula">$$\ce{CaO + H2O -> Ca(OH)2}\qquad \ce{CO2 + H2O -> H2CO3}\qquad \ce{H2CO3 -> H2O + CO2 ^}$$</div>
+<figure class="fig mid"><svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" role="img">
+<rect x="60" y="30" width="40" height="120" fill="#e0f2fe" stroke="#1f2430" stroke-width="2"/>
+<rect x="160" y="30" width="40" height="120" fill="#e0f2fe" stroke="#1f2430" stroke-width="2"/>
+<rect x="62" y="90" width="36" height="58" fill="#fde68a"/>
+<rect x="162" y="30" width="36" height="58" fill="#fde68a"/>
+<line x1="80" y1="60" x2="80" y2="150" stroke="#1f2430" stroke-width="2"/><line x1="180" y1="60" x2="180" y2="150" stroke="#1f2430" stroke-width="2"/>
+<line x1="80" y1="60" x2="120" y2="60" stroke="#dc2626" stroke-width="2"/><line x1="180" y1="60" x2="140" y2="60" stroke="#1f2430" stroke-width="2"/>
+<rect x="120" y="40" width="20" height="40" fill="#fff" stroke="#1f2430" stroke-width="2"/>
+<text x="132" y="52" font-size="12" text-anchor="middle" font-family="inherit">+</text><text x="132" y="74" font-size="14" text-anchor="middle" font-family="inherit">−</text>
+<g font-size="12" font-family="inherit"><text x="70" y="175">O₂</text><text x="170" y="175">H₂</text><text x="58" y="22" fill="#dc2626">正极</text><text x="172" y="22">负极</text><text x="108" y="190">V(O₂):V(H₂) ≈ 1:2</text></g>
+</svg><figcaption>图 4-1 电解水：正极氧气、负极氢气，体积比约 1:2</figcaption></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>电解水实验中正极气体体积小（氧气），负极气体体积大（氢气），“正氧负氢”。</li>
+<li>电解水生成氢气和氧气，说明水由氢、氧两种元素组成，但不能说水由氢气和氧气组成。</li>
+<li>过滤不能除去可溶性杂质，也不能降低水的硬度；蒸馏得到的水是纯净物。</li>
+<li>冰水混合物是纯净物（只有水一种物质）。</li>
+</ul></div>
+<details class="example"><summary>如何把混有泥沙的河水变成澄清的水？如何得到纯净水？</summary>
+<div class="sol">加明矾沉淀后过滤可得澄清的水（仍含可溶性杂质）；再蒸馏可得纯净水。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-05">
+<h2><span class="num">05</span>化学方程式</h2>
+<p class="framework">质量守恒定律 → 化学方程式的意义 → 书写原则与步骤 → 配平 → 基本反应类型。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>质量守恒定律</b><span class="d">：参加化学反应的各物质的质量总和等于反应后生成的各物质的质量总和；适用于所有化学变化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>质量守恒的微观解释</b><span class="d">：化学反应前后原子的种类、数目、质量都不变。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>质量守恒的宏观解释</b><span class="d">：反应前后元素的种类不变、物质的总质量不变；但物质的种类、分子的种类一定改变。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学方程式的意义</b><span class="d">：表示反应物、生成物和反应条件；表示各物质的粒子个数比；表示各物质的质量比。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>书写原则</b><span class="d">：必须以客观事实为依据；必须遵守质量守恒定律（配平）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>书写步骤</b><span class="d">：写（化学式）→ 配（配平）→ 注（条件、气体↑、沉淀↓）→ 等（短线改等号）→ 查。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>配平方法</b><span class="d">：最小公倍数法、观察法、奇数配偶法、待定系数法；只能改化学式前的系数，不能改化学式。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>“↑”“↓”的使用</b><span class="d">：生成物中的气体标“↑”（反应物中无气体时）；溶液中生成的沉淀标“↓”（反应物中无固体时）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>基本反应类型</b><span class="d">：化合反应（多变一）、分解反应（一变多）、置换反应（单质 + 化合物 → 单质 + 化合物）、复分解反应（两种化合物互相交换成分）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>不属于四种基本类型的反应</b><span class="d">：如 CO + CuO → Cu + CO₂（非置换、非复分解）、甲烷燃烧等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>利用化学方程式的计算</b><span class="d">：步骤：设未知数 → 写化学方程式 → 找相关量（相对分子质量 × 系数）→ 列比例式 → 解 → 答；单位要统一。</span></div></li>
+</ul>
+<div class="theorem"><span class="t">质量守恒定律</span>参加反应的各物质质量总和 = 生成的各物质质量总和；微观原因：原子“三不变”（种类、数目、质量）。</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>质量守恒定律只适用于化学变化，不适用于物理变化。</li>
+<li>“参加反应”的物质质量才算，未参加反应的剩余物质不能算。</li>
+<li>有气体参加或生成的反应，在敞口容器中称量质量可能变化，但仍遵守质量守恒定律。</li>
+<li>配平时不能改动化学式中右下角的数字。</li>
+<li>化学方程式中的“+”读作“和”或“跟”，“=”读作“生成”。</li>
+</ul></div>
+<details class="example"><summary>4 g 氢气与 32 g 氧气恰好完全反应，生成水的质量是多少？</summary>
+<div class="sol">由质量守恒定律，生成水的质量 = 4 + 32 = 36 g。</div>
+</details>
+<details class="example"><summary>加热 6.3 g 高锰酸钾完全分解，生成氧气的质量是多少？（相对分子质量 KMnO₄ = 158，O₂ = 32）</summary>
+<div class="sol">设生成 O₂ 质量为 x。\(\ce{2KMnO4 ->[\Delta] K2MnO4 + MnO2 + O2 ^}\)，316 : 64 = 6.3 g : x，x = 1.28 g。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-06">
+<h2><span class="num">06</span>碳和碳的氧化物</h2>
+<p class="framework">金刚石、石墨、C₆₀ → 碳的化学性质 → 二氧化碳的性质与制取 → 一氧化碳。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>碳的单质</b><span class="d">：金刚石（无色透明、硬度最大、正八面体）、石墨（深灰色、软、导电、层状）、C₆₀（足球烯）；物理性质差异是因为碳原子的排列方式不同。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>无定形碳</b><span class="d">：木炭、活性炭（疏松多孔，有吸附性）、焦炭、炭黑；木炭可吸附色素和异味。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>碳的化学性质</b><span class="d">：常温下稳定；高温下能跟氧气反应（充分燃烧生成 CO₂，不充分生成 CO）；具有还原性，能还原金属氧化物。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二氧化碳的物理性质</b><span class="d">：无色无味的气体，密度比空气大，能溶于水；固态二氧化碳叫“干冰”，升华吸热。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二氧化碳的化学性质</b><span class="d">：不能燃烧也不支持燃烧（一般情况）、不供给呼吸；与水反应生成碳酸；与石灰水反应生成碳酸钙；高温下与碳反应生成 CO。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二氧化碳的实验室制法</b><span class="d">：药品：大理石（或石灰石）与稀盐酸；发生装置：固液不加热型；收集：向上排空气法（能溶于水且与水反应，不能用排水法）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二氧化碳的检验与验满</b><span class="d">：检验：通入澄清石灰水变浑浊；验满：燃着的木条放在瓶口熄灭。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>制 CO₂ 的注意点</b><span class="d">：不能用稀硫酸（生成的硫酸钙微溶，覆盖在表面阻止反应）；不能用碳酸钠（反应太快不便收集）；不能用浓盐酸（挥发出 HCl 气体使 CO₂ 不纯）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>一氧化碳的性质</b><span class="d">：无色无味的气体，密度略小于空气，难溶于水；有剧毒（与血红蛋白结合）；能燃烧，火焰呈蓝色；有还原性，可冶炼金属。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>CO 与 CO₂ 的鉴别</b><span class="d">：分别通入澄清石灰水，变浑浊的是 CO₂；或分别通过灼热的氧化铜，黑色变红的是 CO。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>温室效应</b><span class="d">：CO₂、甲烷等气体含量增多导致；防止措施：减少化石燃料燃烧、植树造林。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{C + O2 ->[点燃] CO2}\qquad \ce{2C + O2 ->[点燃] 2CO}\qquad \ce{CO2 + C ->[高温] 2CO}$$</div>
+<div class="formula">$$\ce{C + 2CuO ->[高温] 2Cu + CO2 ^}\qquad \ce{3C + 2Fe2O3 ->[高温] 4Fe + 3CO2 ^}$$</div>
+<div class="formula">$$\ce{CO2 + H2O -> H2CO3}\qquad \ce{CO2 + Ca(OH)2 -> CaCO3 v + H2O}\qquad \ce{CaCO3 + 2HCl -> CaCl2 + H2O + CO2 ^}$$</div>
+<div class="formula">$$\ce{2CO + O2 ->[点燃] 2CO2}\qquad \ce{CO + CuO ->[\Delta] Cu + CO2}\qquad \ce{3CO + Fe2O3 ->[高温] 2Fe + 3CO2}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>金刚石和石墨的物理性质差异很大，但化学性质相同（都是碳元素组成的单质）。</li>
+<li>CO₂ 能溶于水，且与水反应，所以不能用排水法收集。</li>
+<li>CO 有毒但无色无味，不能用闻气味的方法判断。</li>
+<li>CO 还原氧化铜的实验中，要先通 CO 再加热（排尽空气防爆炸），先停止加热再停止通 CO（防生成的铜被氧化）。</li>
+<li>碳还原氧化铜需要“高温”，一氧化碳还原氧化铜只需“加热”。</li>
+<li>实验室制 CO₂ 不能用稀硫酸代替稀盐酸。</li>
+</ul></div>
+<details class="example"><summary>如何鉴别两瓶无色气体，一瓶是 CO₂，一瓶是 CO？</summary>
+<div class="sol">分别将燃着的木条伸入瓶中，火焰熄灭的是 CO₂，气体被点燃（蓝色火焰）的是 CO；或分别通入澄清石灰水，变浑浊的是 CO₂。</div>
+</details>
+<details class="example"><summary>把 CO₂ 通入紫色石蕊试液中，试液变红，原因是什么？</summary>
+<div class="sol">CO₂ 与水反应生成碳酸，碳酸使紫色石蕊试液变红；加热后试液又变紫（碳酸分解）。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-07">
+<h2><span class="num">07</span>燃料及其利用</h2>
+<p class="framework">燃烧条件 → 灭火原理 → 爆炸 → 化石燃料 → 能源与环境。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>燃烧</b><span class="d">：可燃物与氧气发生的一种发光、放热的剧烈的氧化反应。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>燃烧的三个条件</b><span class="d">：可燃物；与氧气（或空气）接触；温度达到着火点；三者缺一不可。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>着火点</b><span class="d">：可燃物燃烧所需的最低温度，是物质的属性，不能降低。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>灭火的原理</b><span class="d">：清除可燃物，或隔绝氧气，或降温到着火点以下；只需破坏一个燃烧条件。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见灭火方法</b><span class="d">：用水灭火（降温）、用沙土或湿布（隔绝空气）、用灭火器（隔绝空气并降温）、砍掉隔离带（清除可燃物）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>爆炸</b><span class="d">：可燃物在有限空间内急剧燃烧，短时间内聚集大量热，气体体积急剧膨胀；可燃性气体（粉尘）与空气混合遇明火可能爆炸，点燃前要验纯。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三大化石燃料</b><span class="d">：煤（含 C，主要含碳元素）、石油（混合物，含 C、H 等）、天然气（主要成分甲烷 CH₄）；都是不可再生能源、混合物（天然气也算混合物）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>煤的综合利用</b><span class="d">：煤的干馏（隔绝空气加强热）得焦炭、煤焦油、焦炉气，属于化学变化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>石油的炼制</b><span class="d">：石油的分馏（根据沸点不同分离）得汽油、煤油、柴油等，属于物理变化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学反应中的能量变化</b><span class="d">：放热反应（燃烧、中和、活泼金属与酸）、吸热反应（碳与二氧化碳、高锰酸钾分解）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>燃料的燃烧与环境污染</b><span class="d">：硫、氮的氧化物形成酸雨；CO₂ 造成温室效应；CO 有毒；汽车尾气中 NO₂、CO 等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>新能源</b><span class="d">：氢气（最清洁，产物是水）、太阳能、风能、核能、乙醇（可再生能源，燃烧生成 CO₂ 和水）。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{CH4 + 2O2 ->[点燃] CO2 + 2H2O}\qquad \ce{C2H5OH + 3O2 ->[点燃] 2CO2 + 3H2O}$$</div>
+<div class="formula">$$\ce{S + O2 ->[点燃] SO2}\qquad \ce{4NH3 + 5O2 ->[催化剂][\Delta] 4NO + 6H2O}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>灭火是降温到<b>着火点以下</b>，不是降低着火点。</li>
+<li>“点燃”和“加热”不同，“点燃”指引发燃烧，“加热”指持续供热；条件要写对。</li>
+<li>石油分馏是物理变化，煤的干馏是化学变化。</li>
+<li>氢气是最清洁的能源，但制取成本高、贮存困难。</li>
+<li>可燃性气体验纯的方法：用小试管收集气体，靠近火焰，发出尖锐的爆鸣声则不纯，声音很小则较纯。</li>
+</ul></div>
+<details class="example"><summary>为什么用扇子扇蜡烛火焰会熄灭，而扇篝火反而烧得更旺？</summary>
+<div class="sol">扇蜡烛时，流动的空气带走热量，使温度降到着火点以下而熄灭；扇篝火时，篝火热量大，扇风不会降温到着火点以下，反而补充了氧气，所以烧得更旺。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-08">
+<h2><span class="num">08</span>金属和金属材料</h2>
+<p class="framework">金属材料与合金 → 金属的化学性质 → 金属活动性顺序 → 冶炼 → 锈蚀与防护。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属的物理性质</b><span class="d">：常温下多为固体（汞为液体），有金属光泽、导电性、导热性、延展性；不同金属密度、熔点、硬度差异大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>合金</b><span class="d">：金属与金属（或非金属）熔合而成的具有金属特性的物质；合金的硬度一般比组成它的纯金属大、熔点低、抗腐蚀性更强；合金是混合物。如生铁、钢（含碳）、黄铜、硬铝。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属与氧气的反应</b><span class="d">：镁、铝常温就能反应；铁、铜在加热或点燃时反应；金高温也不反应。活动性越强越易反应。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属与酸的反应</b><span class="d">：排在氢前面的金属能与稀盐酸、稀硫酸反应生成盐和氢气；金属越活泼反应越剧烈。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属与盐溶液的反应</b><span class="d">：活动性强的金属能把活动性弱的金属从其盐溶液中置换出来（“前置后”）；K、Ca、Na 除外（先与水反应）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属活动性顺序</b><span class="d">：K Ca Na Mg Al Zn Fe Sn Pb (H) Cu Hg Ag Pt Au，由强到弱；越靠前活动性越强。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>置换反应</b><span class="d">：一种单质与一种化合物反应生成另一种单质和另一种化合物，如 Fe + CuSO₄、H₂ + CuO、C + CuO。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>铁的冶炼</b><span class="d">：原理：在高温下用 CO 把铁从铁矿石（赤铁矿 Fe₂O₃、磁铁矿 Fe₃O₄）中还原出来；设备：高炉；原料：铁矿石、焦炭、石灰石、空气。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>炼铁的注意事项</b><span class="d">：尾气 CO 要点燃或收集处理；得到的是生铁（含碳合金）而不是纯铁。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>铁的锈蚀</b><span class="d">：铁与氧气、水同时接触时生锈（主要成分 Fe₂O₃·xH₂O）；干燥的空气中不易生锈，只与水接触也难生锈。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>防锈方法</b><span class="d">：隔绝氧气和水——刷漆、涂油、镀一层耐腐蚀金属、烤蓝、制成合金（不锈钢）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>金属资源的保护</b><span class="d">：防止金属腐蚀；回收利用废旧金属；有计划合理地开采矿物；寻找代用品。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见金属的俗名</b><span class="d">：Fe₂O₃ 铁锈（红棕色）、Fe₃O₄ 磁铁矿（黑色）、FeCO₃ 菱铁矿、FeS₂ 黄铁矿（硫铁矿）。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{Fe + CuSO4 -> FeSO4 + Cu}\qquad \ce{Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag}\qquad \ce{2Al + 3CuSO4 -> Al2(SO4)3 + 3Cu}$$</div>
+<div class="formula">$$\ce{Fe + 2HCl -> FeCl2 + H2 ^}\qquad \ce{Zn + H2SO4 -> ZnSO4 + H2 ^}\qquad \ce{Mg + 2HCl -> MgCl2 + H2 ^}\qquad \ce{2Al + 6HCl -> 2AlCl3 + 3H2 ^}$$</div>
+<div class="formula">$$\ce{Fe2O3 + 3CO ->[高温] 2Fe + 3CO2}\qquad \ce{3Fe + 2O2 ->[点燃] Fe3O4}\qquad \ce{2Cu + O2 ->[\Delta] 2CuO}$$</div>
+<div class="formula">$$\ce{Fe2O3 + 6HCl -> 2FeCl3 + 3H2O}\qquad \ce{CuO + H2SO4 -> CuSO4 + H2O}\qquad \ce{Fe + 2AgNO3 -> Fe(NO3)2 + 2Ag}$$</div>
+<div class="callout note"><div class="h">金属活动性顺序</div>K Ca Na Mg Al Zn Fe Sn Pb (H) Cu Hg Ag Pt Au；氢前的金属能与稀酸反应放出氢气，前面的金属能把后面的金属从盐溶液中置换出来。</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>铁与稀盐酸、稀硫酸反应生成的是亚铁盐（Fe²⁺，浅绿色），不是 Fe³⁺。</li>
+<li>金、铂等不活泼金属在自然界中以单质形式存在；钾、钙、钠太活泼，不能置换盐溶液中的金属。</li>
+<li>合金是混合物，不是纯净物；生铁和钢都是铁碳合金。</li>
+<li>铁生锈是化学变化，锈的主要成分是氧化铁；铝表面生成的氧化铝薄膜能阻止进一步氧化，所以铝耐腐蚀。</li>
+<li>判断金属活动性强弱的方法：与酸反应的剧烈程度、与盐溶液能否反应。</li>
+</ul></div>
+<details class="example"><summary>如何用实验验证 Fe、Cu、Ag 三种金属的活动性顺序？</summary>
+<div class="sol">取两支试管，分别加入硫酸亚铁溶液和硫酸铜溶液（或硝酸银溶液），都放入铜丝；若铜能置换出银但不能置换出铁，则活动性 Fe &gt; Cu &gt; Ag。最简方案：把铜丝分别插入 FeSO₄ 和 AgNO₃ 溶液中。</div>
+</details>
+<details class="example"><summary>用 100 t 含氧化铁 80% 的赤铁矿冶炼，理论上可得到纯铁多少吨？</summary>
+<div class="sol">Fe₂O₃ 质量 = 80 t。设生成 Fe 质量为 x。\(\ce{Fe2O3 + 3CO ->[高温] 2Fe + 3CO2}\)，160 : 112 = 80 t : x，x = 56 t。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-09">
+<h2><span class="num">09</span>溶液</h2>
+<p class="framework">溶液的形成 → 饱和溶液 → 溶解度与溶解度曲线 → 溶质质量分数及计算 → 溶液配制。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>溶液</b><span class="d">：一种或几种物质分散到另一种物质里形成的均一、稳定的混合物；特征：均一性、稳定性、混合物。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>溶质与溶剂</b><span class="d">：被溶解的物质是溶质，能溶解其他物质的物质是溶剂；水是最常用的溶剂；两种液体互溶时量多的为溶剂，有水时水是溶剂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>溶解时的吸热与放热</b><span class="d">：NaOH、浓硫酸溶于水放热；NH₄NO₃ 溶于水吸热；NaCl 溶于水温度变化不大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>乳浊液与悬浊液</b><span class="d">：小液滴分散到液体中形成乳浊液；固体小颗粒悬浮于液体中形成悬浊液；都不均一、不稳定。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>饱和溶液与不饱和溶液</b><span class="d">：在一定温度下、一定量溶剂里，不能再溶解某种溶质的溶液叫饱和溶液；饱和与不饱和可以相互转化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>饱和与不饱和的转化</b><span class="d">：不饱和 → 饱和：加溶质、蒸发溶剂、降温（大多数）；饱和 → 不饱和：加溶剂、升温（大多数）。Ca(OH)₂ 例外。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>浓溶液与稀溶液</b><span class="d">：饱和溶液不一定是浓溶液，不饱和溶液不一定是稀溶液；只有同温度下同一溶质的饱和溶液才比不饱和溶液浓。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>固体溶解度</b><span class="d">：在<b>一定温度</b>下，某固体物质在 <b>100 g 溶剂</b>里达到<b>饱和状态</b>时所溶解的质量；四要素：温度、100 g 溶剂、饱和、克数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>影响溶解度的因素</b><span class="d">：温度（大多数固体随温度升高溶解度增大，Ca(OH)₂ 减小，NaCl 变化不大）；气体溶解度随温度升高减小、随压强增大而增大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>溶解度曲线</b><span class="d">：曲线上的点表示饱和；曲线上方表示有未溶固体（饱和）；下方表示不饱和；交点表示该温度下两物质溶解度相等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>结晶</b><span class="d">：冷却热饱和溶液（溶解度受温度影响大的物质，如 KNO₃）；蒸发结晶（溶解度受温度影响小的物质，如 NaCl）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>溶质质量分数</b><span class="d">：溶质质量与溶液质量之比，\(\text{溶质质量分数}=\dfrac{\text{溶质质量}}{\text{溶液质量}}\times100\%\)；溶液质量 = 溶质质量 + 溶剂质量。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>配制一定溶质质量分数的溶液</b><span class="d">：步骤：计算 → 称量（量取）→ 溶解 → 装瓶贴标签；仪器：天平、药匙、量筒、胶头滴管、烧杯、玻璃棒。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>稀释计算</b><span class="d">：稀释前后溶质质量不变，\(m_{浓}\times w_{浓}=m_{稀}\times w_{稀}\)。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$\text{溶质质量分数}=\frac{m_{溶质}}{m_{溶液}}\times100\%=\frac{m_{溶质}}{m_{溶质}+m_{溶剂}}\times100\%\qquad m_{浓}w_{浓}=m_{稀}w_{稀}$$</div>
+<figure class="geo" data-cap="图 9-1 溶解度曲线：KNO₃ 随温度升高明显增大，NaCl 变化不大，Ca(OH)₂ 随温度升高减小"><script type="text/geo">
+grid step=1 style=grid
+axes xlabel="温度/℃" ylabel="溶解度/g"
+dots off
+point K0 0 0.7
+point K2 2 1.6
+point K4 4 3.2
+point K6 6 5.5
+point K8 8 8.6
+point K10 10 11
+poly K0 K2 K4 K6 K8 K10 style=pkc
+point N0 0 1.8
+point N10 10 2.0
+poly N0 N10 style=aux
+point C0 0 0.09
+point C4 4 0.05
+point C10 10 0.04
+poly C0 C4 C10 style=soft
+text 8.3 9.6 "KNO₃"
+text 8.6 2.6 "NaCl"
+text 6.5 0.6 "Ca(OH)₂"
+text 0.2 -1.1 "横轴每格 10 ℃，纵轴每格 20 g"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>溶液是均一、稳定的混合物，但无色透明不是溶液的特征（硫酸铜溶液是蓝色的）。</li>
+<li>饱和溶液不一定是浓溶液，不饱和溶液不一定是稀溶液。</li>
+<li>溶解度的定义必须同时满足四个条件，“一定温度、100 g 溶剂、饱和状态、单位克”。</li>
+<li>溶质质量分数是溶质与<b>溶液</b>质量之比，不是与溶剂质量之比。</li>
+<li>稀释时溶质质量不变，溶液质量改变。</li>
+</ul></div>
+<details class="example"><summary>把 20 g NaCl 溶于 80 g 水中，所得溶液的溶质质量分数是多少？</summary>
+<div class="sol">\(\dfrac{20}{20+80}\times100\%=20\%\)。</div>
+</details>
+<details class="example"><summary>配制 200 g 溶质质量分数为 10% 的 NaCl 溶液，需要 NaCl 和水各多少克？</summary>
+<div class="sol">NaCl：\(200\times10\%=20\ \text{g}\)；水：\(200-20=180\ \text{g}\)（即 180 mL）。</div>
+</details>
+<details class="example"><summary>把 50 g 溶质质量分数为 20% 的溶液稀释成 10%，需加水多少克？</summary>
+<div class="sol">溶质 10 g 不变，稀释后溶液质量 \(=10\div10\%=100\ \text{g}\)，加水 \(100-50=50\ \text{g}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-10">
+<h2><span class="num">10</span>酸和碱</h2>
+<p class="framework">常见的酸（盐酸、硫酸）→ 常见的碱（氢氧化钠、氢氧化钙）→ 指示剂与 pH → 中和反应。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>酸碱指示剂</b><span class="d">：石蕊遇酸变红、遇碱变蓝；酚酞遇酸不变色、遇碱变红。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见的酸</b><span class="d">：盐酸（HCl，氯化氢的水溶液）、硫酸（H₂SO₄）、碳酸、硝酸；浓盐酸有挥发性，在空气中形成白雾；浓硫酸有吸水性和脱水性、腐蚀性。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>浓硫酸的稀释</b><span class="d">：把浓硫酸沿器壁慢慢注入水中，并不断搅拌；切不可把水倒入浓硫酸中。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>酸的通性</b><span class="d">：与指示剂作用；与活泼金属反应生成盐和氢气；与金属氧化物反应生成盐和水；与碱发生中和反应；与某些盐反应。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见的碱</b><span class="d">：氢氧化钠（NaOH，烧碱、火碱、苛性钠，易潮解，溶于水放热）、氢氧化钙（Ca(OH)₂，熟石灰、消石灰，微溶于水，水溶液是石灰水）、氨水（NH₃·H₂O）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>碱的通性</b><span class="d">：与指示剂作用；与非金属氧化物反应生成盐和水；与酸发生中和反应；与某些盐反应。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>非金属氧化物与碱的反应</b><span class="d">：CO₂、SO₂、SO₃ 等能与碱反应，所以碱溶液要密封保存；NaOH 吸收 CO₂ 后会变质。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中和反应</b><span class="d">：酸与碱作用生成盐和水的反应，是复分解反应；放出热量。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>pH</b><span class="d">：表示溶液酸碱性强弱，范围 0～14；pH &lt; 7 酸性（越小酸性越强），pH = 7 中性，pH &gt; 7 碱性（越大碱性越强）；用 pH 试纸测定（玻璃棒蘸取待测液滴在试纸上，与标准比色卡对照）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>pH 试纸的使用注意</b><span class="d">：不能把试纸伸入待测液，不能先用水润湿试纸（会稀释待测液）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中和反应的应用</b><span class="d">：改良酸性土壤（熟石灰）、处理工厂废水（熟石灰）、治疗胃酸过多（氢氧化铝、氢氧化镁）、蚊虫叮咬涂碱性物质。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>酸、碱的腐蚀性</b><span class="d">：使用时要注意安全，沾到皮肤上立即用大量水冲洗；浓硫酸沾到皮肤上先用干布擦拭再用水冲洗。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{NaOH + HCl -> NaCl + H2O}\qquad \ce{Ca(OH)2 + 2HCl -> CaCl2 + 2H2O}\qquad \ce{H2SO4 + 2NaOH -> Na2SO4 + 2H2O}$$</div>
+<div class="formula">$$\ce{Fe2O3 + 6HCl -> 2FeCl3 + 3H2O}\qquad \ce{CuO + H2SO4 -> CuSO4 + H2O}\qquad \ce{Fe + 2HCl -> FeCl2 + H2 ^}$$</div>
+<div class="formula">$$\ce{2NaOH + CO2 -> Na2CO3 + H2O}\qquad \ce{Ca(OH)2 + CO2 -> CaCO3 v + H2O}\qquad \ce{2NaOH + SO2 -> Na2SO3 + H2O}$$</div>
+<div class="formula">$$\ce{Ca(OH)2 + Na2CO3 -> CaCO3 v + 2NaOH}\qquad \ce{2NaOH + CuSO4 -> Cu(OH)2 v + Na2SO4}\qquad \ce{3NaOH + FeCl3 -> Fe(OH)3 v + 3NaCl}$$</div>
+<div class="formula">$$\ce{Al(OH)3 + 3HCl -> AlCl3 + 3H2O}\qquad \ce{Mg(OH)2 + 2HCl -> MgCl2 + 2H2O}\qquad \ce{HCl + AgNO3 -> AgCl v + HNO3}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>稀释浓硫酸时必须“酸入水”，顺序不能颠倒。</li>
+<li>NaOH 必须密封保存：既防止吸水潮解，也防止吸收 CO₂ 变质。</li>
+<li>pH 试纸不能先润湿；测出的是整数近似值，不能精确到小数。</li>
+<li>酸溶液和酸性溶液不同：酸溶液一定是酸性，盐溶液也可能显酸性或碱性（如 Na₂CO₃ 显碱性）。</li>
+<li>中和反应一定生成盐和水，但生成盐和水的反应不一定是中和反应（如 CO₂ + NaOH）。</li>
+</ul></div>
+<details class="example"><summary>如何鉴别一瓶溶液是稀盐酸还是氢氧化钠溶液？</summary>
+<div class="sol">取少量溶液于试管，滴加酚酞试液，变红的是 NaOH 溶液，不变色的是稀盐酸；或用 pH 试纸测 pH。</div>
+</details>
+<details class="example"><summary>向氢氧化钠溶液中滴加稀盐酸直至过量，溶液 pH 如何变化？</summary>
+<div class="sol">pH 从大于 7 逐渐减小到 7（恰好中和），继续滴加则小于 7。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-11">
+<h2><span class="num">11</span>盐 化肥</h2>
+<p class="framework">常见的盐 → 复分解反应 → 物质的检验与鉴别 → 粗盐提纯 → 化肥。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>盐</b><span class="d">：由金属离子（或铵根离子）和酸根离子构成的化合物；盐是“一类物质”，食盐（NaCl）只是其中一种。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>氯化钠</b><span class="d">：俗称食盐，白色固体，易溶于水，溶解度受温度影响小；生理盐水 0.9%；用途：调味、防腐、制碱、融雪。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>碳酸钠</b><span class="d">：Na₂CO₃，纯碱、苏打，白色粉末，易溶于水，水溶液显碱性；用于玻璃、造纸、纺织、洗涤剂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>碳酸氢钠</b><span class="d">：NaHCO₃，小苏打，受热分解生成碳酸钠、水和二氧化碳；用于焙制糕点、治疗胃酸过多。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>碳酸钙</b><span class="d">：CaCO₃，石灰石、大理石的主要成分，难溶于水；高温分解生成氧化钙和二氧化碳；可作补钙剂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>粗盐提纯</b><span class="d">：步骤：溶解 → 过滤 → 蒸发 → 计算产率；除去不溶性杂质；可溶性杂质（MgCl₂、CaCl₂ 等）需用化学方法除去。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>复分解反应</b><span class="d">：两种化合物互相交换成分，生成另外两种化合物的反应，AB + CD → AD + CB。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>复分解反应的条件</b><span class="d">：生成物中有沉淀、气体或水，三者具备其一即可发生。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>溶解性表</b><span class="d">：钾、钠、铵盐和硝酸盐全溶；盐酸盐不溶 AgCl；硫酸盐不溶 BaSO₄；碳酸盐只溶钾、钠、铵。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见离子的检验</b><span class="d">：CO₃²⁻：加稀盐酸产生使澄清石灰水变浑浊的气体；Cl⁻：加硝酸银和稀硝酸产生白色沉淀；SO₄²⁻：加硝酸钡和稀硝酸产生白色沉淀；NH₄⁺：加熟石灰研磨产生刺激性气味气体；Cu²⁺蓝色、Fe³⁺黄色、Fe²⁺浅绿色。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见沉淀</b><span class="d">：白色：CaCO₃、BaCO₃、AgCl、BaSO₄（不溶于稀硝酸）；蓝色：Cu(OH)₂；红褐色：Fe(OH)₃。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>化学肥料</b><span class="d">：氮肥（促进茎叶生长）、磷肥（促进根系发育、抗寒抗旱）、钾肥（增强抗倒伏、抗病虫害）、复合肥（含两种或以上营养元素）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>铵态氮肥</b><span class="d">：不能与碱性物质（熟石灰、草木灰）混合施用，否则产生 NH₃ 降低肥效；检验铵根：加碱研磨闻刺激性气味或湿润红色石蕊试纸变蓝。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>物质的分类</b><span class="d">：纯净物（单质、化合物）与混合物；化合物分为氧化物、酸、碱、盐、有机物。</span></div></li>
+</ul>
+<h3>化学方程式</h3>
+<div class="formula">$$\ce{Na2CO3 + 2HCl -> 2NaCl + H2O + CO2 ^}\qquad \ce{NaHCO3 + HCl -> NaCl + H2O + CO2 ^}\qquad \ce{2NaHCO3 ->[\Delta] Na2CO3 + H2O + CO2 ^}$$</div>
+<div class="formula">$$\ce{CaCO3 ->[高温] CaO + CO2 ^}\qquad \ce{CaCO3 + 2HCl -> CaCl2 + H2O + CO2 ^}\qquad \ce{Na2CO3 + CaCl2 -> CaCO3 v + 2NaCl}$$</div>
+<div class="formula">$$\ce{NaCl + H2O + NH3 + CO2 -> NaHCO3 v + NH4Cl}\qquad \ce{2NH4Cl + Ca(OH)2 ->[\Delta] CaCl2 + 2NH3 ^ + 2H2O}$$</div>
+<div class="formula">$$\ce{H2SO4 + BaCl2 -> BaSO4 v + 2HCl}\qquad \ce{Na2CO3 + Ca(OH)2 -> CaCO3 v + 2NaOH}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>“盐”是一类物质，食盐只是 NaCl；Na₂CO₃ 是盐但水溶液显碱性。</li>
+<li>BaCO₃、CaCO₃ 溶于稀硝酸，BaSO₄、AgCl 不溶于稀硝酸，鉴别时需加稀硝酸。</li>
+<li>复分解反应必须四种物质都是化合物（酸、碱、盐之间的反应），且生成物有沉淀、气体或水。</li>
+<li>铵态氮肥不能与碱性物质混合施用。</li>
+<li>碳酸钠俗称纯碱，属于盐不属于碱。</li>
+</ul></div>
+<details class="example"><summary>如何鉴别 NaCl、Na₂CO₃、NaOH 三种白色固体？</summary>
+<div class="sol">各取少量溶于水，滴加酚酞：不变色的是 NaCl；另两种各取溶液加稀盐酸，有气泡产生的是 Na₂CO₃，无气泡的是 NaOH。</div>
+</details>
+<details class="example"><summary>下列反应能否发生：Na₂CO₃ + KCl，BaCl₂ + H₂SO₄？</summary>
+<div class="sol">Na₂CO₃ + KCl：无沉淀、气体或水生成，不能发生。BaCl₂ + H₂SO₄：生成 BaSO₄ 沉淀，能发生。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-12">
+<h2><span class="num">12</span>化学与生活</h2>
+<p class="framework">营养物质 → 有机物与合成材料 → 复合材料 → 白色污染与健康。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>蛋白质</b><span class="d">：构成细胞的基本物质，是机体生长和修补受损组织的原料；蛋白质受热、遇酸碱、重金属盐、甲醛会变性（不可逆）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>糖类</b><span class="d">：由 C、H、O 三种元素组成，是主要的供能物质；淀粉、葡萄糖、蔗糖、麦芽糖都属于糖类；淀粉在体内转化为葡萄糖。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>油脂</b><span class="d">：重要的供能物质，贮存在体内；植物油脂呈液态，动物油脂呈固态。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>维生素</b><span class="d">：调节新陈代谢、预防疾病、维持身体健康；不能提供能量；缺乏维生素 C 易患坏血病，缺乏维生素 A 易患夜盲症。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>无机盐与水</b><span class="d">：钙、磷、铁、锌等元素是人体必需的；幼儿缺钙易患佝偻病，缺铁易患贫血。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>有机物</b><span class="d">：含碳的化合物（CO、CO₂、碳酸盐等除外）；甲烷是最简单的有机物；有机物分子一般较大、多数难溶于水、易燃烧。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>有机合成材料</b><span class="d">：塑料、合成纤维、合成橡胶；塑料有热塑性（链状结构）和热固性（网状结构）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>天然材料</b><span class="d">：棉花、羊毛、蚕丝、天然橡胶；棉花的主要成分是纤维素。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>复合材料</b><span class="d">：两种或多种材料复合而成，性能优于单一材料；钢筋混凝土、玻璃钢、碳纤维复合材料。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>白色污染</b><span class="d">：废弃塑料造成的环境污染；解决途径：减少使用、重复使用、使用可降解塑料、回收再生。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>鉴别合成纤维与天然纤维</b><span class="d">：燃烧法——棉纤维有烧纸气味，羊毛有烧焦羽毛气味，合成纤维燃烧有特殊气味并结成硬块。</span></div></li>
+</ul>
+<div class="formula">$$\ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O}\quad \text{（葡萄糖氧化，放出能量）}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>糖类不一定有甜味（淀粉、纤维素无甜味），有甜味的不一定是糖类（糖精）。</li>
+<li>维生素不是供能物质，不能提供能量。</li>
+<li>塑料是混合物，不是纯净物；有机合成材料是有机物。</li>
+<li>CO₂、CO、碳酸盐虽然含碳，但属于无机物。</li>
+<li>甲醛会使蛋白质变性，不能用来浸泡食品；重金属盐中毒可服用富含蛋白质的食物（如牛奶、蛋清）解毒。</li>
+</ul></div>
+<details class="example"><summary>如何鉴别一块布料是棉的还是合成纤维的？</summary>
+<div class="sol">取少量布料纤维点燃，闻气味：有烧纸气味、灰烬松散的是棉；有特殊气味、熔化成硬块的是合成纤维。</div>
+</details>
+</section>
+
+<section class="chapter" id="chemistry-13">
+<h2><span class="num">附</span>必背化学方程式与速记</h2>
+<p class="framework">中考必背方程式汇总，按反应类型和章节分组；加最后的速记口诀。</p>
+<h3>必背化学方程式</h3>
+<div class="tbl-wrap"><table>
+<thead><tr><th>序号</th><th>化学方程式</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>\(\ce{2H2O ->[通电] 2H2 ^ + O2 ^}\)</td><td>电解水</td></tr>
+<tr><td>2</td><td>\(\ce{2H2O2 ->[MnO2] 2H2O + O2 ^}\)</td><td>实验室制氧气</td></tr>
+<tr><td>3</td><td>\(\ce{2KMnO4 ->[\Delta] K2MnO4 + MnO2 + O2 ^}\)</td><td>高锰酸钾分解</td></tr>
+<tr><td>4</td><td>\(\ce{2KClO3 ->[MnO2][\Delta] 2KCl + 3O2 ^}\)</td><td>氯酸钾分解</td></tr>
+<tr><td>5</td><td>\(\ce{C + O2 ->[点燃] CO2}\)</td><td>碳充分燃烧</td></tr>
+<tr><td>6</td><td>\(\ce{2C + O2 ->[点燃] 2CO}\)</td><td>碳不充分燃烧</td></tr>
+<tr><td>7</td><td>\(\ce{S + O2 ->[点燃] SO2}\)</td><td>硫燃烧</td></tr>
+<tr><td>8</td><td>\(\ce{4P + 5O2 ->[点燃] 2P2O5}\)</td><td>红磷燃烧</td></tr>
+<tr><td>9</td><td>\(\ce{3Fe + 2O2 ->[点燃] Fe3O4}\)</td><td>铁丝燃烧</td></tr>
+<tr><td>10</td><td>\(\ce{2Mg + O2 ->[点燃] 2MgO}\)</td><td>镁条燃烧</td></tr>
+<tr><td>11</td><td>\(\ce{2Cu + O2 ->[\Delta] 2CuO}\)</td><td>铜氧化</td></tr>
+<tr><td>12</td><td>\(\ce{4Al + 3O2 -> 2Al2O3}\)</td><td>铝氧化</td></tr>
+<tr><td>13</td><td>\(\ce{2H2 + O2 ->[点燃] 2H2O}\)</td><td>氢气燃烧</td></tr>
+<tr><td>14</td><td>\(\ce{H2 + CuO ->[\Delta] Cu + H2O}\)</td><td>氢气还原氧化铜</td></tr>
+<tr><td>15</td><td>\(\ce{C + 2CuO ->[高温] 2Cu + CO2 ^}\)</td><td>碳还原氧化铜</td></tr>
+<tr><td>16</td><td>\(\ce{CO2 + C ->[高温] 2CO}\)</td><td>二氧化碳与碳</td></tr>
+<tr><td>17</td><td>\(\ce{CO + CuO ->[\Delta] Cu + CO2}\)</td><td>一氧化碳还原氧化铜</td></tr>
+<tr><td>18</td><td>\(\ce{3CO + Fe2O3 ->[高温] 2Fe + 3CO2}\)</td><td>炼铁</td></tr>
+<tr><td>19</td><td>\(\ce{2CO + O2 ->[点燃] 2CO2}\)</td><td>一氧化碳燃烧</td></tr>
+<tr><td>20</td><td>\(\ce{CO2 + Ca(OH)2 -> CaCO3 v + H2O}\)</td><td>检验 CO₂</td></tr>
+<tr><td>21</td><td>\(\ce{CO2 + H2O -> H2CO3}\)</td><td>二氧化碳与水</td></tr>
+<tr><td>22</td><td>\(\ce{H2CO3 -> H2O + CO2 ^}\)</td><td>碳酸分解</td></tr>
+<tr><td>23</td><td>\(\ce{CaCO3 + 2HCl -> CaCl2 + H2O + CO2 ^}\)</td><td>实验室制 CO₂</td></tr>
+<tr><td>24</td><td>\(\ce{CaCO3 ->[高温] CaO + CO2 ^}\)</td><td>工业制生石灰</td></tr>
+<tr><td>25</td><td>\(\ce{CaO + H2O -> Ca(OH)2}\)</td><td>生石灰与水</td></tr>
+<tr><td>26</td><td>\(\ce{CH4 + 2O2 ->[点燃] CO2 + 2H2O}\)</td><td>甲烷燃烧</td></tr>
+<tr><td>27</td><td>\(\ce{C2H5OH + 3O2 ->[点燃] 2CO2 + 3H2O}\)</td><td>酒精燃烧</td></tr>
+<tr><td>28</td><td>\(\ce{Fe + 2HCl -> FeCl2 + H2 ^}\)</td><td>铁与盐酸</td></tr>
+<tr><td>29</td><td>\(\ce{Fe + H2SO4 -> FeSO4 + H2 ^}\)</td><td>铁与稀硫酸</td></tr>
+<tr><td>30</td><td>\(\ce{Zn + H2SO4 -> ZnSO4 + H2 ^}\)</td><td>实验室制氢气</td></tr>
+<tr><td>31</td><td>\(\ce{Mg + 2HCl -> MgCl2 + H2 ^}\)</td><td>镁与盐酸</td></tr>
+<tr><td>32</td><td>\(\ce{2Al + 6HCl -> 2AlCl3 + 3H2 ^}\)</td><td>铝与盐酸</td></tr>
+<tr><td>33</td><td>\(\ce{Fe + CuSO4 -> FeSO4 + Cu}\)</td><td>铁与硫酸铜</td></tr>
+<tr><td>34</td><td>\(\ce{Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag}\)</td><td>铜与硝酸银</td></tr>
+<tr><td>35</td><td>\(\ce{Fe2O3 + 6HCl -> 2FeCl3 + 3H2O}\)</td><td>除铁锈</td></tr>
+<tr><td>36</td><td>\(\ce{CuO + H2SO4 -> CuSO4 + H2O}\)</td><td>氧化铜与硫酸</td></tr>
+<tr><td>37</td><td>\(\ce{NaOH + HCl -> NaCl + H2O}\)</td><td>中和反应</td></tr>
+<tr><td>38</td><td>\(\ce{H2SO4 + 2NaOH -> Na2SO4 + 2H2O}\)</td><td>中和反应</td></tr>
+<tr><td>39</td><td>\(\ce{Ca(OH)2 + 2HCl -> CaCl2 + 2H2O}\)</td><td>中和反应</td></tr>
+<tr><td>40</td><td>\(\ce{HCl + AgNO3 -> AgCl v + HNO3}\)</td><td>检验 Cl⁻</td></tr>
+<tr><td>41</td><td>\(\ce{H2SO4 + BaCl2 -> BaSO4 v + 2HCl}\)</td><td>检验 SO₄²⁻</td></tr>
+<tr><td>42</td><td>\(\ce{2NaOH + CO2 -> Na2CO3 + H2O}\)</td><td>NaOH 变质</td></tr>
+<tr><td>43</td><td>\(\ce{Ca(OH)2 + Na2CO3 -> CaCO3 v + 2NaOH}\)</td><td>制 NaOH</td></tr>
+<tr><td>44</td><td>\(\ce{2NaOH + CuSO4 -> Cu(OH)2 v + Na2SO4}\)</td><td>蓝色沉淀</td></tr>
+<tr><td>45</td><td>\(\ce{3NaOH + FeCl3 -> Fe(OH)3 v + 3NaCl}\)</td><td>红褐色沉淀</td></tr>
+<tr><td>46</td><td>\(\ce{Na2CO3 + 2HCl -> 2NaCl + H2O + CO2 ^}\)</td><td>检验 CO₃²⁻</td></tr>
+<tr><td>47</td><td>\(\ce{NaHCO3 + HCl -> NaCl + H2O + CO2 ^}\)</td><td>小苏打与酸</td></tr>
+<tr><td>48</td><td>\(\ce{2NaHCO3 ->[\Delta] Na2CO3 + H2O + CO2 ^}\)</td><td>小苏打受热分解</td></tr>
+<tr><td>49</td><td>\(\ce{Na2CO3 + CaCl2 -> CaCO3 v + 2NaCl}\)</td><td>沉淀反应</td></tr>
+<tr><td>50</td><td>\(\ce{NaCl + H2O + NH3 + CO2 -> NaHCO3 v + NH4Cl}\)</td><td>侯氏制碱法</td></tr>
+<tr><td>51</td><td>\(\ce{2NH4Cl + Ca(OH)2 ->[\Delta] CaCl2 + 2NH3 ^ + 2H2O}\)</td><td>检验铵根</td></tr>
+<tr><td>52</td><td>\(\ce{CaCO3 + CO2 + H2O -> Ca(HCO3)2}\)</td><td>溶洞形成</td></tr>
+<tr><td>53</td><td>\(\ce{Mg(OH)2 + 2HCl -> MgCl2 + 2H2O}\)</td><td>治疗胃酸过多</td></tr>
+<tr><td>54</td><td>\(\ce{Al(OH)3 + 3HCl -> AlCl3 + 3H2O}\)</td><td>治疗胃酸过多</td></tr>
+<tr><td>55</td><td>\(\ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O}\)</td><td>葡萄糖氧化</td></tr>
+</tbody>
+</table></div>
+<h3>速记口诀</h3>
+<div class="theorem"><span class="t">化合价</span>一价钾钠氯氢银，二价氧钙钡镁锌，三铝四硅五价磷，二三铁、二四碳，二四六硫都齐全，铜汞二价最常见，单质价数永为零。</div>
+<div class="theorem"><span class="t">金属活动性顺序</span>钾钙钠镁铝，锌铁锡铅氢，铜汞银铂金。</div>
+<div class="theorem"><span class="t">溶解性</span>钾钠铵盐硝酸盐，都能溶于水中间；盐酸盐不溶银亚汞，硫酸盐不溶钡和铅；碳酸盐只溶钾钠铵，再无其他盐类溶。</div>
+<div class="theorem"><span class="t">复分解反应条件</span>生成物中有沉淀、气体或水，三者具备其一。</div>
+<div class="theorem"><span class="t">常见颜色</span>CuO 黑、Fe₂O₃ 红棕、Fe₃O₄ 黑、Cu 蓝（盐溶液）/红（单质）、Cu(OH)₂ 蓝、Fe(OH)₃ 红褐、Fe²⁺ 浅绿、Fe³⁺ 黄、CuSO₄ 白（无水）→ 蓝（含结晶水）、KMnO₄ 紫黑。</div>
+<h3>元素周期表前 20 号元素</h3>
+<div class="tbl-wrap"><table>
+<thead><tr><th>序</th><th>符号</th><th>名称</th><th>序</th><th>符号</th><th>名称</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>H</td><td>氢</td><td>11</td><td>Na</td><td>钠</td></tr>
+<tr><td>2</td><td>He</td><td>氦</td><td>12</td><td>Mg</td><td>镁</td></tr>
+<tr><td>3</td><td>Li</td><td>锂</td><td>13</td><td>Al</td><td>铝</td></tr>
+<tr><td>4</td><td>Be</td><td>铍</td><td>14</td><td>Si</td><td>硅</td></tr>
+<tr><td>5</td><td>B</td><td>硼</td><td>15</td><td>P</td><td>磷</td></tr>
+<tr><td>6</td><td>C</td><td>碳</td><td>16</td><td>S</td><td>硫</td></tr>
+<tr><td>7</td><td>N</td><td>氮</td><td>17</td><td>Cl</td><td>氯</td></tr>
+<tr><td>8</td><td>O</td><td>氧</td><td>18</td><td>Ar</td><td>氩</td></tr>
+<tr><td>9</td><td>F</td><td>氟</td><td>19</td><td>K</td><td>钾</td></tr>
+<tr><td>10</td><td>Ne</td><td>氖</td><td>20</td><td>Ca</td><td>钙</td></tr>
+</tbody>
+</table></div>
+<div class="callout note"><div class="h">物质分类</div>物质 → 混合物 / 纯净物；纯净物 → 单质 / 化合物；化合物 → 氧化物、酸、碱、盐、有机物。</div>
+</section>
+
+
+
+</main>
+<button class="backtop" aria-label="回到顶部">↑</button>
+<footer class="page">初中数理化总复习 · 化学</footer>
+<script src="assets/katex/katex.min.js"></script>
+<script src="assets/katex/mhchem.min.js"></script>
+<script src="assets/katex/auto-render.min.js"></script>
+<script src="assets/markdown-geo.js"></script>
+<script src="assets/geo.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

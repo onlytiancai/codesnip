@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数学总复习 · 初中数理化总复习</title>
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-subject="math">
+<header class="topbar"><div class="bar-inner">
+  <a class="home" href="index.html">‹ 首页</a>
+  <h1>数学总复习</h1>
+  <div class="progress-track"><div class="progress-fill"></div></div>
+  <div class="progress-text"><span class="n">正在统计…</span><button type="button" data-reset>重置本学科</button></div>
+</div></header>
+<main class="wrap">
+<p class="lead">按人教版章节整理。每条知识点前的圆圈可勾选「已掌握」，记录保存在本机浏览器里；每章末尾有易错点和例题，建议先自己勾一遍，再看哪里没掌握。</p>
+<details class="toc" open><summary>目录（共 27 章）</summary><ol>
+  <li><a href="#math-01"><span class="n">01</span>有理数</a></li>
+  <li><a href="#math-02"><span class="n">02</span>整式</a></li>
+  <li><a href="#math-03"><span class="n">03</span>分式</a></li>
+  <li><a href="#math-04"><span class="n">04</span>二次根式</a></li>
+  <li><a href="#math-05"><span class="n">05</span>一元一次方程</a></li>
+  <li><a href="#math-06"><span class="n">06</span>二元一次方程组</a></li>
+  <li><a href="#math-07"><span class="n">07</span>一元二次方程</a></li>
+  <li><a href="#math-08"><span class="n">08</span>分式方程</a></li>
+  <li><a href="#math-09"><span class="n">09</span>不等式与不等式组</a></li>
+  <li><a href="#math-10"><span class="n">10</span>平面直角坐标系与函数</a></li>
+  <li><a href="#math-11"><span class="n">11</span>一次函数</a></li>
+  <li><a href="#math-12"><span class="n">12</span>反比例函数</a></li>
+  <li><a href="#math-13"><span class="n">13</span>二次函数</a></li>
+  <li><a href="#math-14"><span class="n">14</span>图形初步认识</a></li>
+  <li><a href="#math-15"><span class="n">15</span>相交线与平行线</a></li>
+  <li><a href="#math-16"><span class="n">16</span>三角形与多边形</a></li>
+  <li><a href="#math-17"><span class="n">17</span>全等三角形</a></li>
+  <li><a href="#math-18"><span class="n">18</span>轴对称与等腰三角形</a></li>
+  <li><a href="#math-19"><span class="n">19</span>勾股定理</a></li>
+  <li><a href="#math-20"><span class="n">20</span>平行四边形</a></li>
+  <li><a href="#math-21"><span class="n">21</span>旋转与中心对称</a></li>
+  <li><a href="#math-22"><span class="n">22</span>圆</a></li>
+  <li><a href="#math-23"><span class="n">23</span>相似与位似</a></li>
+  <li><a href="#math-24"><span class="n">24</span>锐角三角函数与解直角三角形</a></li>
+  <li><a href="#math-25"><span class="n">25</span>投影与视图</a></li>
+  <li><a href="#math-26"><span class="n">26</span>统计</a></li>
+  <li><a href="#math-27"><span class="n">27</span>概率</a></li>
+</ol></details>
+
+<section class="chapter" id="math-01">
+<h2><span class="num">01</span>有理数</h2>
+<p class="framework">数 → 数轴 → 相反数 / 绝对值 → 运算。核心是用绝对值和符号法则把加减乘除统一处理。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正数与负数</b><span class="d">：表示具有相反意义的量；0 既不是正数也不是负数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>有理数的分类</b><span class="d">：按定义分整数（正整数、0、负整数）与分数（正分数、负分数）；按符号分正有理数、0、负有理数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>数轴</b><span class="d">：原点、正方向、单位长度三要素；右边的数总比左边的大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>相反数</b><span class="d">：只有符号不同的两个数，a 与 −a；互为相反数的两数之和为 0，在数轴上关于原点对称。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>绝对值</b><span class="d">：数轴上表示 a 的点到原点的距离，记作 |a|；|a| ≥ 0，|a| = |−a|。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>倒数</b><span class="d">：乘积为 1 的两个数互为倒数；0 没有倒数；倒数等于本身的数是 ±1。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>大小比较</b><span class="d">：正数 &gt; 0 &gt; 负数；两个负数比较，绝对值大的反而小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>加减法则</b><span class="d">：加法先确定符号再算绝对值；减法转化为加法（减去一个数等于加上它的相反数）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>乘除法则</b><span class="d">：同号得正、异号得负，并把绝对值相乘（除）；任何数乘 0 得 0；除以一个数等于乘它的倒数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>乘方</b><span class="d">：aⁿ 表示 n 个 a 相乘；负数的奇次幂为负，偶次幂为正；(-1)ⁿ 的符号随 n 的奇偶变化。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>混合运算顺序</b><span class="d">：先乘方，再乘除，后加减；有括号先算括号内。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>科学记数法</b><span class="d">：a × 10ⁿ，其中 1 ≤ |a| &lt; 10，n 为整数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>近似数与精确度</b><span class="d">：精确到哪一位就看那一位的下一位四舍五入；带单位的数要还原后再判断。</span></div></li>
+</ul>
+<h3>公式与法则</h3>
+<div class="formula">$$|a| = \begin{cases} a, & a \ge 0 \\ -a, & a \lt 0 \end{cases} \qquad (-a)^2 = a^2 \quad (a\neq 0)$$</div>
+<div class="formula">$$a \times 10^n \ (1 \le |a| \lt 10) \qquad 1\,\text{万}=10^4,\ 1\,\text{亿}=10^8$$</div>
+<div class="theorem"><span class="t">规律</span>多个非负数相加和为 0 时，每个非负数都为 0。常见非负数：\(|a|\)、\(a^2\)、\(\sqrt{a}\)。</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>\(-a\) 不一定是负数：当 a 为负数时 \(-a\) 是正数；\(a\) 也不一定是正数。</li>
+<li>\(|a| = a\) 只在 \(a\ge 0\) 时成立；绝对值等于它本身的数是非负数。</li>
+<li>互为相反数的两数商为 −1（0 除外）；互为倒数的两数乘积为 1，二者不要混淆。</li>
+<li>\(-2^4 = -16\)，而 \((-2)^4 = 16\)，注意括号与乘方的优先级。</li>
+<li>近似数 \(3.6\times10^4\) 精确到千位，不是十分位。</li>
+</ul></div>
+<details class="example"><summary>计算 \((-2)^3 - (-4)\times 2 + (-1)^{2024} \div \dfrac12\)</summary>
+<div class="q">按先乘方、再乘除、后加减的顺序计算。</div>
+<div class="sol">\((-2)^3 = -8\)，\((-4)\times2 = -8\)，\((-1)^{2024}=1\)，\(1\div\frac12 = 2\)。原式 \(= -8 - (-8) + 2 = -8+8+2 = 2\)。</div>
+</details>
+<details class="example"><summary>已知 \(|a-2| + (b+3)^2 = 0\)，求 \(a+b\) 的值</summary>
+<div class="q">利用非负数的性质。</div>
+<div class="sol">两个非负数之和为 0，则各自为 0：\(a-2=0\)，\(b+3=0\)，得 \(a=2\)，\(b=-3\)，所以 \(a+b=-1\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-02">
+<h2><span class="num">02</span>整式</h2>
+<p class="framework">单项式与多项式 → 幂的运算 → 乘法公式 → 因式分解。乘法公式与因式分解互为逆过程，必须非常熟练。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>单项式</b><span class="d">：数与字母的积；系数是数字因数，次数是所有字母指数的和。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>多项式</b><span class="d">：几个单项式的和；次数最高的项的次数是多项式的次数；不含字母的项是常数项。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>同类项</b><span class="d">：字母相同且相同字母的指数也相同，与系数无关；合并时系数相加、字母部分不变。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>同底数幂的乘法</b><span class="d">：\(a^m\cdot a^n = a^{m+n}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>幂的乘方与积的乘方</b><span class="d">：\((a^m)^n = a^{mn}\)，\((ab)^n = a^n b^n\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>同底数幂的除法</b><span class="d">：\(a^m\div a^n = a^{m-n}\)（a≠0）；\(a^0=1\)（a≠0），\(a^{-n}=\dfrac{1}{a^n}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>整式乘法</b><span class="d">：单项式乘多项式、多项式乘多项式，用分配律展开后再合并同类项。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>乘法公式</b><span class="d">：平方差公式、完全平方公式，能正用、逆用、变形用。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>因式分解</b><span class="d">：把多项式化为几个整式的积；方法：提公因式法、公式法、十字相乘法、分组分解法；要分解到不能再分。</span></div></li>
+</ul>
+<h3>公式与法则</h3>
+<div class="formula">$$a^m\cdot a^n=a^{m+n}\qquad (a^m)^n=a^{mn}\qquad (ab)^n=a^nb^n\qquad a^m\div a^n=a^{m-n}$$</div>
+<div class="formula">$$(a+b)(a-b)=a^2-b^2\qquad (a\pm b)^2=a^2\pm 2ab+b^2$$</div>
+<div class="formula">$$(a+b)^3=a^3+3a^2b+3ab^2+b^3\qquad a^3\pm b^3=(a\pm b)(a^2\mp ab+b^2)$$</div>
+<div class="theorem"><span class="t">常用变形</span>\(a^2+b^2=(a\pm b)^2\mp 2ab\)；\((a-b)^2=(a+b)^2-4ab\)；\(x^2+px+q=(x+m)(x+n)\) 中 \(m+n=p\)，\(mn=q\)。</div>
+<div class="callout tip"><div class="h">十字相乘</div>例：\(x^2-5x+6=(x-2)(x-3)\)；\(2x^2+5x-3=(2x-1)(x+3)\)。竖分二次项系数与常数项，交叉相乘后之和等于一次项系数。</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>\((a^m)^n\) 是幂的乘方（指数相乘），\(a^m\cdot a^n\) 是同底数幂相乘（指数相加），二者不能混。</li>
+<li>\((a\pm b)^2\) 的中间项 \(2ab\) 不要漏掉；\((a+b)^2\ne a^2+b^2\)。</li>
+<li>因式分解必须分解彻底，如 \(x^4-1=(x^2+1)(x+1)(x-1)\)。</li>
+<li>提公因式时若公因式带负号，括号内各项都要变号。</li>
+<li>单项式的系数包含符号；\(\dfrac{x}{2}\) 的系数是 \(\dfrac12\)，不是 2。</li>
+</ul></div>
+<details class="example"><summary>已知 \(x+y=3\)，\(xy=2\)，求 \(x^2+y^2\) 和 \((x-y)^2\)</summary>
+<div class="q">利用完全平方公式的变形。</div>
+<div class="sol">\(x^2+y^2=(x+y)^2-2xy=9-4=5\)；\((x-y)^2=(x+y)^2-4xy=9-8=1\)。</div>
+</details>
+<details class="example"><summary>分解因式：\(2x^3-8x\)</summary>
+<div class="q">先提公因式，再用公式法。</div>
+<div class="sol">\(2x^3-8x=2x(x^2-4)=2x(x+2)(x-2)\)。注意先提公因式才能继续用平方差公式。</div>
+</details>
+<details class="example"><summary>若 \((x+m)(x-3)=x^2+nx-15\)，求 m、n</summary>
+<div class="q">展开后对比系数。</div>
+<div class="sol">展开得 \(x^2+(m-3)x-3m\)，所以 \(-3m=-15\)，\(m=5\)；\(n=m-3=2\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-03">
+<h2><span class="num">03</span>分式</h2>
+<p class="framework">分式是分数的推广：基本性质（约分、通分）→ 运算 → 结果化到最简。始终记住分母不能为 0。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分式的定义</b><span class="d">：\(\dfrac{A}{B}\)，A、B 是整式且 B 中含有字母。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>有意义、无意义、值为 0</b><span class="d">：分母 ≠ 0 时有意义，分母 = 0 时无意义；分子 = 0 且分母 ≠ 0 时值为 0。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>基本性质</b><span class="d">：分子分母同乘（或除以）一个不为 0 的整式，分式值不变；是约分和通分的依据。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>约分与最简分式</b><span class="d">：约去分子分母的公因式；分子分母没有公因式的分式是最简分式。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>通分与最简公分母</b><span class="d">：系数取最小公倍数，各因式取最高次幂。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分式乘除</b><span class="d">：乘法分子乘分子、分母乘分母；除法把除式的分子分母颠倒后相乘。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分式加减</b><span class="d">：同分母分母不变分子相加减；异分母先通分再加减。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分式的混合运算</b><span class="d">：先乘方，再乘除，后加减；结果化为最简分式。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>整数指数幂</b><span class="d">：\(a^{-n}=\dfrac{1}{a^n}\)（a≠0），运算性质对整数指数幂都成立。</span></div></li>
+</ul>
+<h3>公式与法则</h3>
+<div class="formula">$$\frac{a}{b}\cdot\frac{c}{d}=\frac{ac}{bd}\qquad \frac{a}{b}\div\frac{c}{d}=\frac{a}{b}\cdot\frac{d}{c}=\frac{ad}{bc}$$</div>
+<div class="formula">$$\frac{a}{c}\pm\frac{b}{c}=\frac{a\pm b}{c}\qquad \frac{a}{b}\pm\frac{c}{d}=\frac{ad\pm bc}{bd}$$</div>
+<div class="formula">$$\left(\frac{a}{b}\right)^n=\frac{a^n}{b^n}\qquad \frac{-a}{-b}=\frac{a}{b}\qquad \frac{-a}{b}=\frac{a}{-b}=-\frac{a}{b}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>分式有意义的条件只看分母；分式值为 0 需要同时满足分子为 0、分母不为 0。</li>
+<li>除法运算先颠倒再约分，不要直接“约掉”分子分母的某一项。</li>
+<li>分子或分母是多项式时，通分、约分前要先分解因式并加括号。</li>
+<li>异分母相加减时，公分母是“最简公分母”，不是所有分母直接相乘。</li>
+<li>分式运算结果要化成最简分式或整式。</li>
+</ul></div>
+<details class="example"><summary>当 x 取何值时，\(\dfrac{x^2-1}{x+1}\) 有意义？值为 0？</summary>
+<div class="q">分母不为 0；分子为 0 且分母不为 0。</div>
+<div class="sol">有意义：\(x+1\neq0\)，即 \(x\neq-1\)。值为 0：\(x^2-1=0\) 且 \(x\neq-1\)，所以 \(x=1\)。注意不能约分后再判断。</div>
+</details>
+<details class="example"><summary>化简：\(\left(\dfrac{x}{x-1}-\dfrac{1}{x-1}\right)\div\dfrac{x^2-1}{x^2-2x+1}\)</summary>
+<div class="q">先算括号内，再把除法变乘法。</div>
+<div class="sol">括号内 \(=\dfrac{x-1}{x-1}=1\)。除式 \(=\dfrac{(x+1)(x-1)}{(x-1)^2}=\dfrac{x+1}{x-1}\)。原式 \(=1\cdot\dfrac{x-1}{x+1}=\dfrac{x-1}{x+1}\)，其中 \(x\neq\pm1\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-04">
+<h2><span class="num">04</span>二次根式</h2>
+<p class="framework">式子 \(\sqrt{a}\)（a ≥ 0）叫二次根式。两条核心性质 \((\sqrt{a})^2=a\) 与 \(\sqrt{a^2}=|a|\) 要分清。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二次根式的定义</b><span class="d">：\(\sqrt{a}\)（a ≥ 0），被开方数必须是非负数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>双重非负性</b><span class="d">：被开方数 a ≥ 0，且 \(\sqrt{a}\ge 0\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>性质 1</b><span class="d">：\((\sqrt{a})^2=a\)（a ≥ 0）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>性质 2</b><span class="d">：\(\sqrt{a^2}=|a|\)，结果要按 a 的符号讨论。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>积的算术平方根</b><span class="d">：\(\sqrt{ab}=\sqrt{a}\cdot\sqrt{b}\)（a ≥ 0，b ≥ 0）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>商的算术平方根</b><span class="d">：\(\sqrt{\dfrac{a}{b}}=\dfrac{\sqrt{a}}{\sqrt{b}}\)（a ≥ 0，b &gt; 0）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>最简二次根式</b><span class="d">：被开方数不含分母，也不含能开得尽方的因数或因式。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二次根式的乘除</b><span class="d">：利用积、商的算术平方根性质，结果化为最简二次根式。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二次根式的加减</b><span class="d">：先化简为最简二次根式，再把同类二次根式（被开方数相同）合并。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分母有理化</b><span class="d">：分子分母同乘分母的有理化因式，如 \(\dfrac{1}{\sqrt{a}}=\dfrac{\sqrt{a}}{a}\)，\(\dfrac{1}{\sqrt{a}+\sqrt{b}}=\dfrac{\sqrt{a}-\sqrt{b}}{a-b}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二次根式的估值</b><span class="d">：找出被开方数所夹的两个完全平方数，如 \(2\lt\sqrt{5}\lt3\)。</span></div></li>
+</ul>
+<h3>公式与法则</h3>
+<div class="formula">$$(\sqrt{a})^2=a\ (a\ge0)\qquad \sqrt{a^2}=|a|=\begin{cases}a,&a\ge0\\-a,&a\lt0\end{cases}$$</div>
+<div class="formula">$$\sqrt{ab}=\sqrt{a}\sqrt{b},\ \sqrt{\frac{a}{b}}=\frac{\sqrt{a}}{\sqrt{b}}\qquad \frac{1}{\sqrt{a}}=\frac{\sqrt{a}}{a},\ \frac{1}{\sqrt{a}+\sqrt{b}}=\frac{\sqrt{a}-\sqrt{b}}{a-b}$$</div>
+<div class="callout tip"><div class="h">常用化简</div>\(\sqrt{8}=2\sqrt{2}\)，\(\sqrt{12}=2\sqrt{3}\)，\(\sqrt{18}=3\sqrt{2}\)，\(\sqrt{27}=3\sqrt{3}\)，\(\sqrt{32}=4\sqrt{2}\)，\(\sqrt{50}=5\sqrt{2}\)，\(\sqrt{75}=5\sqrt{3}\)，\(\sqrt{\dfrac{1}{2}}=\dfrac{\sqrt{2}}{2}\)，\(\sqrt{\dfrac{1}{3}}=\dfrac{\sqrt{3}}{3}\)。</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>\(\sqrt{a^2}=|a|\) 而不是 a；\((\sqrt{a})^2=a\) 才直接等于 a，且要求 a ≥ 0。</li>
+<li>\(\sqrt{a^2+b^2}\ne a+b\)，\(\sqrt{a+b}\ne\sqrt{a}+\sqrt{b}\)。</li>
+<li>二次根式加减只能合并同类二次根式，如 \(\sqrt{2}+\sqrt{3}\) 已是最简结果。</li>
+<li>结果中的根号内不能含分母、不能含能开尽的因式。</li>
+<li>混合运算中先乘除后加减，注意 \(\sqrt{a}\cdot\sqrt{b}\) 不要求 \(a,b\) 各自非负以外的条件，但 \(\sqrt{ab}\) 形式要求 \(ab\ge0\)。</li>
+</ul></div>
+<details class="example"><summary>化简 \(\sqrt{(x-1)^2}\)（x &lt; 1）</summary>
+<div class="q">利用 \(\sqrt{a^2}=|a|\) 后去绝对值。</div>
+<div class="sol">\(\sqrt{(x-1)^2}=|x-1|\)。因为 \(x\lt1\)，所以 \(x-1\lt0\)，故 \(|x-1|=1-x\)。</div>
+</details>
+<details class="example"><summary>计算：\(\sqrt{12}\times\sqrt{\dfrac{1}{3}}-\sqrt{(-2)^2}+\left(\sqrt{3}-1\right)^2\)</summary>
+<div class="q">分别化简再计算。</div>
+<div class="sol">\(\sqrt{12}\times\sqrt{\dfrac13}=\sqrt{4}=2\)；\(\sqrt{(-2)^2}=2\)；\((\sqrt{3}-1)^2=3-2\sqrt{3}+1=4-2\sqrt{3}\)。原式 \(=2-2+4-2\sqrt{3}=4-2\sqrt{3}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-05">
+<h2><span class="num">05</span>一元一次方程</h2>
+<p class="framework">方程是含有未知数的等式；解方程的依据是等式的两条性质。应用题的关键是找等量关系。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>方程与方程的解</b><span class="d">：使方程左右两边相等的未知数的值叫方程的解；一元一次方程只有一个未知数且次数为 1。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等式的性质</b><span class="d">：两边同加（减）同一个数或式子，结果仍是等式；两边同乘一个数或除以一个不为 0 的数，结果仍是等式。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>解法步骤</b><span class="d">：去分母 → 去括号 → 移项 → 合并同类项 → 系数化为 1。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>移项要变号</b><span class="d">：把某一项从等号一边移到另一边，符号要改变。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>含字母系数的方程</b><span class="d">：\(ax=b\)，当 a ≠ 0 时 \(x=\dfrac{b}{a}\)；a = 0 且 b ≠ 0 时无解；a = 0 且 b = 0 时有无穷多解。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>应用题类型</b><span class="d">：行程（相遇、追及）、工程（设总工作量为 1）、利润（售价 − 进价）、配套、分配、浓度、数字、年龄、方案选择。</span></div></li>
+</ul>
+<h3>常用等量关系</h3>
+<div class="formula">$$\text{路程}=\text{速度}\times\text{时间}\qquad \text{工作量}=\text{效率}\times\text{时间}\qquad \text{利润}=\text{售价}-\text{进价}=\text{进价}\times\text{利润率}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>去分母时，不含分母的项（含常数项）也要乘最简公分母。</li>
+<li>去分母时分子是多项式的要加括号，如 \(\dfrac{x+1}{2}-\dfrac{x-1}{3}=1\)。</li>
+<li>去括号时括号前是负号，括号内各项都要变号。</li>
+<li>系数化为 1 时两边除以未知数的系数，注意符号。</li>
+<li>应用题中单位要统一，设未知数要写清单位。</li>
+</ul></div>
+<details class="example"><summary>解方程：\(\dfrac{2x-1}{3}-\dfrac{x+2}{4}=1\)</summary>
+<div class="q">两边同乘 12 去分母。</div>
+<div class="sol">\(4(2x-1)-3(x+2)=12\)，\(8x-4-3x-6=12\)，\(5x=22\)，\(x=\dfrac{22}{5}\)。</div>
+</details>
+<details class="example"><summary>一项工程甲单独做 12 天完成，乙单独做 18 天完成，两人合作几天完成？</summary>
+<div class="q">设总工作量为 1，效率分别为 1/12 和 1/18。</div>
+<div class="sol">设合作 x 天：\(\left(\dfrac{1}{12}+\dfrac{1}{18}\right)x=1\)，\(\dfrac{5}{36}x=1\)，\(x=7.2\)，即 7.2 天完成。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-06">
+<h2><span class="num">06</span>二元一次方程组</h2>
+<p class="framework">基本思想是消元：把二元化为一元。两种方法——代入消元、加减消元，按题目特点选择。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二元一次方程</b><span class="d">：含两个未知数、含未知数的项次数都是 1 的整式方程；解有无数个。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二元一次方程组及其解</b><span class="d">：方程组中两个方程的公共解；代入两个方程都成立。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>代入消元法</b><span class="d">：把一个未知数用含另一个未知数的式子表示，代入另一个方程。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>加减消元法</b><span class="d">：两个方程中同一未知数的系数相同或互为相反数时，相减或相加消元；否则先乘以适当的数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三元一次方程组</b><span class="d">：先消去同一个未知数化为二元，再化为一元。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>应用题</b><span class="d">：设两个未知数，找两个等量关系；常见类型：鸡兔同笼、配套、行程、利润、浓度、数字问题。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>含参数问题</b><span class="d">：已知方程组的解相同或解满足某条件，求参数。</span></div></li>
+</ul>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>代入时若代数式是多项式要加括号。</li>
+<li>加减消元时符号容易出错，尤其是相减。</li>
+<li>求出结果后代回原方程组检验。</li>
+<li>应用题中"共""比……多"等关系不要漏掉一个等量关系。</li>
+</ul></div>
+<details class="example"><summary>解方程组：\(\begin{cases}2x+3y=8\\3x-2y=-1\end{cases}\)</summary>
+<div class="q">系数既不相同也不互为相反数，先乘再加减。</div>
+<div class="sol">①×2 + ②×3：\(4x+6y+9x-6y=16-3\)，\(13x=13\)，\(x=1\)。代入①：\(2+3y=8\)，\(y=2\)。所以 \(\begin{cases}x=1\\y=2\end{cases}\)。</div>
+</details>
+<details class="example"><summary>方程组 \(\begin{cases}x+2y=k\\2x+y=1\end{cases}\) 的解满足 \(x+y=3\)，求 k</summary>
+<div class="q">把两个方程相加得到 x+y。</div>
+<div class="sol">两式相加：\(3x+3y=k+1\)，即 \(x+y=\dfrac{k+1}{3}=3\)，所以 \(k=8\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-07">
+<h2><span class="num">07</span>一元二次方程</h2>
+<p class="framework">一般形式 \(ax^2+bx+c=0\)（a ≠ 0）。四种解法、判别式、根与系数关系是中考必考内容。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>一般形式</b><span class="d">：\(ax^2+bx+c=0\)（a ≠ 0），a 是二次项系数，b 是一次项系数，c 是常数项。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直接开平方法</b><span class="d">：形如 \((x+m)^2=n\)（n ≥ 0），\(x=-m\pm\sqrt{n}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>配方法</b><span class="d">：二次项系数化为 1，配上一次项系数一半的平方，化为 \((x+m)^2=n\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>公式法</b><span class="d">：先求 Δ，Δ ≥ 0 时 \(x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>因式分解法</b><span class="d">：化为 \(a(x-x_1)(x-x_2)=0\)，得 \(x=x_1\) 或 \(x=x_2\)；先移项使右边为 0。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>根的判别式</b><span class="d">：\(\Delta=b^2-4ac\)；Δ &gt; 0 有两个不相等实根，Δ = 0 有两个相等实根，Δ &lt; 0 无实根。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>根与系数的关系（韦达定理）</b><span class="d">：\(x_1+x_2=-\dfrac{b}{a}\)，\(x_1x_2=\dfrac{c}{a}\)，前提是 Δ ≥ 0。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>应用题</b><span class="d">：增长率 \(a(1+x)^2=b\)、面积问题、利润问题、握手/比赛单循环 \(\dfrac{n(n-1)}{2}\)。</span></div></li>
+</ul>
+<h3>公式与定理</h3>
+<div class="formula">$$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}\quad(\Delta=b^2-4ac\ge0)$$</div>
+<div class="formula">$$x_1+x_2=-\frac{b}{a},\quad x_1x_2=\frac{c}{a}\quad\Rightarrow\quad x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2,\ (x_1-x_2)^2=(x_1+x_2)^2-4x_1x_2$$</div>
+<div class="theorem"><span class="t">判别式与图象</span>Δ &gt; 0：抛物线 \(y=ax^2+bx+c\) 与 x 轴有两个交点；Δ = 0：一个交点；Δ &lt; 0：无交点。</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>用公式法、判别式前先把方程化为一般形式，并确认 a ≠ 0。</li>
+<li>因式分解法要先移项，不能两边同时除以含未知数的因式（会丢根）。</li>
+<li>含参数的二次方程，别忘记二次项系数不为 0 的条件。</li>
+<li>用韦达定理时先检验 Δ ≥ 0。</li>
+<li>增长率问题注意是“增长两次”还是“增长一次”。</li>
+</ul></div>
+<details class="example"><summary>解方程：\(2x^2-5x+1=0\)</summary>
+<div class="q">用公式法。</div>
+<div class="sol">a=2，b=−5，c=1，Δ=25−8=17 &gt; 0。\(x=\dfrac{5\pm\sqrt{17}}{4}\)。</div>
+</details>
+<details class="example"><summary>已知方程 \(x^2-3x+k=0\) 的两根之差为 1，求 k</summary>
+<div class="q">用韦达定理表示 \((x_1-x_2)^2\)。</div>
+<div class="sol">\(x_1+x_2=3\)，\(x_1x_2=k\)。\((x_1-x_2)^2=9-4k=1\)，\(k=2\)。检验 Δ=9−8=1 &gt; 0，成立。</div>
+</details>
+<details class="example"><summary>某商品原价 100 元，连续两次涨价后为 121 元，求平均增长率</summary>
+<div class="q">设增长率为 x。</div>
+<div class="sol">\(100(1+x)^2=121\)，\((1+x)^2=1.21\)，\(1+x=\pm1.1\)，\(x=0.1\) 或 \(-2.1\)（舍去），平均增长率为 10%。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-08">
+<h2><span class="num">08</span>分式方程</h2>
+<p class="framework">去分母化为整式方程求解，必须检验增根。分式方程的应用题最后也要检验根是否有意义、是否符合实际。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分式方程的定义</b><span class="d">：分母中含有未知数的方程。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>解法步骤</b><span class="d">：去分母（两边同乘最简公分母）→ 解整式方程 → 检验 → 写出结论。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>增根</b><span class="d">：使最简公分母为 0 的根，是整式方程的根但不是原分式方程的根，要舍去。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>含参数的分式方程</b><span class="d">：把已知增根代入去分母后的整式方程求参数；无解问题要同时考虑增根和整式方程无解。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>应用题</b><span class="d">：工程问题、行程问题（顺流逆流、提速）、购买问题，常用“总量不变”或“时间差”列方程。</span></div></li>
+</ul>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>去分母时每一项都要乘最简公分母，整式项不要漏乘。</li>
+<li>检验是解分式方程的必要步骤，不能省略。</li>
+<li>“方程有增根”与“方程无解”不同：无解可能是产生了增根，也可能是整式方程本身无解。</li>
+<li>应用题的解要满足实际意义（如时间、数量为正）。</li>
+</ul></div>
+<details class="example"><summary>解方程：\(\dfrac{2}{x-1}=\dfrac{3}{x+1}\)</summary>
+<div class="q">两边同乘 \((x-1)(x+1)\)。</div>
+<div class="sol">\(2(x+1)=3(x-1)\)，\(2x+2=3x-3\)，\(x=5\)。检验：x=5 时 \((x-1)(x+1)\neq0\)，所以 \(x=5\) 是原方程的解。</div>
+</details>
+<details class="example"><summary>关于 x 的方程 \(\dfrac{x}{x-3}+\dfrac{m}{x-3}=2\) 有增根，求 m</summary>
+<div class="q">增根是 x=3，代入去分母后的整式方程。</div>
+<div class="sol">去分母得 \(x+m=2(x-3)\)。把 x=3 代入：\(3+m=0\)，\(m=-3\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-09">
+<h2><span class="num">09</span>不等式与不等式组</h2>
+<p class="framework">抓住“不等号方向”：两边同乘（除）负数要变号。解集最后要在数轴上表示出来。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>不等式的性质</b><span class="d">：两边加（减）同一个数或式子，不等号方向不变；两边乘（除）同一个正数，方向不变；乘（除）同一个负数，方向改变。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>一元一次不等式的解法</b><span class="d">：与解方程类似，但去分母、系数化为 1 时若乘除负数，不等号要变向。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>解集的数轴表示</b><span class="d">：&gt;、&lt; 用空心圆圈，≥、≤ 用实心圆点；向右画表示大于，向左画表示小于。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>不等式组的解集</b><span class="d">：各不等式解集的公共部分。口诀：同大取大，同小取小，大小小大中间找，大大小小无处找。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>含参数的不等式（组）</b><span class="d">：已知解集、整数解个数或有无解，求参数范围；注意端点能否取到。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>应用题</b><span class="d">：方案选择、最值问题；列出不等式（组），结合实际意义取整数解。</span></div></li>
+</ul>
+<div class="formula">$$a \gt b,\ c \lt 0 \ \Rightarrow\ ac \lt bc \qquad x \in [a,\,b)\ \text{表示}\ a\le x \lt b$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>去分母时若两边同乘负数，不等号要改变方向。</li>
+<li>解集的端点：含等号画实心，不含画空心。</li>
+<li>不等式组解集是“公共部分”，不是两个解集的并集。</li>
+<li>“不小于”是 ≥，“非负数”是 ≥ 0，“至多”是 ≤。</li>
+<li>整数解问题要看清是否包含端点，列出来再数个数。</li>
+</ul></div>
+<details class="example"><summary>解不等式组 \(\begin{cases}3x-1\gt 2(x+1)\\ \dfrac{x-5}{2}\le 2x-1\end{cases}\) 并求整数解</summary>
+<div class="q">分别解出再取公共部分。</div>
+<div class="sol">①：\(3x-1\gt2x+2\)，\(x\gt3\)。②：\(x-5\le4x-2\)，\(-3\le3x\)，\(x\ge-1\)。解集为 \(x\gt3\)，无上界；若限定 \(x\le6\)，整数解为 4、5、6。</div>
+</details>
+<details class="example"><summary>若不等式组 \(\begin{cases}x\gt 3\\ x\lt m\end{cases}\) 无解，求 m 的取值范围</summary>
+<div class="q">“大大小小无处找”。</div>
+<div class="sol">无解需 \(m\le3\)。注意 m=3 时 \(x\gt3\) 且 \(x\lt3\) 也无解，故 \(m\le3\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-10">
+<h2><span class="num">10</span>平面直角坐标系与函数</h2>
+<p class="framework">坐标是数形结合的桥梁。记住象限符号、对称点坐标、平移规律，理解函数的三种表示法。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平面直角坐标系</b><span class="d">：x 轴（横轴）、y 轴（纵轴）、原点；点 P(x, y) 中 x 是横坐标，y 是纵坐标。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>各象限点的符号</b><span class="d">：第一象限 (+,+)，第二 (−,+)，第三 (−,−)，第四 (+,−)；坐标轴上的点不属于任何象限。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>坐标轴上的点</b><span class="d">：x 轴上的点纵坐标为 0，y 轴上的点横坐标为 0。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>对称点坐标</b><span class="d">：关于 x 轴对称 (x, −y)；关于 y 轴对称 (−x, y)；关于原点对称 (−x, −y)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>点的平移</b><span class="d">：左右平移改变横坐标（右加左减），上下平移改变纵坐标（上加下减）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>点到坐标轴的距离</b><span class="d">：P(x, y) 到 x 轴距离为 |y|，到 y 轴距离为 |x|。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常量与变量</b><span class="d">：数值固定不变的量是常量，可以取不同数值的量是变量。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>函数的概念</b><span class="d">：对于 x 的每一个确定值，y 都有唯一确定的值与之对应，则 y 是 x 的函数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>函数的三种表示法</b><span class="d">：解析式法、列表法、图象法，各有优点。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>自变量取值范围</b><span class="d">：分母不为 0；二次根式的被开方数 ≥ 0；实际问题要有意义。</span></div></li>
+</ul>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>判断“y 是 x 的函数”看每个 x 是否只有唯一的 y 对应，而不是看是否有解析式。</li>
+<li>关于 x 轴对称只变纵坐标符号，关于 y 轴对称只变横坐标符号。</li>
+<li>求自变量取值范围要同时满足所有限制条件，并注意实际意义。</li>
+<li>读图象时注意横纵坐标表示的量和单位。</li>
+</ul></div>
+<details class="example"><summary>点 P(2, −3) 关于 x 轴、y 轴、原点对称的点分别是什么？</summary>
+<div class="sol">关于 x 轴：(2, 3)；关于 y 轴：(−2, −3)；关于原点：(−2, 3)。</div>
+</details>
+<details class="example"><summary>求函数 \(y=\dfrac{\sqrt{x-2}}{x-3}\) 中自变量 x 的取值范围</summary>
+<div class="sol">\(x-2\ge0\) 且 \(x-3\neq0\)，所以 \(x\ge2\) 且 \(x\neq3\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-11">
+<h2><span class="num">11</span>一次函数</h2>
+<p class="framework">y = kx + b（k ≠ 0）。k 决定方向和增减性，b 决定与 y 轴的交点，图象是一条直线。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正比例函数</b><span class="d">：\(y=kx\)（k ≠ 0），图象是经过原点的直线；k &gt; 0 经过一、三象限，k &lt; 0 经过二、四象限。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>一次函数的定义</b><span class="d">：\(y=kx+b\)（k、b 为常数，k ≠ 0）；正比例函数是 b=0 的特殊一次函数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>图象与 k、b 的符号</b><span class="d">：k &gt; 0 时直线从左到右上升，k &lt; 0 时下降；b &gt; 0 交 y 轴于正半轴，b &lt; 0 交于负半轴。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>增减性</b><span class="d">：k &gt; 0 时 y 随 x 的增大而增大；k &lt; 0 时 y 随 x 的增大而减小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>图象的平移</b><span class="d">：直线 \(y=kx\) 向上（下）平移 b 个单位得到 \(y=kx\pm b\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>待定系数法</b><span class="d">：设解析式 → 代入已知点 → 解方程（组）→ 写出解析式；需要两个条件。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>与方程、不等式的关系</b><span class="d">：\(kx+b=0\) 的解是图象与 x 轴交点的横坐标；\(kx+b\gt0\) 的解集是图象在 x 轴上方部分对应的 x 范围。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>两直线的位置关系</b><span class="d">：k 相等、b 不等则平行；k 不等则相交，交点坐标是方程组的解。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>应用</b><span class="d">：行程图象、方案选择、最值问题，注意自变量的实际意义。</span></div></li>
+</ul>
+<h3>公式与图象</h3>
+<div class="formula">$$y=kx+b\ (k\neq0)\qquad \text{与 }y\text{ 轴交点}(0,\,b)\qquad \text{与 }x\text{ 轴交点}\left(-\frac{b}{k},\,0\right)$$</div>
+<figure class="geo" data-cap="图 11-1 k &gt; 0（上升）与 k &lt; 0（下降）的直线"><script type="text/geo">
+grid step=1 style=grid
+axes
+dots off
+point P1 -4 -3
+point P2 4 5
+segment P1 P2 style=pkc
+point Q1 -4 5
+point Q2 4 -3
+segment Q1 Q2 style=aux
+text 2.2 5.4 "y=x+1  k>0"
+text 2.0 -2.4 "y=-x+1  k<0"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>k 的符号决定增减性，b 的符号只决定与 y 轴的交点位置，不要混淆。</li>
+<li>正比例函数必须满足 b = 0；一次函数 k ≠ 0。</li>
+<li>“y 随 x 的增大而减小”的前提是 k &lt; 0。</li>
+<li>用待定系数法求解析式时要把点坐标代入完整。</li>
+<li>实际应用题中的自变量取值范围要看图象的起点和终点。</li>
+</ul></div>
+<details class="example"><summary>求经过点 (1, 3) 和 (0, 1) 的一次函数解析式</summary>
+<div class="sol">设 \(y=kx+b\)，把 (0,1) 代入得 b=1；把 (1,3) 代入得 \(k+1=3\)，k=2。所以 \(y=2x+1\)。</div>
+</details>
+<details class="example"><summary>直线 \(y=2x+1\) 向下平移 3 个单位后的解析式是什么？</summary>
+<div class="sol">平移不改变 k，\(y=2x+1-3=2x-2\)。</div>
+</details>
+<details class="example"><summary>直线 \(y=kx+b\) 经过 (2, 0) 且 y 随 x 增大而减小，写出一个符合条件的解析式</summary>
+<div class="sol">只要 k &lt; 0 且 \(2k+b=0\) 即可，例如 \(k=-1\)，\(b=2\)，得 \(y=-x+2\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-12">
+<h2><span class="num">12</span>反比例函数</h2>
+<p class="framework">\(y=\dfrac{k}{x}\)（k ≠ 0），图象是双曲线。注意“在每个象限内”这一前提，k 的几何意义是常考点。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>定义</b><span class="d">：\(y=\dfrac{k}{x}\)（k 为常数，k ≠ 0），也可写成 \(y=kx^{-1}\)；自变量 x ≠ 0。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>图象</b><span class="d">：双曲线，有两支，不与坐标轴相交；k &gt; 0 时在一、三象限，k &lt; 0 时在二、四象限。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>增减性</b><span class="d">：k &gt; 0 时在每个象限内 y 随 x 的增大而减小；k &lt; 0 时在每个象限内 y 随 x 的增大而增大。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>k 的几何意义</b><span class="d">：图象上任一点向两坐标轴作垂线，围成的矩形面积等于 |k|；连原点构成的三角形面积等于 \(\dfrac{|k|}{2}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>待定系数法</b><span class="d">：只需一个已知点即可求出 k。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>与一次函数的综合</b><span class="d">：交点坐标是两解析式联立方程组的解；利用图象判断函数值大小。</span></div></li>
+</ul>
+<figure class="geo" data-cap="图 12-1 y = 6/x 与 y = −6/x"><script type="text/geo">
+grid step=1 style=grid
+axes
+dots off
+point A1 1 6
+point A2 1.5 4
+point A3 2 3
+point A4 3 2
+point A5 4 1.5
+point A6 6 1
+poly A1 A2 A3 A4 A5 A6 style=pkc
+point B1 -1 -6
+point B2 -1.5 -4
+point B3 -2 -3
+point B4 -3 -2
+point B5 -4 -1.5
+point B6 -6 -1
+poly B1 B2 B3 B4 B5 B6 style=pkc
+point C1 1 -6
+point C2 2 -3
+point C3 3 -2
+point C4 6 -1
+poly C1 C2 C3 C4 style=aux
+point D1 -1 6
+point D2 -2 3
+point D3 -3 2
+point D4 -6 1
+poly D1 D2 D3 D4 style=aux
+text 5 6.6 "y=6/x  k>0"
+text 5 -5.4 "y=-6/x  k<0"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>增减性必须说“在每个象限内”，不能笼统地说 y 随 x 的增大而减小。</li>
+<li>双曲线无限接近坐标轴但永不相交。</li>
+<li>比较函数值大小时要分象限讨论，不能只看 x 的大小。</li>
+<li>k 的几何意义中矩形面积为 |k|，不是 k。</li>
+</ul></div>
+<details class="example"><summary>点 (2, 3) 在反比例函数 \(y=\dfrac{k}{x}\) 的图象上，求 k 并说明图象所在的象限</summary>
+<div class="sol">\(k=2\times3=6\gt0\)，图象在第一、三象限。</div>
+</details>
+<details class="example"><summary>点 P 在反比例函数 \(y=\dfrac{4}{x}\) 图象上，过 P 作 x 轴、y 轴的垂线，求围成矩形的面积</summary>
+<div class="sol">面积 \(=|k|=4\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-13">
+<h2><span class="num">13</span>二次函数</h2>
+<p class="framework">y = ax² + bx + c（a ≠ 0），图象是抛物线。a 决定开口与大小，对称轴和顶点是核心，三种解析式灵活选用。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>定义</b><span class="d">：\(y=ax^2+bx+c\)（a、b、c 为常数，a ≠ 0）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>图象与开口</b><span class="d">：抛物线；a &gt; 0 开口向上，有最低点；a &lt; 0 开口向下，有最高点；|a| 越大开口越小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>对称轴与顶点</b><span class="d">：对称轴 \(x=-\dfrac{b}{2a}\)，顶点 \(\left(-\dfrac{b}{2a},\ \dfrac{4ac-b^2}{4a}\right)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>增减性</b><span class="d">：a &gt; 0 时，对称轴左侧 y 随 x 增大而减小，右侧增大；a &lt; 0 时相反。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>与坐标轴的交点</b><span class="d">：与 y 轴交于 (0, c)；与 x 轴交点由 Δ 决定：Δ &gt; 0 两个，Δ = 0 一个，Δ &lt; 0 无。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三种解析式</b><span class="d">：一般式 \(y=ax^2+bx+c\)；顶点式 \(y=a(x-h)^2+k\)；交点式 \(y=a(x-x_1)(x-x_2)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>待定系数法</b><span class="d">：已知顶点用顶点式，已知与 x 轴两交点用交点式，已知三点用一般式。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>图象的平移</b><span class="d">：左加右减（自变量），上加下减（常数项）；平移不改变 a。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>最值</b><span class="d">：a &gt; 0 时顶点为最小值，a &lt; 0 时为最大值；实际问题中若对称轴不在取值范围内，要取端点。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>应用</b><span class="d">：利润最大、面积最大、抛物线形建筑（建立坐标系求解析式）、与几何综合。</span></div></li>
+</ul>
+<h3>公式与性质</h3>
+<div class="formula">$$x=-\frac{b}{2a},\quad y=\frac{4ac-b^2}{4a}\qquad y=a\left(x+\frac{b}{2a}\right)^2+\frac{4ac-b^2}{4a}$$</div>
+<div class="formula">$$y=ax^2\ \xrightarrow{\ \text{左移 }h\text{ 右移 }m\ }\ y=a(x+h)^2\ \xrightarrow{\ \text{上移 }k\ }\ y=a(x+h)^2+k$$</div>
+<div class="theorem"><span class="t">a、b、c 符号与图象</span>开口方向看 a；对称轴在 y 轴左侧则 a、b 同号，在右侧则 a、b 异号，\(b=0\) 时对称轴是 y 轴；与 y 轴交点看 c；Δ 看 x 轴交点个数。</div>
+<div class="interact" id="parabola">
+<div class="hd">互动：拖动滑块观察 a、b、c 对图象的影响</div>
+<div class="ctrl"></div>
+<div class="stage"></div>
+<div class="read"></div>
+</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>顶点式 \(y=a(x-h)^2+k\) 中括号内是 \(x-h\)，不要把符号弄错。</li>
+<li>平移规律“左加右减”针对自变量 x 本身，不是针对括号整体。</li>
+<li>求最值时若题目限制了 x 的范围，要在范围内根据增减性判断。</li>
+<li>交点式要有两个交点才能用，且 a 需另外求。</li>
+<li>二次项系数 a ≠ 0，含参数时要单独讨论 a = 0 的情况。</li>
+</ul></div>
+<details class="example"><summary>求抛物线 \(y=x^2-4x+3\) 的对称轴、顶点坐标和与 x 轴的交点</summary>
+<div class="sol">对称轴 \(x=\dfrac{4}{2}=2\)；顶点 \(y=4-8+3=-1\)，即 (2, −1)；令 y=0，\((x-1)(x-3)=0\)，交点为 (1,0)、(3,0)。</div>
+</details>
+<details class="example"><summary>已知抛物线的顶点为 (1, −2)，且经过点 (3, 2)，求解析式</summary>
+<div class="sol">设 \(y=a(x-1)^2-2\)，代入 (3,2)：\(4a-2=2\)，\(a=1\)。所以 \(y=(x-1)^2-2\)。</div>
+</details>
+<details class="example"><summary>将抛物线 \(y=2x^2\) 向左平移 1 个单位、向下平移 3 个单位，求解析式</summary>
+<div class="sol">左移 1：\(y=2(x+1)^2\)；下移 3：\(y=2(x+1)^2-3\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-14">
+<h2><span class="num">14</span>图形初步认识</h2>
+<p class="framework">直线、射线、线段与角的概念和性质，余角、补角是后面几何计算的基础。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直线、射线、线段</b><span class="d">：直线无端点、可向两方无限延伸；射线有一个端点；线段有两个端点，可度量。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直线的性质</b><span class="d">：经过两点有且只有一条直线（两点确定一条直线）；两条直线相交只有一个交点。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>线段的性质</b><span class="d">：两点之间线段最短；连接两点的线段长度叫两点间距离。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>线段的中点</b><span class="d">：点 M 把线段 AB 分成相等的两条线段，则 M 是 AB 的中点，\(AM=MB=\dfrac12 AB\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>角的概念</b><span class="d">：有公共端点的两条射线组成的图形；公共端点是顶点；角用 °、′、″ 表示，\(1°=60′\)，\(1′=60″\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>角平分线</b><span class="d">：从一个角的顶点出发，把这个角分成相等两个角的射线；若 OC 平分 ∠AOB，则 ∠AOC = ∠BOC = ½∠AOB。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>余角与补角</b><span class="d">：两角之和为 90° 互余；两角之和为 180° 互补；同角（等角）的余角相等、补角相等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>方位角</b><span class="d">：以正北、正南方向为基准描述方向，如北偏东 30°。</span></div></li>
+</ul>
+<div class="formula">$$1^\circ=60',\quad 1'=60''\qquad \angle\alpha\ \text{的余角}=90^\circ-\alpha,\ \ \text{补角}=180^\circ-\alpha$$</div>
+<figure class="geo mid" data-cap="图 14-1 ∠1 与 ∠2 互余"><script type="text/geo">
+point O 0 0
+point A -3 0
+point B 1 2.5
+point C 3 0
+segment O A
+segment O B
+segment O C
+right-angle at O of A C size=0.3
+angle at O of A B label="1" size=0.55
+angle at O of B C label="2" size=0.55
+label O "O" pos=below
+label A "A" pos=left
+label C "C" pos=right
+label B "B" pos=above
+text 0 -0.7 "∠1 + ∠2 = 90°"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>“两点确定一条直线”和“两点之间线段最短”是两条不同性质，别混用。</li>
+<li>余角、补角只与角度大小有关，与位置无关；同一个角的补角比余角大 90°。</li>
+<li>度分秒换算是 60 进制，不是 100 进制。</li>
+<li>角的大小与角的两边画出的长短无关。</li>
+</ul></div>
+<details class="example"><summary>一个角的补角是它的余角的 4 倍，求这个角</summary>
+<div class="sol">设这个角为 x，则 \(180^\circ-x=4(90^\circ-x)\)，解得 \(x=60^\circ\)。</div>
+</details>
+<details class="example"><summary>已知点 C 在线段 AB 上，AC = 6 cm，BC = 4 cm，M、N 分别是 AC、BC 的中点，求 MN</summary>
+<div class="sol">\(MC=3\)，\(CN=2\)，所以 \(MN=MC+CN=5\) cm。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-15">
+<h2><span class="num">15</span>相交线与平行线</h2>
+<p class="framework">对顶角、邻补角、三线八角是基础；平行线的判定与性质互为逆命题，使用时别弄反方向。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>对顶角</b><span class="d">：两条直线相交所成的四个角中，没有公共边的两个角；对顶角相等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>邻补角</b><span class="d">：有一条公共边、另一边互为反向延长线的两个角；邻补角互补。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>垂直</b><span class="d">：两条直线相交所成的四个角中有一个是直角，则两直线垂直；在同一平面内，过一点有且只有一条直线与已知直线垂直。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>垂线段最短</b><span class="d">：连接直线外一点与直线上各点的所有线段中，垂线段最短；垂线段的长度叫点到直线的距离。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>同位角、内错角、同旁内角</b><span class="d">：两条直线被第三条直线所截形成的角；识别时按位置关系而不是看图形形状。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平行线</b><span class="d">：同一平面内不相交的两条直线；经过直线外一点有且只有一条直线与这条直线平行；平行于同一条直线的两条直线平行。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平行线的判定</b><span class="d">：同位角相等 → 两直线平行；内错角相等 → 两直线平行；同旁内角互补 → 两直线平行。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平行线的性质</b><span class="d">：两直线平行 → 同位角相等、内错角相等、同旁内角互补。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>命题、定理、证明</b><span class="d">：命题由题设和结论组成；真命题经过推理是定理；证明要有理有据。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平移</b><span class="d">：图形沿某一直线方向移动，形状大小不变；对应点连线平行（或共线）且相等。</span></div></li>
+</ul>
+<figure class="geo" data-cap="图 15-1 三线八角：∠1 与 ∠2 是同位角，∠2 与 ∠3 是内错角，∠3 与 ∠4 是同旁内角"><script type="text/geo">
+scale 64
+point A 0 0
+point B 5 0
+point C 0.6 2.6
+point D 5.6 2.6
+point P 1.6 -0.7
+point Q 4 3.3
+line A B
+line C D
+line P Q style=aux
+intersection I of A B and P Q
+intersection J of C D and P Q
+angle at I of A P label="1" size=0.5
+angle at J of C P label="2" size=0.5
+angle at I of B Q label="3" size=0.5
+angle at J of D P label="4" size=0.5
+text 5.2 -0.3 "a"
+text 5.8 2.9 "b"
+text 4.3 3.4 "c"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>“同位角相等”是平行线的<b>性质</b>（已知平行），用它推出平行是<b>判定</b>，两者条件与结论相反。</li>
+<li>对顶角相等，但相等的角不一定是对顶角。</li>
+<li>垂线段最短中的“距离”是垂线段的长度，不是线段本身。</li>
+<li>平行线的判定和性质都只在同一平面内成立。</li>
+<li>拐点（M 型、铅笔型）问题通常需要过拐点作平行线作辅助线。</li>
+</ul></div>
+<details class="example"><summary>如图，∠1 = ∠2，能否判定 a ∥ b？为什么？</summary>
+<div class="sol">∠1 与 ∠2 是同位角，同位角相等，两直线平行，所以 a ∥ b。</div>
+</details>
+<details class="example"><summary>直线 a ∥ b，一块三角板按如图放置，∠1 = 40°，求 ∠2</summary>
+<div class="q">过拐点作 c ∥ a，把角拆成两部分。</div>
+<div class="sol">设拐点为 P，过 P 作 c ∥ a，则 c ∥ b。∠APC = ∠1 = 40°，∠CPB 与 ∠2 是内错角（或同位角），按图把 ∠2 拆成 40° 与三角板直角/45° 等组合即可；具体数值由图确定，核心方法是“作平行线拆角”。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-16">
+<h2><span class="num">16</span>三角形与多边形</h2>
+<p class="framework">三角形的三边关系、内角和、外角性质是多边形计算的基础；高、中线、角平分线是三条重要线段。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三角形的定义与分类</b><span class="d">：按角分锐角、直角、钝角三角形；按边分不等边、等腰、等边三角形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三边关系</b><span class="d">：两边之和大于第三边，两边之差小于第三边；第三边 x 满足 \(|a-b|\lt x\lt a+b\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>内角和定理</b><span class="d">：三角形三个内角和等于 180°。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>外角性质</b><span class="d">：三角形的一个外角等于与它不相邻的两个内角之和，大于任何一个不相邻的内角。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>多边形内角和</b><span class="d">：\(n\) 边形内角和 \(=(n-2)\times180^\circ\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>多边形外角和</b><span class="d">：任意多边形的外角和等于 360°，与边数无关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>多边形对角线</b><span class="d">：\(n\) 边形从一个顶点出发可引 \(n-3\) 条对角线，共有 \(\dfrac{n(n-3)}{2}\) 条；\((n-2)\) 个三角形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三角形的高</b><span class="d">：从顶点向对边所在直线作垂线，顶点与垂足间的线段；锐角三角形三条高都在内部，直角三角形两条高是直角边，钝角三角形两条高在外部。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三角形的中线</b><span class="d">：连接顶点与对边中点的线段；三条中线交于重心；中线把三角形分成面积相等的两部分。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三角形的角平分线</b><span class="d">：内角的平分线与对边相交，顶点与交点之间的线段；三条角平分线交于内心。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三角形的稳定性</b><span class="d">：三角形的三边确定后形状唯一确定；四边形不稳定。</span></div></li>
+</ul>
+<div class="formula">$$\angle A+\angle B+\angle C=180^\circ,\quad \angle ACD=\angle A+\angle B\ \text{（外角）}\qquad \text{内角和}=(n-2)\cdot180^\circ,\ \text{对角线}=\frac{n(n-3)}{2}$$</div>
+<figure class="geo" data-cap="图 16-1 三角形的高 CH、中线 CM、角平分线 CD"><script type="text/geo">
+point A 0 0
+point B 7 0
+point C 1.5 4.5
+poly A B C close=1
+foot H from C on A B
+segment C H style=aux
+midpoint M of A B
+segment C M style=pkc
+bisector D on A B of C
+segment C D style=soft
+right-angle at H of B C size=0.3
+label H "H" pos=belowleft
+label M "M" pos=below
+label D "D" pos=belowright
+label A "A" pos=belowleft
+label B "B" pos=belowright
+label C "C" pos=above
+text 8.2 3.6 "CH：高（虚线）"
+text 8.2 2.8 "CD：角平分线（灰）"
+text 8.2 2.0 "CM：中线（绿）"
+</script></figure>
+<figure class="geo mid" data-cap="图 16-2 外角 ∠ACD = ∠A + ∠B"><script type="text/geo">
+point A 0 0
+point B 4.5 0
+point C 1.3 2.4
+point D 0.25 3.24
+poly A B C close=1
+segment C D style=aux
+angle at C of B D label="外角" size=0.6
+angle at A of B C label="A" size=0.6
+angle at B of A C label="B" size=0.6
+label A "A" pos=belowleft
+label B "B" pos=belowright
+label C "C" pos=aboveleft
+label D "D" pos=above
+</script></figure>
+<figure class="geo mid" data-cap="图 16-3 五边形从一个顶点出发的对角线"><script type="text/geo">
+point A 0 0
+point B 3.5 0
+point C 4.6 2.2
+point D 2.3 3.6
+point E 0 1.7
+poly A B C D E close=1
+segment A C style=aux
+segment A D style=aux
+label A "A" pos=belowleft
+label B "B" pos=belowright
+label C "C" pos=right
+label D "D" pos=above
+label E "E" pos=left
+text 2.3 -0.6 "n-3 = 2 条对角线，分成 n-2 = 3 个三角形"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>已知两边求第三边范围时，用“两边之差 &lt; 第三边 &lt; 两边之和”，且不能取等号。</li>
+<li>钝角三角形的高有两条在三角形外部，画图时注意垂足的位置。</li>
+<li>多边形外角和恒为 360°，与边数无关；内角和才与边数有关。</li>
+<li>三角形的中线、高、角平分线都是线段，不是直线或射线。</li>
+<li>正 n 边形每个内角 = \(\dfrac{(n-2)\cdot180^\circ}{n}\)，每个外角 = \(\dfrac{360^\circ}{n}\)。</li>
+</ul></div>
+<details class="example"><summary>已知三角形的两边长为 3 和 7，求第三边 x 的取值范围</summary>
+<div class="sol">\(7-3\lt x\lt7+3\)，即 \(4\lt x\lt10\)。</div>
+</details>
+<details class="example"><summary>一个多边形的内角和为 1080°，求它的边数</summary>
+<div class="sol">\((n-2)\times180^\circ=1080^\circ\)，\(n-2=6\)，\(n=8\)。</div>
+</details>
+<details class="example"><summary>△ABC 中，∠A = 50°，∠B = 60°，求与 ∠C 相邻的外角</summary>
+<div class="sol">外角 = ∠A + ∠B = 110°（也可以先求 ∠C = 70°，再 180° − 70°）。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-17">
+<h2><span class="num">17</span>全等三角形</h2>
+<p class="framework">全等是几何证明的基础工具。五种判定方法要能根据已知条件快速选择，角平分线、垂直平分线的性质常与之结合。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>全等形的定义</b><span class="d">：能够完全重合的两个图形；全等多边形对应边相等、对应角相等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>全等三角形的性质</b><span class="d">：对应边相等、对应角相等、对应中线/高/角平分线相等、周长面积相等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>判定 SSS</b><span class="d">：三边分别相等的两个三角形全等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>判定 SAS</b><span class="d">：两边及其夹角分别相等的两个三角形全等（角必须是两边的夹角）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>判定 ASA / AAS</b><span class="d">：两角及其夹边分别相等（ASA）；两角及其中一角的对边分别相等（AAS）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>判定 HL</b><span class="d">：斜边和一条直角边分别相等的两个直角三角形全等，只适用于直角三角形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>不能判定全等的情形</b><span class="d">：SSA（边边角）、AAA（角角角）都不能判定全等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>角平分线的性质与判定</b><span class="d">：角平分线上的点到角两边的距离相等；到角两边距离相等的点在角平分线上。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>线段垂直平分线的性质与判定</b><span class="d">：垂直平分线上的点到线段两端点距离相等；到两端点距离相等的点在垂直平分线上。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>尺规作图</b><span class="d">：作一条线段等于已知线段、作一个角等于已知角、作角平分线、作线段垂直平分线、过一点作垂线；保留作图痕迹。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>全等的变换类型</b><span class="d">：平移型、翻折型（公共边、公共角、对顶角）、旋转型（共顶点、等线段）。</span></div></li>
+</ul>
+<figure class="geo mid" data-cap="图 17-1 角平分线上的点 P 到两边的距离相等：PD = PE"><script type="text/geo">
+point O 0 0
+point A 4.2 0
+point B 1.6 3.6
+segment O A
+segment O B
+bisector D on A B of O
+midpoint P of O D
+foot H1 from P on O A
+foot H2 from P on O B
+segment P H1 style=pkc
+segment P H2 style=pkc
+right-angle at H1 of P A size=0.25
+right-angle at H2 of P B size=0.25
+equal P H1
+equal P H2
+label O "O" pos=belowleft
+label A "A" pos=right
+label B "B" pos=above
+label P "P" pos=aboveleft
+label H1 "D" pos=below
+label H2 "E" pos=aboveleft
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>SAS 中的角必须是两边的<b>夹角</b>，SSA 不能判定全等。</li>
+<li>HL 只能用于直角三角形，书写时先指明是直角三角形。</li>
+<li>书写全等时对应顶点要按顺序写在对应位置。</li>
+<li>证明过程中“公共边”“公共角”“对顶角”是隐含条件，不要漏写。</li>
+<li>角平分线性质中“距离”指垂直线段的长度，必须先垂直再相等。</li>
+</ul></div>
+<details class="example"><summary>如图，AB = AD，∠BAC = ∠DAC，再加上什么条件能判定 △ABC ≌ △ADC？（写出两种）</summary>
+<div class="sol">已有两边相等和夹角相等，加 AC 为公共边即满足 SAS，可直接判定；若加 ∠B = ∠D，则由 AAS 判定；若加 ∠ACB = ∠ACD，则由 ASA 判定。</div>
+</details>
+<details class="example"><summary>△ABC 中，∠C = 90°，AD 平分 ∠BAC 交 BC 于 D，DE ⊥ AB 于 E，BC = 8，BD = 5，求 DE</summary>
+<div class="sol">由角平分线性质 DE = DC = BC − BD = 8 − 5 = 3。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-18">
+<h2><span class="num">18</span>轴对称与等腰三角形</h2>
+<p class="framework">轴对称是图形关系，等腰三角形是轴对称的典型应用。三线合一、含 30° 直角三角形的性质是高频考点。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>轴对称与轴对称图形</b><span class="d">：两个图形沿一条直线折叠能完全重合叫轴对称；一个图形沿某直线折叠后直线两旁部分能重合叫轴对称图形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>轴对称的性质</b><span class="d">：对应点连线被对称轴垂直平分；对应线段相等，对应角相等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>垂直平分线</b><span class="d">：线段垂直平分线上的点到线段两个端点的距离相等；逆命题也成立。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等腰三角形的性质</b><span class="d">：等边对等角；顶角平分线、底边上的中线、底边上的高互相重合（三线合一）；两底角相等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等腰三角形的判定</b><span class="d">：等角对等边；有两个角相等的三角形是等腰三角形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等边三角形</b><span class="d">：三边相等、三角都是 60°；三边相等的三角形、三角相等的三角形、有一个角是 60° 的等腰三角形都是等边三角形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>含 30° 的直角三角形</b><span class="d">：30° 角所对的直角边等于斜边的一半；逆命题也成立。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>最短路径（将军饮马）</b><span class="d">：直线同侧两点到直线上一点距离之和最小，作一个点的对称点，连线与直线的交点即为所求。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>坐标与轴对称</b><span class="d">：点 (x, y) 关于 x 轴对称 (x, −y)，关于 y 轴对称 (−x, y)；关于直线 y = x 对称 (y, x)。</span></div></li>
+</ul>
+<figure class="geo mid" data-cap="图 18-1 等腰三角形三线合一：AD 既是顶角平分线，又是底边中线和高"><script type="text/geo">
+point B 0 0
+point C 4 0
+point A 2 2.8
+midpoint D of B C
+segment A B
+segment A C
+segment B C
+segment A D style=aux
+right-angle at D of A C size=0.3
+equal A B
+equal A C
+angle at A of B D label="1" size=0.5
+angle at A of D C label="2" size=0.5
+label A "A" pos=above
+label B "B" pos=belowleft
+label C "C" pos=belowright
+label D "D" pos=below
+</script></figure>
+<figure class="geo mid" data-cap="图 18-2 含 30° 角的直角三角形"><script type="text/geo">
+point A 0 0
+point B 3.98 0
+point C 0 2.3
+segment A B
+segment A C
+segment B C
+right-angle at A of B C size=0.3
+angle at B of A C value=1
+label A "A" pos=belowleft
+label B "B" pos=belowright
+label C "C" pos=aboveleft
+text 2 -0.5 "BC = ½ AB"
+</script></figure>
+<figure class="geo" data-cap="图 18-3 将军饮马：作 A 关于直线 l 的对称点 A′，A′B 与 l 的交点 M 使 AM + MB 最小"><script type="text/geo">
+point A 1 3
+point B 5 2.5
+point L1 -1 0
+point L2 6 0
+line L1 L2
+reflect A2 of A over L1 L2
+segment A A2 style=soft
+intersection M of L1 L2 and A2 B
+segment A M style=pkc
+segment M B style=pkc
+segment A2 M style=aux
+right-angle at M of A A2 size=0.3
+label A "A" pos=aboveleft
+label A2 "A′" pos=below
+label B "B" pos=aboveright
+label M "M" pos=above
+text 5.6 0.4 "l"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>“三线合一”只适用于等腰三角形<b>顶角</b>的平分线、<b>底边</b>上的中线和高，腰上的不成立。</li>
+<li>等腰三角形的底角只能是锐角；顶角可以是锐角、直角、钝角。</li>
+<li>已知两边求等腰三角形的周长时，要分两种情况讨论，并检验是否满足三边关系。</li>
+<li>轴对称与轴对称图形是两个概念，前者指两个图形，后者指一个图形。</li>
+<li>最短路径问题中对称点要作在直线的另一侧，不要直接连接两点。</li>
+</ul></div>
+<details class="example"><summary>等腰三角形一边长为 4，另一边长为 9，求周长</summary>
+<div class="sol">若腰为 4、底为 9：4+4 &lt; 9，不成立；若腰为 9、底为 4：9+9 &gt; 4，成立，周长 = 22。</div>
+</details>
+<details class="example"><summary>△ABC 中，AB = AC，∠A = 40°，BD 是 AC 边上的高，求 ∠DBC</summary>
+<div class="sol">∠ABC = ∠C = (180° − 40°) ÷ 2 = 70°；∠DBC = 90° − 70° = 20°。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-19">
+<h2><span class="num">19</span>勾股定理</h2>
+<p class="framework">直角三角形三边的数量关系：a² + b² = c²。逆定理用于判断直角三角形，立体图形表面最短路径是常考应用。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>勾股定理</b><span class="d">：直角三角形两直角边的平方和等于斜边的平方，即 \(a^2+b^2=c^2\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>勾股定理的逆定理</b><span class="d">：若三角形三边满足 \(a^2+b^2=c^2\)，则它是直角三角形，c 所对的角是直角。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>勾股数</b><span class="d">：满足 a² + b² = c² 的正整数；常见：(3,4,5)、(5,12,13)、(6,8,10)、(7,24,25)、(8,15,17)、(9,40,41)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>判断三角形形状</b><span class="d">：a² + b² &lt; c² 为钝角三角形；a² + b² = c² 为直角三角形；a² + b² &gt; c² 为锐角三角形（c 为最长边）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>折叠问题</b><span class="d">：折叠前后对应边、对应角相等，设未知数后用勾股定理列方程。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>最短路径问题</b><span class="d">：立体图形表面两点间最短路径，把侧面展开后用两点之间线段最短 + 勾股定理。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>梯子/旗杆问题</b><span class="d">：滑动过程中长度不变，建立方程。</span></div></li>
+</ul>
+<h3>公式与图示</h3>
+<div class="formula">$$a^2+b^2=c^2 \qquad c=\sqrt{a^2+b^2},\quad a=\sqrt{c^2-b^2},\quad b=\sqrt{c^2-a^2}$$</div>
+<div class="interact" id="pythagoras">
+<div class="hd">互动：拖动 a、b，观察两个小正方形面积之和等于大正方形面积</div>
+<div class="ctrl"></div>
+<div class="stage"></div>
+<div class="read"></div>
+</div>
+<figure class="geo mid" data-cap="图 19-1 长方体表面最短路径：展开后 AB = √(a² + (b+c)²)"><script type="text/geo">
+point A 0 0
+point B 3 0
+point C 3 2
+point D 0 2
+poly A B C D close=1
+point E 3 1.4
+point F 0 1.4
+segment E F style=soft
+segment A F style=soft
+segment E B style=soft
+point P 0 1.4
+point Q 3 0
+segment P Q style=pkc
+label A "A" pos=belowleft
+label B "B" pos=belowright
+label P "P" pos=left
+text 1.5 -0.5 "展开：AP = b + c，PB = a"
+text 1.5 2.4 "最短路径 PQ = √(a² + (b+c)²)"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>勾股定理只在直角三角形中使用，先确认直角在哪。</li>
+<li>斜边一定是直角所对的边，是最长边；已知两边时要判断哪条是斜边。</li>
+<li>逆定理中 c 必须是最长边才能比较 a² + b² 与 c²。</li>
+<li>立体图形展开方式不止一种，要比较不同展开方式下的最短路径。</li>
+</ul></div>
+<details class="example"><summary>直角三角形两边长为 3 和 4，求第三边</summary>
+<div class="sol">若 4 是直角边，第三边（斜边）= √(9+16) = 5；若 4 是斜边，第三边 = √(16−9) = √7。两种情况都要考虑。</div>
+</details>
+<details class="example"><summary>判断三边为 5、12、13 的三角形是否为直角三角形</summary>
+<div class="sol">\(5^2+12^2=25+144=169=13^2\)，由逆定理知是直角三角形，13 所对的角是直角。</div>
+</details>
+<details class="example"><summary>长方体长 3、宽 4、高 5，求表面上从顶点 A 到对角顶点 B 的最短路径</summary>
+<div class="sol">三种展开：√(3² + (4+5)²) = √90；√(4² + (3+5)²) = √80；√(5² + (3+4)²) = √74。最短为 √74。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-20">
+<h2><span class="num">20</span>平行四边形</h2>
+<p class="framework">平行四边形 → 矩形、菱形、正方形是逐步加条件的过程。性质的证明几乎都靠“全等三角形 + 对角线”。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平行四边形的定义</b><span class="d">：两组对边分别平行的四边形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平行四边形的性质</b><span class="d">：对边平行且相等；对角相等；邻角互补；对角线互相平分；是中心对称图形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平行四边形的判定</b><span class="d">：两组对边分别平行；两组对边分别相等；一组对边平行且相等；两组对角分别相等；对角线互相平分。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三角形中位线定理</b><span class="d">：连接三角形两边中点的线段平行于第三边且等于第三边的一半。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>矩形的性质</b><span class="d">：四个角都是直角；对角线相等且互相平分；具有平行四边形的一切性质。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>矩形的判定</b><span class="d">：有一个角是直角的平行四边形；对角线相等的平行四边形；有三个角是直角的四边形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>菱形的性质</b><span class="d">：四条边都相等；对角线互相垂直平分，且每条对角线平分一组对角；面积 = 对角线乘积的一半。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>菱形的判定</b><span class="d">：有一组邻边相等的平行四边形；对角线互相垂直的平行四边形；四边相等的四边形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正方形的性质与判定</b><span class="d">：既有矩形又有菱形的一切性质；判定：邻边相等的矩形，或有一个角是直角的菱形。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直角三角形斜边上的中线</b><span class="d">：等于斜边的一半；逆定理也成立。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中点四边形</b><span class="d">：依次连接任意四边形各边中点所得的四边形是平行四边形；原四边形对角线相等则为菱形，对角线垂直则为矩形。</span></div></li>
+</ul>
+<figure class="geo" data-cap="图 20-1 平行四边形：对边相等、对角线互相平分"><script type="text/geo">
+point A 0 0
+point B 4 0
+point C 5.2 2.4
+point D 1.2 2.4
+midpoint O of A C
+segment A B
+segment B C
+segment C D
+segment D A
+segment A C style=aux
+segment B D style=aux
+equal A B
+equal C D
+parallel A B
+parallel C D
+label A "A" pos=belowleft
+label B "B" pos=belowright
+label C "C" pos=aboveright
+label D "D" pos=aboveleft
+label O "O" pos=below
+</script></figure>
+<figure class="geo" data-cap="图 20-2 矩形（对角线相等）、菱形（对角线垂直）、正方形（两者兼具）"><script type="text/geo">
+point A 0 0
+point B 2 0
+point C 2 1.3
+point D 0 1.3
+point E 3.3 0.65
+point F 4.6 1.3
+point G 5.9 0.65
+point H 4.6 0
+point I 7.0 0
+point J 8.6 0
+point K 8.6 1.6
+point L 7.0 1.6
+poly A B C D close=1
+segment A C style=aux
+segment B D style=aux
+right-angle at A of B D size=0.25
+equal A B
+equal B C
+poly E F G H close=1
+segment E G style=aux
+segment F H style=aux
+equal E F
+equal F G
+equal G H
+equal H E
+poly I J K L close=1
+segment I K style=aux
+segment J L style=aux
+right-angle at I of J L size=0.25
+equal I J
+equal I L
+text 1 -0.45 "矩形"
+text 4.6 -0.45 "菱形"
+text 7.8 -0.45 "正方形"
+</script></figure>
+<figure class="geo mid" data-cap="图 20-3 直角三角形斜边上的中线等于斜边的一半：MA = MB = MC"><script type="text/geo">
+point A 0 0
+point B 4.4 0
+point C 0 3.2
+midpoint M of A B
+segment A B
+segment A C
+segment B C
+segment M C style=aux
+right-angle at A of B C size=0.3
+equal A M
+equal M B
+equal M C
+label A "A" pos=belowleft
+label B "B" pos=belowright
+label C "C" pos=aboveleft
+label M "M" pos=below
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>“一组对边平行，另一组对边相等”不能判定平行四边形（等腰梯形满足）。</li>
+<li>矩形的判定必须先是平行四边形，再加“对角线相等”或“一个角是直角”。</li>
+<li>菱形面积有两种求法：底 × 高，或对角线积的一半；不要只记一种。</li>
+<li>中点四边形的形状只与原四边形的<b>对角线</b>有关，与原四边形的边无关。</li>
+<li>直角三角形斜边中线定理的前提是“直角三角形”。</li>
+</ul></div>
+<details class="example"><summary>矩形 ABCD 的对角线 AC、BD 交于 O，∠AOB = 60°，AB = 4，求对角线长</summary>
+<div class="sol">矩形对角线相等且互相平分，OA = OB。∠AOB = 60°，所以 △AOB 是等边三角形，OA = AB = 4，对角线 AC = 8。</div>
+</details>
+<details class="example"><summary>菱形的两条对角线分别为 6 和 8，求边长和面积</summary>
+<div class="sol">边长 = √(3² + 4²) = 5；面积 = ½ × 6 × 8 = 24。</div>
+</details>
+<details class="example"><summary>四边形 ABCD 中，E、F、G、H 分别是 AB、BC、CD、DA 的中点，若 AC = BD，判断四边形 EFGH 的形状</summary>
+<div class="sol">由中位线定理 EF ∥ AC 且 EF = ½AC，HG ∥ AC 且 HG = ½AC，所以 EFGH 是平行四边形；又 EH = ½BD = ½AC = EF，邻边相等，所以是菱形。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-21">
+<h2><span class="num">21</span>旋转与中心对称</h2>
+<p class="framework">旋转三要素：旋转中心、旋转方向、旋转角度。中心对称是旋转 180° 的特例，对应点连线都经过对称中心。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>旋转的定义</b><span class="d">：把一个图形绕某一点 O 转动一个角度的图形变换；O 叫旋转中心，转动的角叫旋转角。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>旋转的性质</b><span class="d">：对应点到旋转中心的距离相等；对应点与旋转中心连线的夹角等于旋转角；旋转前后图形全等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中心对称</b><span class="d">：把一个图形绕某点旋转 180° 后能与另一个图形重合，则两图形成中心对称；该点叫对称中心。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中心对称图形</b><span class="d">：一个图形绕某点旋转 180° 后与自身重合；平行四边形、圆、矩形、菱形、正方形都是；三角形、等腰梯形、角不是。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中心对称的性质</b><span class="d">：对称点连线都经过对称中心且被对称中心平分；中心对称的两个图形全等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>关于原点对称的坐标</b><span class="d">：点 (x, y) 关于原点对称的点为 (−x, −y)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>坐标系中的变换</b><span class="d">：平移 (x+a, y+b)；关于 x 轴对称 (x, −y)；关于 y 轴对称 (−x, y)；关于原点对称 (−x, −y)；关于 y = x 对称 (y, x)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>旋转作图</b><span class="d">：先确定旋转中心，再把关键点分别旋转，顺次连接。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见模型</b><span class="d">：手拉手模型（共顶点的等腰三角形旋转）、半角模型、对角互补模型，常用旋转构造全等。</span></div></li>
+</ul>
+<figure class="geo mid" data-cap="图 21-1 △ABC 绕点 O 旋转 60° 得到 △A′B′C′"><script type="text/geo">
+point O 0 0
+point A 1.4 0.6
+point B 3.0 1.0
+point C 2.0 2.1
+rotate A2 of A around O by 60
+rotate B2 of B around O by 60
+rotate C2 of C around O by 60
+circle center O through A style=soft
+poly A B C close=1
+poly A2 B2 C2 close=1 style=pkc
+segment O A style=soft
+segment O A2 style=soft
+angle at O of A A2 label="60°" size=0.7
+label O "O" pos=belowleft
+label A "A" pos=below
+label B "B" pos=belowright
+label C "C" pos=above
+label A2 "A′" pos=right
+label B2 "B′" pos=aboveright
+label C2 "C′" pos=aboveleft
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>旋转必须指明旋转中心、方向、角度，三者缺一不可。</li>
+<li>旋转角是对应点与旋转中心连线所成的角，不是任意角。</li>
+<li>中心对称图形与轴对称图形不同：圆既是中心对称也是轴对称；平行四边形只是中心对称；等腰三角形只是轴对称。</li>
+<li>坐标系中关于原点对称是横纵坐标都变号，不要只变一个。</li>
+</ul></div>
+<details class="example"><summary>点 P(−2, 3) 绕原点旋转 180° 后的坐标是什么？</summary>
+<div class="sol">(2, −3)。</div>
+</details>
+<details class="example"><summary>△ABC 为等边三角形，D 为 BC 边上一点，△ADE 为等边三角形（E 与 A 在 BC 同侧），求证 BE = AD</summary>
+<div class="q">手拉手模型。</div>
+<div class="sol">∵ △ABC 与 △ADE 都是等边三角形，∴ AB = AC，AD = AE，∠BAC = ∠DAE = 60°。∴ ∠BAD = ∠CAE。在 △ABD 和 △ACE 中，AB = AC，∠BAD = ∠CAE，AD = AE，∴ △ABD ≌ △ACE（SAS），∴ BD = CE。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-22">
+<h2><span class="num">22</span>圆</h2>
+<p class="framework">垂径定理、圆周角定理、切线性质是三大支柱；弧长、扇形面积、圆锥侧面积是必考计算。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>圆的定义</b><span class="d">：到定点（圆心）的距离等于定长（半径）的点的集合；确定圆需要圆心和半径；弦、弧、弦心距、圆心角、圆周角。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>垂径定理</b><span class="d">：垂直于弦的直径平分弦，并且平分弦所对的两条弧。推论：平分弦（非直径）的直径垂直于弦。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>弦、弧、圆心角的关系</b><span class="d">：在同圆或等圆中，相等的圆心角所对的弧相等、所对的弦相等、弦心距相等（“知一推三”）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>圆周角定理</b><span class="d">：一条弧所对的圆周角等于它所对的圆心角的一半。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>圆周角定理的推论</b><span class="d">：同弧或等弧所对的圆周角相等；直径所对的圆周角是直角；90° 圆周角所对的弦是直径；圆内接四边形对角互补。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>圆周角与弧的大小</b><span class="d">：圆心角、圆周角的度数与它所对的弧的度数的关系：弧的度数 = 圆心角度数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>点与圆的位置关系</b><span class="d">：设点到圆心距离为 d，半径为 r：d &lt; r 在圆内，d = r 在圆上，d &gt; r 在圆外；不在同一直线上的三点确定一个圆（外接圆）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>直线与圆的位置关系</b><span class="d">：d &lt; r 相交（两个交点），d = r 相切（一个交点），d &gt; r 相离（无交点）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>切线的判定</b><span class="d">：经过半径外端且垂直于这条半径的直线是圆的切线。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>切线的性质</b><span class="d">：圆的切线垂直于过切点的半径。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>切线长定理</b><span class="d">：从圆外一点引圆的两条切线，切线长相等，圆心和这一点的连线平分两条切线的夹角。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三角形的内切圆与外接圆</b><span class="d">：内心是角平分线交点，到三边距离相等，r = 面积 ÷ 半周长；外心是垂直平分线交点，到三顶点距离相等。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正多边形与圆</b><span class="d">：正 n 边形中心角 = 360°/n，半径、边心距、半边长构成直角三角形；正六边形边长等于半径。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>弧长与扇形面积</b><span class="d">：\(l=\dfrac{n\pi r}{180}\)，\(S=\dfrac{n\pi r^2}{360}=\dfrac12 lr\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>圆锥</b><span class="d">：侧面展开是扇形，扇形半径 = 母线 l，弧长 = 底面圆周长 2πr；侧面积 = πrl，全面积 = πrl + πr²。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$l=\frac{n\pi r}{180},\quad S_{\text{扇形}}=\frac{n\pi r^2}{360}=\frac12 lr,\quad S_{\text{圆锥侧}}=\pi rl,\quad S_{\text{圆锥全}}=\pi rl+\pi r^2$$</div>
+<div class="theorem"><span class="t">垂径定理计算</span>半径 r、弦心距 d、半弦 \(\dfrac{m}{2}\) 构成直角三角形：\(r^2=d^2+\left(\dfrac{m}{2}\right)^2\)。</div>
+<figure class="geo mid" data-cap="图 22-1 垂径定理：直径 CD ⊥ 弦 AB，则 AM = BM"><script type="text/geo">
+point O 0 0
+point A 2.08 1.2
+point B -2.08 1.2
+point P1 0 2.4
+point P2 0 -2.4
+foot M from O on A B
+circle center O radius 2.4
+segment P2 P1 style=soft
+segment A B
+segment O A style=aux
+right-angle at M of B O size=0.25
+equal A M
+equal M B
+label O "O" pos=belowright
+label A "A" pos=right
+label B "B" pos=left
+label M "M" pos=above
+label P1 "C" pos=above
+label P2 "D" pos=below
+text 2.9 1.6 "OA = r"
+text 2.9 1.1 "OM = d"
+text 2.9 0.6 "AM = ½AB"
+</script></figure>
+<figure class="geo mid" data-cap="图 22-2 同弧所对圆周角等于圆心角的一半：∠ACB = ½∠AOB"><script type="text/geo">
+point O 0 0
+point A 1.92 1.44
+point B -1.92 1.44
+point C 0 -2.4
+circle center O radius 2.4
+segment O A style=aux
+segment O B style=aux
+segment A B
+segment A C
+segment B C
+angle at O of A B label="2α" size=0.55
+angle at C of A B label="α" size=0.55
+label O "O" pos=belowright
+label A "A" pos=aboveright
+label B "B" pos=aboveleft
+label C "C" pos=below
+</script></figure>
+<figure class="geo mid" data-cap="图 22-3 切线垂直于过切点的半径：AB ⊥ OT"><script type="text/geo">
+point O 0 0
+point X -2.8 2.4
+point Y 2.8 2.4
+foot T from O on X Y
+circle center O radius 2.4
+line X Y style=aux
+segment O T style=pkc
+right-angle at T of X O size=0.3
+label O "O" pos=belowleft
+label T "T" pos=above
+text -3.4 2.6 "A"
+text 3.4 2.6 "B"
+</script></figure>
+<figure class="geo mid" data-cap="图 22-4 圆内接正六边形：中心角 60°，边长等于半径"><script type="text/geo">
+point O 0 0
+circle center O radius 2.2
+point V1 2.2 0
+point V2 1.1 1.905
+point V3 -1.1 1.905
+point V4 -2.2 0
+point V5 -1.1 -1.905
+point V6 1.1 -1.905
+poly V1 V2 V3 V4 V5 V6 close=1
+segment O V1 style=aux
+segment O V2 style=aux
+segment O V3 style=aux
+angle at O of V1 V2 label="60°" size=0.6
+label O "O" pos=below
+equal O V1
+equal V1 V2
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>垂径定理中“平分弦”的弦不能是直径（任意两条直径都互相平分但不一定垂直）。</li>
+<li>弦所对的弧有两条（优弧、劣弧），圆周角可能相等也可能互补，要注意位置。</li>
+<li>切线的判定必须“经过半径外端”且“垂直于半径”两个条件同时满足。</li>
+<li>弧长公式中的 n 是圆心角度数，不带 ° 号参与计算。</li>
+<li>圆锥的母线 l、底面半径 r、高 h 满足 \(l^2=r^2+h^2\)，侧面积公式中用的是母线 l。</li>
+</ul></div>
+<details class="example"><summary>⊙O 的半径为 5，弦 AB = 6，求弦 AB 的弦心距</summary>
+<div class="sol">\(d=\sqrt{5^2-3^2}=4\)。</div>
+</details>
+<details class="example"><summary>已知扇形的圆心角为 120°，半径为 6，求弧长和面积</summary>
+<div class="sol">\(l=\dfrac{120\pi\times6}{180}=4\pi\)；\(S=\dfrac{120\pi\times36}{360}=12\pi\)（或 \(\dfrac12\times4\pi\times6=12\pi\)）。</div>
+</details>
+<details class="example"><summary>圆锥的底面半径为 3，母线长为 5，求侧面展开图的圆心角和侧面积</summary>
+<div class="sol">侧面展开扇形弧长 = 底面周长 = 6π，半径 = 母线 5。\(6\pi=\dfrac{n\pi\times5}{180}\)，\(n=216\)。侧面积 = π × 3 × 5 = 15π。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-23">
+<h2><span class="num">23</span>相似与位似</h2>
+<p class="framework">相似是全等的推广：对应角相等、对应边成比例。A 字型、8 字型是两大基本图形。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>比例的性质</b><span class="d">：若 \(\dfrac{a}{b}=\dfrac{c}{d}\)，则 ad = bc；合比性质、分比性质、等比性质。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>黄金分割</b><span class="d">：点 P 把线段 AB 分成 AP、PB，若 \(AP^2=AB\cdot PB\)，则 P 是黄金分割点，\(\dfrac{AP}{AB}=\dfrac{\sqrt5-1}{2}\approx0.618\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平行线分线段成比例</b><span class="d">：两条直线被一组平行线所截，所得对应线段成比例；平行于三角形一边的直线截其他两边所得对应线段成比例。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>相似三角形的定义</b><span class="d">：三角对应相等、三边成比例的两个三角形；比值叫相似比。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>相似的判定</b><span class="d">：两角分别相等（AA）；两边成比例且夹角相等（SAS）；三边成比例（SSS）；平行于三角形一边的直线截其他两边所得三角形与原三角形相似。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>相似的性质</b><span class="d">：对应角相等；对应边成比例；对应高、中线、角平分线的比等于相似比；周长比等于相似比；面积比等于相似比的平方。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>位似</b><span class="d">：两个相似图形对应点连线交于一点，叫位似图形，交点叫位似中心；位似是特殊的相似。在坐标系中，以原点为位似中心、相似比为 k，则对应点坐标乘 k 或 −k。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>相似的应用</b><span class="d">：测量旗杆高度（影长、平面镜、标杆）、影长问题、图形放缩。</span></div></li>
+</ul>
+<div class="formula">$$\frac{a}{b}=\frac{c}{d}\Rightarrow ad=bc\qquad \frac{C_1}{C_2}=k,\quad \frac{S_1}{S_2}=k^2\qquad \text{黄金比}=\frac{\sqrt5-1}{2}\approx0.618$$</div>
+<div class="fig-row">
+<figure class="geo small" data-cap="图 23-1 A 字型：DE ∥ BC"><script type="text/geo">
+point A 0 2.6
+point B 0 0
+point C 4 0
+midpoint D of A B
+midpoint E of A C
+segment A B
+segment A C
+segment B C
+segment D E style=pkc
+parallel D E
+parallel B C
+label A "A" pos=above
+label B "B" pos=belowleft
+label C "C" pos=belowright
+label D "D" pos=left
+label E "E" pos=right
+</script></figure>
+<figure class="geo small" data-cap="图 23-2 8 字型：AC ∥ BD"><script type="text/geo">
+point A -2 1.5
+point B 1.2 -1.8
+point C 2 1.5
+point D -1.2 -1.8
+segment A B
+segment C D
+segment A C style=pkc
+segment B D style=pkc
+intersection O of A B and C D
+parallel A C
+parallel B D
+label A "A" pos=aboveleft
+label B "B" pos=belowright
+label C "C" pos=aboveright
+label D "D" pos=belowleft
+label O "O" pos=right
+</script></figure>
+</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>面积比等于相似比的<b>平方</b>，不是相似比。</li>
+<li>用 SAS 判定时角必须是两边的夹角。</li>
+<li>对应边的顺序要与对应顶点的顺序一致，不要写错比。</li>
+<li>位似中心可能在两个图形之间（坐标乘 −k）。</li>
+<li>相似比有顺序：△ABC 与 △A′B′C′ 的相似比是 k，反过来就是 1/k。</li>
+</ul></div>
+<details class="example"><summary>两个相似三角形的相似比为 2:3，周长之差为 10，求它们的周长</summary>
+<div class="sol">周长比等于相似比 2:3，设周长为 2x、3x，则 x = 10，周长分别为 20、30。</div>
+</details>
+<details class="example"><summary>△ABC ∽ △A′B′C′，面积比为 4:9，AB = 6，求 A′B′</summary>
+<div class="sol">相似比 = √(4:9) = 2:3，A′B′ = 6 × 3/2 = 9。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-24">
+<h2><span class="num">24</span>锐角三角函数与解直角三角形</h2>
+<p class="framework">在直角三角形中定义 sin、cos、tan，熟记特殊角，能把实际问题（仰角俯角、坡度、方位角）转化为直角三角形。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正弦</b><span class="d">：∠A 的对边与斜边的比，\(\sin A=\dfrac{\text{对边}}{\text{斜边}}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>余弦</b><span class="d">：∠A 的邻边与斜边的比，\(\cos A=\dfrac{\text{邻边}}{\text{斜边}}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正切</b><span class="d">：∠A 的对边与邻边的比，\(\tan A=\dfrac{\text{对边}}{\text{邻边}}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>锐角三角函数的取值范围</b><span class="d">：0 &lt; sin A &lt; 1，0 &lt; cos A &lt; 1，tan A &gt; 0；A 为锐角时 sin A、tan A 随 A 增大而增大，cos A 随 A 增大而减小。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>特殊角的三角函数值</b><span class="d">：30°、45°、60° 的 sin、cos、tan 值必须熟记。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>互余关系</b><span class="d">：\(\sin A=\cos(90^\circ-A)\)，\(\tan A\cdot\tan(90^\circ-A)=1\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>解直角三角形</b><span class="d">：已知两边，或一边一锐角，求其余元素；用勾股定理、两锐角互余、三角函数关系。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>仰角与俯角</b><span class="d">：视线在水平线上方叫仰角，在下方叫俯角；均以水平线为基准。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>坡度与坡角</b><span class="d">：坡面的铅直高度 h 与水平宽度 l 的比叫坡度 \(i=\dfrac{h}{l}=\tan\alpha\)，坡角 α 是坡面与水平面的夹角。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>方位角</b><span class="d">：以正北、正南为基准，如“北偏东 30°”；解这类问题常作垂线构造直角三角形。</span></div></li>
+</ul>
+<h3>特殊角三角函数值</h3>
+<div class="tbl-wrap"><table>
+<thead><tr><th>角度</th><th>30°</th><th>45°</th><th>60°</th></tr></thead>
+<tbody>
+<tr><td>sin</td><td>\(\dfrac12\)</td><td>\(\dfrac{\sqrt2}{2}\)</td><td>\(\dfrac{\sqrt3}{2}\)</td></tr>
+<tr><td>cos</td><td>\(\dfrac{\sqrt3}{2}\)</td><td>\(\dfrac{\sqrt2}{2}\)</td><td>\(\dfrac12\)</td></tr>
+<tr><td>tan</td><td>\(\dfrac{\sqrt3}{3}\)</td><td>1</td><td>\(\sqrt3\)</td></tr>
+</tbody>
+</table></div>
+<div class="formula">$$\sin A=\frac{a}{c},\ \cos A=\frac{b}{c},\ \tan A=\frac{a}{b}\qquad \sin^2A+\cos^2A=1,\quad \tan A=\frac{\sin A}{\cos A}$$</div>
+<figure class="geo mid" data-cap="图 24-1 直角三角形中的边角关系"><script type="text/geo">
+point B 0 0
+point C 4.6 0
+point A 0 2.3
+segment B C
+segment A C
+segment A B
+right-angle at B of C A size=0.3
+angle at C of B A label="A" size=0.6
+label A "A" pos=aboveleft
+label B "B" pos=belowleft
+label C "C" pos=belowright
+text 2.3 -0.5 "邻边 b"
+text -0.6 1.2 "对边 a"
+text 2.4 1.8 "斜边 c"
+</script></figure>
+<figure class="geo mid" data-cap="图 24-2 坡度 i = h : l = tan α；俯角以水平线为基准"><script type="text/geo">
+point A 0 0
+point B 5 0
+point C 5 2.2
+poly A B C close=1
+right-angle at B of A C size=0.3
+angle at A of B C label="α" size=0.7
+text 2.5 -0.5 "l"
+text 5.5 1.1 "h"
+text 3.0 1.4 "i = h : l = tan α"
+</script></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>sin、cos、tan 的定义必须在直角三角形中使用，“对边”“邻边”是相对于某个锐角而言的。</li>
+<li>坡度是比值（或比的形式），坡角是角度，二者不要混淆。</li>
+<li>解直角三角形时若没有直角三角形，要先作垂线构造。</li>
+<li>结果要按题目要求的精确度取近似值。</li>
+</ul></div>
+<details class="example"><summary>计算：\(\sin^2 30^\circ+\cos^2 30^\circ-\tan 45^\circ\)</summary>
+<div class="sol">\(\dfrac14+\dfrac34-1=0\)。</div>
+</details>
+<details class="example"><summary>某斜坡的坡度为 1:2，水平宽度为 6 m，求坡面的铅直高度和坡角</summary>
+<div class="sol">\(h=6\times\dfrac12=3\) m；\(\tan\alpha=\dfrac12\)，坡角 α ≈ 26.6°。</div>
+</details>
+<details class="example"><summary>从楼顶 A 看地面点 C 的俯角为 30°，楼高 AB = 20 m，求 BC</summary>
+<div class="sol">俯角 30° ⇒ ∠ACB = 30°，在 Rt△ABC 中 \(\tan30^\circ=\dfrac{AB}{BC}\)，\(BC=20\div\dfrac{\sqrt3}{3}=20\sqrt3\) m。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-25">
+<h2><span class="num">25</span>投影与视图</h2>
+<p class="framework">投影分平行投影与中心投影；三视图是“从前面看、从左面看、从上面看”，遵循“长对正、高平齐、宽相等”。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>投影</b><span class="d">：物体在光线下形成的影子；光线叫投影线，影子所在平面叫投影面。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平行投影</b><span class="d">：太阳光线可看作平行光线，形成的投影是平行投影；同一时刻物体与影长成比例。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中心投影</b><span class="d">：从一点（如灯泡）发出的光线形成的投影；投影线交于一点。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正投影</b><span class="d">：投影线垂直于投影面时的投影；物体的正投影形状与物体相对于投影面的位置有关。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三视图</b><span class="d">：主视图（从正面看）、左视图（从左面看）、俯视图（从上面看）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>三视图的画法规则</b><span class="d">：长对正（主视图与俯视图长相等）、高平齐（主视图与左视图高相等）、宽相等（俯视图与左视图宽相等）；看得见的轮廓线画实线，看不见的画虚线。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>由三视图还原几何体</b><span class="d">：先看主视图和左视图确定高度与形状，再看俯视图确定底面；常见组合体：圆柱、圆锥、球、长方体、三棱柱。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见几何体的三视图</b><span class="d">：圆柱的主视图、左视图是矩形，俯视图是圆；圆锥的主视图、左视图是三角形，俯视图是圆（带圆心）；球的三视图都是圆。</span></div></li>
+</ul>
+<figure class="fig"><svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" role="img">
+<g fill="none" stroke="#1f2430" stroke-width="2">
+  <rect x="40" y="90" width="90" height="50" fill="#fde68a"/>
+  <rect x="62" y="45" width="46" height="45" fill="#bfdbfe"/>
+  <rect x="170" y="90" width="55" height="50" fill="#fde68a"/>
+  <rect x="182" y="45" width="31" height="45" fill="#bfdbfe"/>
+  <rect x="250" y="90" width="90" height="55" fill="#fde68a"/>
+  <circle cx="295" cy="117" r="23" fill="#bfdbfe"/>
+</g>
+<g font-size="13" fill="#4a5262" text-anchor="middle" font-family="inherit">
+  <text x="85" y="165">主视图</text><text x="197" y="165">左视图</text><text x="295" y="165">俯视图</text>
+  <text x="85" y="185">（下方长方体 + 上方圆柱）</text><text x="197" y="185">（宽相等）</text><text x="295" y="185">（圆在矩形中）</text>
+</g>
+</svg><figcaption>图 25-1 组合体（上面圆柱、下面长方体）的三视图</figcaption></figure>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>俯视图不是从下面看，是从上面看；左视图不是从右面看。</li>
+<li>看不见的轮廓线要画虚线，不能省略。</li>
+<li>“宽相等”是俯视图与左视图之间的关系，容易和“长对正”混淆。</li>
+<li>同一时刻平行投影下，物高与影长之比相等，可用于测高。</li>
+</ul></div>
+<details class="example"><summary>一个几何体的三视图都是圆，这个几何体是什么？</summary>
+<div class="sol">球。</div>
+</details>
+<details class="example"><summary>某时刻一根 1.5 m 的标杆影长为 2 m，同一时刻一棵树的影长为 8 m，求树高</summary>
+<div class="sol">同一时刻物高与影长成比例：\(\dfrac{h}{8}=\dfrac{1.5}{2}\)，\(h=6\) m。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-26">
+<h2><span class="num">26</span>统计</h2>
+<p class="framework">数据的收集 → 整理（频数分布）→ 分析（平均数、中位数、众数、方差）→ 推断（用样本估计总体）。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>全面调查与抽样调查</b><span class="d">：普查适用于数量少、重要性大或要求精确的调查；抽样调查适用于数量大、破坏性或无法普查的调查。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>总体、个体、样本、样本容量</b><span class="d">：考察对象的全体是总体，每个对象是个体，被抽取的那部分是样本，样本中个体数目是样本容量（不带单位）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>频数与频率</b><span class="d">：落在各组内的数据个数是频数；频率 = 频数 ÷ 总数；各组频率之和为 1。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>频数分布表与直方图</b><span class="d">：步骤：计算最大值与最小值的差 → 决定组距与组数 → 列频数分布表 → 画频数分布直方图。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>统计图的选择</b><span class="d">：条形图反映具体数目；折线图反映变化趋势；扇形图反映各部分占总体的百分比；频数分布直方图反映分布情况。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>平均数</b><span class="d">：\(\bar x=\dfrac{x_1+x_2+\cdots+x_n}{n}\)；加权平均数 \(\bar x=\dfrac{x_1w_1+x_2w_2+\cdots+x_kw_k}{w_1+w_2+\cdots+w_k}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>中位数</b><span class="d">：数据按大小顺序排列后，处于最中间位置的数（偶数个时取中间两数的平均数）；中位数只有一个。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>众数</b><span class="d">：出现次数最多的数据；可能不止一个，也可能没有。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>方差</b><span class="d">：\(s^2=\dfrac{(x_1-\bar x)^2+(x_2-\bar x)^2+\cdots+(x_n-\bar x)^2}{n}\)；方差越大，数据波动越大，越不稳定。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>标准差</b><span class="d">：方差的算术平方根，单位与数据相同。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>用样本估计总体</b><span class="d">：用样本平均数估计总体平均数，用样本方差估计总体方差；样本容量越大，估计越准确。</span></div></li>
+</ul>
+<div class="formula">$$\bar x=\frac{1}{n}\sum_{i=1}^{n}x_i,\qquad s^2=\frac{1}{n}\sum_{i=1}^{n}(x_i-\bar x)^2,\qquad \text{频率}=\frac{\text{频数}}{\text{总数}}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>求中位数必须先把数据从小到大排列。</li>
+<li>样本容量是数目，不带单位；样本不是“数量”。</li>
+<li>方差反映的是波动大小，不是数据大小。</li>
+<li>扇形图中每部分扇形圆心角 = 360° × 该部分所占百分比。</li>
+<li>一组数据都加上同一个数，方差不变；都乘以同一个数，方差乘以该数的平方。</li>
+</ul></div>
+<details class="example"><summary>数据 3, 5, 2, 7, 5 的平均数、中位数、众数、方差分别是多少？</summary>
+<div class="sol">排序：2, 3, 5, 5, 7。平均数 = 22 ÷ 5 = 4.4；中位数 = 5；众数 = 5；方差 = [(−2.4)² + (−1.4)² + 0.6² + 0.6² + 2.6²] ÷ 5 = 3.04。</div>
+</details>
+<details class="example"><summary>甲、乙两名同学 5 次数学成绩的方差分别是 2 和 12，谁的成绩更稳定？</summary>
+<div class="sol">甲方差小，成绩更稳定。</div>
+</details>
+</section>
+
+<section class="chapter" id="math-27">
+<h2><span class="num">27</span>概率</h2>
+<p class="framework">随机事件 → 概率的定义 → 用列表或树状图求概率 → 用频率估计概率。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>确定事件与随机事件</b><span class="d">：必然事件（一定发生）和不可能事件（一定不发生）都是确定事件；可能发生也可能不发生的事件是随机事件。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>概率的定义</b><span class="d">：表示事件发生可能性大小的数；P（必然事件）= 1，P（不可能事件）= 0，随机事件 0 &lt; P &lt; 1。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>等可能事件的概率</b><span class="d">：若一次试验有 n 种等可能的结果，其中事件 A 包含 m 种，则 \(P(A)=\dfrac{m}{n}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>列表法</b><span class="d">：两步试验且结果较多时，用表格列出所有等可能结果。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>树状图法</b><span class="d">：适合两步及以上的试验；分“放回”与“不放回”两种情况。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>用频率估计概率</b><span class="d">：大量重复试验中频率稳定于某个常数，这个常数是概率；试验次数越多，估计越准确。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>概率与面积</b><span class="d">：几何概型 \(P=\dfrac{\text{事件区域面积}}{\text{总面积}}\)。</span></div></li>
+</ul>
+<div class="formula">$$P(A)=\frac{m}{n}\quad 0\le P(A)\le1\qquad \text{频率}=\frac{\text{频数}}{\text{试验次数}}$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>概率是事件发生可能性的度量，与试验结果无关，不是“频率”。</li>
+<li>“放回”与“不放回”抽取的树状图不同，结果总数也不同。</li>
+<li>列表法只适用于两步试验；三步及以上用树状图。</li>
+<li>摸球、掷骰子问题要先确认每种结果是否等可能。</li>
+</ul></div>
+<details class="example"><summary>掷一枚均匀的骰子，求点数大于 4 的概率</summary>
+<div class="sol">共有 6 种等可能结果，点数大于 4 的有 5、6 两种，P = 2/6 = 1/3。</div>
+</details>
+<details class="example"><summary>一个袋中有 2 个红球、1 个白球，随机摸出一个再放回，再摸一个，求两次都是红球的概率</summary>
+<div class="sol">画树状图，共有 3 × 3 = 9 种结果，两次都红的有 2 × 2 = 4 种，P = 4/9。</div>
+</details>
+</section>
+
+
+
+</main>
+<button class="backtop" aria-label="回到顶部">↑</button>
+<footer class="page">初中数理化总复习 · 数学</footer>
+<script src="assets/katex/katex.min.js"></script>
+<script src="assets/katex/mhchem.min.js"></script>
+<script src="assets/katex/auto-render.min.js"></script>
+<script src="assets/markdown-geo.js"></script>
+<script src="assets/geo.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
