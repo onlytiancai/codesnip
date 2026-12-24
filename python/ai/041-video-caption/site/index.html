@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:,">
+<title>Did OpenAI solve computer use? · 双语精听</title>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+  :root{
+    --bg:#0b1020; --panel:#131b30; --panel-2:#1a2440; --line:rgba(255,255,255,.09);
+    --text:#eef2ff; --muted:#98a4c2; --accent:#6c8cff; --accent-2:#38d6b3;
+    --warm:#ffb86b; --shadow:0 18px 50px rgba(0,0,0,.38);
+    --safe-b:env(safe-area-inset-bottom,0px);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    overscroll-behavior-y:none}
+  body{min-height:100dvh;background:radial-gradient(1000px 600px at 50% -10%,#1d2a52 0%,var(--bg) 60%)}
+  .wrap{max-width:960px;margin:0 auto;padding:14px 14px calc(20px + var(--safe-b))}
+  header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+  .logo{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    display:grid;place-items:center;font-weight:800;font-size:16px;color:#0b1020;flex:none}
+  .titles{min-width:0}
+  h1{font-size:16px;line-height:1.25;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sub{font-size:11px;color:var(--muted);margin-top:2px}
+  .pill{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);
+    border-radius:999px;padding:7px 11px;font-size:12px;cursor:pointer;white-space:nowrap}
+  .pill.active{background:rgba(108,140,255,.2);border-color:rgba(108,140,255,.55);color:#cfd9ff}
+  .pill:active{transform:scale(.96)}
+
+  .stage{position:relative;border-radius:18px;overflow:hidden;background:#000;box-shadow:var(--shadow);
+    border:1px solid var(--line);touch-action:pan-y}
+  video{display:block;width:100%;aspect-ratio:16/9;background:#000;object-fit:contain}
+  .stage-tap{position:absolute;inset:0;cursor:pointer;touch-action:none}
+  .center-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:68px;height:68px;border-radius:50%;background:rgba(12,18,36,.72);backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,.22);display:grid;place-items:center;pointer-events:none;
+    transition:opacity .2s,transform .2s;color:#fff}
+  .center-play svg{width:30px;height:30px;margin-left:3px}
+  .stage.playing .center-play{opacity:0;transform:translate(-50%,-50%) scale(.85)}
+  .toast{position:absolute;left:50%;top:14px;transform:translateX(-50%) translateY(-8px);
+    background:rgba(12,18,36,.86);border:1px solid rgba(255,255,255,.14);border-radius:999px;
+    padding:7px 14px;font-size:12px;color:#fff;opacity:0;pointer-events:none;transition:.2s;white-space:nowrap}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .stage-badge{position:absolute;left:12px;bottom:12px;background:rgba(12,18,36,.72);
+    border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:4px 9px;font-size:11px;color:#dbe4ff;pointer-events:none}
+
+  .card{margin-top:12px;background:linear-gradient(180deg,var(--panel),var(--panel-2));
+    border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px;box-shadow:var(--shadow);
+    touch-action:pan-y}
+  .card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+  .counter{font-size:12px;font-weight:700;letter-spacing:.3px;color:var(--accent-2)}
+  .status{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:6px}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--muted)}
+  .dot.playing{background:var(--accent-2);box-shadow:0 0 0 4px rgba(56,214,179,.16)}
+  .dot.stopped{background:var(--warm);box-shadow:0 0 0 4px rgba(255,184,107,.16)}
+  .progress{height:4px;border-radius:99px;background:rgba(255,255,255,.09);overflow:hidden;margin-bottom:14px}
+  .progress > i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:99px}
+  .subtitle-zh{font-size:clamp(20px,4.6vw,30px);line-height:1.5;font-weight:650;letter-spacing:.2px;
+    text-wrap:pretty;min-height:1.5em}
+  .subtitle-en{font-size:clamp(15px,3.2vw,19px);line-height:1.5;color:#c3cee8;margin-top:8px;text-wrap:pretty;min-height:1.5em}
+  .mode-en .subtitle-zh{display:none}
+  .mode-zh .subtitle-en{display:none}
+  .hint{font-size:11px;color:var(--muted);margin-top:12px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .hint kbd{background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:10px;font-family:inherit}
+
+  .controls{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:12px}
+  .btn{min-height:58px;border-radius:15px;border:1px solid var(--line);background:var(--panel);
+    color:var(--text);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+    cursor:pointer;font-size:12px;font-weight:600;transition:transform .12s,background .15s,border-color .15s}
+  .btn svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .btn:active{transform:scale(.94);background:var(--panel-2)}
+  .btn.primary{background:linear-gradient(135deg,var(--accent),#5474f0);border-color:transparent;color:#fff;
+    box-shadow:0 8px 22px rgba(108,140,255,.28)}
+  .btn.repeat{color:var(--warm)}
+  .btn:disabled{opacity:.4;cursor:default}
+
+  .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+  .toggle{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);
+    border-radius:999px;padding:8px 13px;font-size:12px;cursor:pointer;color:var(--text)}
+  .switch{width:32px;height:18px;border-radius:99px;background:#39435f;position:relative;transition:.2s;flex:none}
+  .switch::after{content:"";position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff;transition:.2s}
+  .toggle.on .switch{background:var(--accent-2)}
+  .toggle.on .switch::after{transform:translateX(14px)}
+  .seek{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:11px;color:var(--muted)}
+  .seek input[type=range]{width:110px;accent-color:var(--accent)}
+
+  .gestures{margin-top:12px;background:rgba(255,255,255,.03);border:1px dashed var(--line);
+    border-radius:14px;padding:10px 13px;font-size:11px;color:var(--muted);line-height:1.7}
+  .gestures b{color:#cdd8f5;font-weight:600}
+
+  .drawer-mask{position:fixed;inset:0;background:rgba(4,8,18,.68);backdrop-filter:blur(4px);z-index:30;
+    opacity:0;pointer-events:none;transition:.2s}
+  .drawer-mask.open{opacity:1;pointer-events:auto}
+  .drawer{position:fixed;left:0;right:0;bottom:0;max-height:78dvh;background:var(--panel);
+    border-radius:20px 20px 0 0;border-top:1px solid var(--line);z-index:31;
+    transform:translateY(100%);transition:transform .25s ease;display:flex;flex-direction:column;
+    padding-bottom:var(--safe-b)}
+  .drawer.open{transform:translateY(0)}
+  .drawer-head{padding:14px 16px 10px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+  .drawer-head strong{font-size:14px}
+  .drawer-list{overflow-y:auto;padding:8px 10px 20px;-webkit-overflow-scrolling:touch}
+  .row{padding:10px 12px;border-radius:12px;cursor:pointer;margin-bottom:4px;border:1px solid transparent}
+  .row.active{background:rgba(108,140,255,.16);border-color:rgba(108,140,255,.4)}
+  .row-time{font-size:10px;color:var(--accent-2);font-variant-numeric:tabular-nums;margin-bottom:3px}
+  .row-zh{font-size:14px;font-weight:600;line-height:1.45}
+  .row-en{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.45}
+  @media (max-width:480px){
+    h1{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:15px}
+    .sub{white-space:nowrap}
+  }
+  @media (min-width:720px){
+    .wrap{padding:22px 24px}
+    h1{font-size:20px}
+    .btn{min-height:64px;font-size:13px}
+    .drawer{left:50%;transform:translate(-50%,100%);width:min(720px,100%);border-radius:20px 20px 0 0}
+    .drawer.open{transform:translate(-50%,0)}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo">B</div>
+      <div class="titles">
+        <h1 id="title">Did OpenAI solve computer use?</h1>
+        <div class="sub" id="meta">双语逐句精听 · 加载中…</div>
+      </div>
+    </div>
+    <button class="pill" id="btnMode" title="切换字幕显示">双语</button>
+    <button class="pill" id="btnSpeed" title="切换语速">1.0×</button>
+    <button class="pill" id="btnList" title="查看全部句子">句表</button>
+  </header>
+
+  <div class="stage" id="stage">
+    <video id="video" playsinline preload="metadata" src="media/video.lite.mp4"></video>
+    <div class="stage-tap" id="gestureArea"></div>
+    <div class="center-play" id="centerPlay">
+      <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8 5v14l11-7z"/></svg>
+    </div>
+    <div class="toast" id="toast"></div>
+    <div class="stage-badge" id="stageBadge">00:00 / 00:00</div>
+  </div>
+
+  <div class="card" id="card">
+    <div class="card-top">
+      <div class="counter" id="counter">第 1 / 1 句</div>
+      <div class="status"><span class="dot" id="dot"></span><span id="statusText">就绪</span></div>
+    </div>
+    <div class="progress"><i id="progressFill"></i></div>
+    <div class="subtitle-zh" id="subZh"></div>
+    <div class="subtitle-en" id="subEn"></div>
+    <div class="hint">
+      <span>点击画面播放 / 暂停</span>
+      <span><kbd>←</kbd> 上一句 <kbd>→</kbd> 下一句 <kbd>↑</kbd>/<kbd>R</kbd> 重复 <kbd>空格</kbd> 播放</span>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="btn" id="btnPrev" aria-label="上一句">
+      <svg viewBox="0 0 24 24"><path d="M19 20L9 12l10-8v16z"/><path d="M5 19V5"/></svg>
+      <span>上一句</span>
+    </button>
+    <button class="btn repeat" id="btnRepeat" aria-label="重复本句">
+      <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      <span>重复本句</span>
+    </button>
+    <button class="btn primary" id="btnPlay" aria-label="播放或暂停">
+      <svg viewBox="0 0 24 24" id="iconPlay" fill="currentColor" stroke="none"><path d="M8 5v14l11-7z"/></svg>
+      <span id="labelPlay">播放本句</span>
+    </button>
+    <button class="btn" id="btnNext" aria-label="下一句">
+      <svg viewBox="0 0 24 24"><path d="M5 4l10 8-10 8V4z"/><path d="M19 5v14"/></svg>
+      <span>下一句</span>
+    </button>
+  </div>
+
+  <div class="bar">
+    <button class="toggle on" id="btnAuto"><span class="switch"></span><span>每句自动停止</span></button>
+    <div class="seek">
+      <span>跳到</span>
+      <input type="range" id="seek" min="0" max="100" value="0" step="0.1">
+      <span id="seekTime">00:00</span>
+    </div>
+  </div>
+
+  <div class="gestures">
+    <b>手势：</b>左滑 → 上一句 · 右滑 → 下一句 · 上滑 / 双击画面 → 重复本句 · 单击画面 → 播放 / 暂停
+    <span id="jumpChip"></span>
+  </div>
+</div>
+
+<div class="drawer-mask" id="mask"></div>
+<div class="drawer" id="drawer">
+  <div class="drawer-head"><strong>全部句子</strong><button class="pill" id="btnCloseList">关闭</button></div>
+  <div class="drawer-list" id="list"></div>
+</div>
+
+<script src="subtitles.js"></script>
+<script>
+(function(){
+  const DATA = window.SUBTITLES || {cues:[]};
+  const cues = DATA.cues || [];
+  const $ = id => document.getElementById(id);
+  const video = $('video'), stage = $('stage'), card = $('card');
+  const store = {
+    get(k, d){ try{ const v=localStorage.getItem(k); return v===null?d:v; }catch(_){ return d; } },
+    set(k, v){ try{ store.set(k, v); }catch(_){} }
+  };
+  const state = {
+    idx: 0,
+    autoStop: store.get('vp_auto','1') !== '0',
+    speed: parseFloat(store.get('vp_speed','1')) || 1,
+    mode: store.get('vp_mode','both'),
+    autoPaused: false,
+    started: false
+  };
+  const fmt = t => {
+    t = Math.max(0, t || 0);
+    const m = Math.floor(t/60), s = Math.floor(t%60);
+    return String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+  };
+  const clamp = (v,a,b) => Math.max(a,Math.min(b,v));
+
+  $('title').textContent = DATA.title || '双语逐句精听';
+  $('meta').textContent = cues.length ? `${cues.length} 句 · ${fmt(cues[cues.length-1].end)} · 双语字幕` : '未找到字幕';
+
+  function applyMode(){
+    card.classList.remove('mode-en','mode-zh');
+    if(state.mode==='en') card.classList.add('mode-en');
+    if(state.mode==='zh') card.classList.add('mode-zh');
+    $('btnMode').textContent = {both:'双语',en:'仅英文',zh:'仅中文'}[state.mode];
+  }
+  function applySpeed(){ video.playbackRate = state.speed; $('btnSpeed').textContent = state.speed.toFixed(2).replace(/0$/,'').replace(/\.$/,'') + '×'; }
+  function applyAuto(){ $('btnAuto').classList.toggle('on', state.autoStop); }
+
+  let toastTimer;
+  function toast(msg){
+    const el = $('toast'); el.textContent = msg; el.classList.add('show');
+    clearTimeout(toastTimer); toastTimer = setTimeout(()=>el.classList.remove('show'), 900);
+  }
+  function setStatus(kind, text){
+    $('dot').className = 'dot ' + (kind||'');
+    $('statusText').textContent = text;
+    const playing = !video.paused;
+    stage.classList.toggle('playing', playing);
+    $('iconPlay').innerHTML = playing ? '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>' : '<path d="M8 5v14l11-7z"/>';
+    $('labelPlay').textContent = playing ? '暂停' : '播放本句';
+  }
+  function render(i){
+    if(!cues.length) return;
+    state.idx = clamp(i, 0, cues.length-1);
+    const c = cues[state.idx];
+    $('counter').textContent = `第 ${state.idx+1} / ${cues.length} 句 · ${fmt(c.start)}`;
+    $('subZh').textContent = c.zh || '';
+    $('subEn').textContent = c.en || '';
+    $('seek').value = c.start;
+    $('seekTime').textContent = fmt(c.start);
+    highlightRow();
+  }
+  function highlightRow(){
+    const active = document.querySelector('.row.active');
+    if(active) active.classList.remove('active');
+    const row = document.querySelector(`.row[data-i="${state.idx}"]`);
+    if(row){ row.classList.add('active'); }
+  }
+  function playSentence(i){
+    if(!cues.length) return;
+    state.started = true;
+    state.autoPaused = false;
+    render(i);
+    const c = cues[state.idx];
+    video.currentTime = c.start + 0.001;
+    applySpeed();
+    const p = video.play();
+    if(p && p.catch) p.catch(()=>{});
+    setStatus('playing','播放中');
+  }
+  function pauseHere(reason){
+    video.pause();
+    setStatus(reason==='auto' ? 'stopped' : '', reason==='auto' ? '本句结束 · 自动停止' : '已暂停');
+  }
+  function togglePlay(){
+    if(!cues.length) return;
+    if(video.paused){
+      const c = cues[state.idx];
+      // If at/after the end of current sentence, replay it from the start
+      if(state.autoPaused || video.currentTime >= c.end - 0.05){ playSentence(state.idx); }
+      else { state.autoPaused = false; applySpeed(); const p=video.play(); if(p&&p.catch)p.catch(()=>{}); setStatus('playing','播放中'); }
+    } else {
+      state.autoPaused = false; pauseHere('user');
+    }
+  }
+  function prev(){ if(state.idx>0) playSentence(state.idx-1); else { playSentence(0); toast('已是第一句'); } }
+  function next(){ if(state.idx<cues.length-1) playSentence(state.idx+1); else { pauseHere('auto'); toast('已是最后一句'); } }
+  function repeat(){ playSentence(state.idx); toast('重复本句'); }
+
+  function indexAt(t){
+    let lo=0, hi=cues.length-1;
+    while(lo<hi){ const mid=(lo+hi+1)>>1; if(cues[mid].start<=t) lo=mid; else hi=mid-1; }
+    return lo;
+  }
+  function tick(){
+    if(!cues.length) return;
+    const t = video.currentTime, c = cues[state.idx];
+    if(!state.autoStop && !video.paused){
+      const j = indexAt(t);
+      if(j!==state.idx) render(j);
+    }
+    if(state.autoStop && !video.paused && t >= c.end - 0.025){
+      video.currentTime = Math.min(c.end, video.duration || c.end);
+      state.autoPaused = true;
+      pauseHere('auto');
+    }
+    const pct = clamp((t - c.start) / Math.max(0.01, c.end - c.start), 0, 1);
+    $('progressFill').style.width = (pct*100).toFixed(1) + '%';
+    $('stageBadge').textContent = `${fmt(t)} / ${fmt(video.duration)}`;
+    $('seek').value = t;
+    $('seekTime').textContent = fmt(t);
+    if(!video.paused) setStatus('playing','播放中');
+    requestAnimationFrame(tick);
+  }
+
+  $('btnPrev').onclick = prev;
+  $('btnNext').onclick = next;
+  $('btnRepeat').onclick = repeat;
+  $('btnPlay').onclick = togglePlay;
+  $('btnAuto').onclick = ()=>{ state.autoStop=!state.autoStop; store.set('vp_auto', state.autoStop?'1':'0'); applyAuto(); toast(state.autoStop?'已开启：每句自动停止':'已关闭：连续播放'); if(!state.autoStop) state.autoPaused=false; };
+  $('btnMode').onclick = ()=>{ const order=['both','en','zh']; state.mode = order[(order.indexOf(state.mode)+1)%3]; store.set('vp_mode',state.mode); applyMode(); };
+  $('btnSpeed').onclick = ()=>{ const opts=[0.75,1,1.25,1.5]; state.speed = opts[(opts.indexOf(state.speed)+1)%opts.length]; store.set('vp_speed',String(state.speed)); applySpeed(); toast('语速 '+state.speed+'×'); };
+  $('seek').oninput = e => { const t=parseFloat(e.target.value); video.currentTime=t; render(indexAt(t)); };
+
+  // Drawer
+  function buildList(){
+    const box = $('list'); box.innerHTML='';
+    cues.forEach((c,i)=>{
+      const d=document.createElement('div'); d.className='row'; d.dataset.i=i;
+      d.innerHTML=`<div class="row-time">${fmt(c.start)} – ${fmt(c.end)}</div><div class="row-zh"></div><div class="row-en"></div>`;
+      d.querySelector('.row-zh').textContent=c.zh||'';
+      d.querySelector('.row-en').textContent=c.en||'';
+      d.onclick=()=>{ closeList(); playSentence(i); };
+      box.appendChild(d);
+    });
+  }
+  function openList(){ $('mask').classList.add('open'); $('drawer').classList.add('open'); highlightRow();
+    const row=document.querySelector('.row.active'); if(row) row.scrollIntoView({block:'center',behavior:'smooth'}); }
+  function closeList(){ $('mask').classList.remove('open'); $('drawer').classList.remove('open'); }
+  $('btnList').onclick=openList; $('btnCloseList').onclick=closeList; $('mask').onclick=closeList;
+
+  // Gestures on video stage & subtitle card
+  function bindGestures(el){
+    let sx=0, sy=0, st=0, moved=false, lastTap=0;
+    el.addEventListener('touchstart', e=>{
+      if(e.touches.length!==1) return;
+      sx=e.touches[0].clientX; sy=e.touches[0].clientY; st=Date.now(); moved=false;
+    },{passive:true});
+    el.addEventListener('touchmove', e=>{
+      if(e.touches.length!==1) return;
+      if(Math.abs(e.touches[0].clientX-sx)>12 || Math.abs(e.touches[0].clientY-sy)>12) moved=true;
+    },{passive:true});
+    el.addEventListener('touchend', e=>{
+      if(!e.changedTouches.length) return;
+      const dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy;
+      const dt=Date.now()-st;
+      if(Math.abs(dx)>48 && Math.abs(dx)>Math.abs(dy)*1.2){ dx<0 ? prev() : next(); return; }
+      if(dy<-55 && Math.abs(dy)>Math.abs(dx)*1.1){ repeat(); return; }
+      if(!moved && dt<350){
+        const now=Date.now();
+        if(now-lastTap<280){ repeat(); lastTap=0; }
+        else { lastTap=now; setTimeout(()=>{ if(lastTap===now){ togglePlay(); lastTap=0; } }, 290); }
+      }
+    },{passive:true});
+  }
+  bindGestures($('gestureArea'));
+  bindGestures(card);
+  $('gestureArea').addEventListener('click', ()=>{ if(!('ontouchstart' in window)) togglePlay(); });
+  card.addEventListener('click', e=>{ if(e.target.tagName==='INPUT' || e.target.tagName==='BUTTON') return; });
+
+  document.addEventListener('keydown', e=>{
+    if(e.target.tagName==='INPUT') return;
+    if(e.key==='ArrowLeft'){ e.preventDefault(); prev(); }
+    else if(e.key==='ArrowRight'){ e.preventDefault(); next(); }
+    else if(e.key==='ArrowUp' || e.key==='r' || e.key==='R'){ e.preventDefault(); repeat(); }
+    else if(e.key===' ' || e.key==='Enter'){ e.preventDefault(); togglePlay(); }
+    else if(e.key==='Escape'){ closeList(); }
+  });
+
+  video.addEventListener('loadedmetadata', ()=>{
+    $('seek').max = video.duration || 100;
+    if(DATA.startAt && DATA.startAt>0){
+      $('jumpChip').innerHTML = ` · <button class="pill" id="btnJump" style="padding:3px 9px;font-size:11px">从 ${fmt(DATA.startAt)} 开始</button>`;
+      $('btnJump').onclick = ()=>{ const j=indexAt(DATA.startAt); playSentence(j); };
+    }
+    render(0); setStatus('','就绪');
+  });
+  video.addEventListener('pause', ()=>{ if(!state.autoPaused) setStatus('','已暂停'); });
+  video.addEventListener('error', ()=> setStatus('stopped','视频加载失败，请检查 media/video.mobile.mp4'));
+
+  applyMode(); applySpeed(); applyAuto();
+  buildList();
+  if(cues.length) render(0);
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
