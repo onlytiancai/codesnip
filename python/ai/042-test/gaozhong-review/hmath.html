@@ -518,7 +518,109 @@ text 6.2 0.3 "2π"
 </details>
 </section>
 
-<!-- CHAPTERS -->
+<section class="chapter" id="hmath-13">
+<h2><span class="num">13</span>概率与随机变量</h2>
+<p class="framework">古典概型 → 事件的关系与运算 → 条件概率与全概率公式 → 离散型随机变量分布列 → 二项分布、超几何分布、正态分布。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>古典概型</b><span class="d">：有限性和等可能性；\(P(A)=\dfrac mn\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>事件的关系与运算</b><span class="d">：包含、相等、并（和）、交（积）、互斥、对立；互斥事件概率加法 \(P(A\cup B)=P(A)+P(B)\)；对立事件 \(P(A)+P(\bar A)=1\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>概率的基本性质</b><span class="d">：0 ≤ P ≤ 1；\(P(A\cup B)=P(A)+P(B)-P(A\cap B)\)；一般加法公式。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>事件的独立性与条件概率</b><span class="d">：\(P(AB)=P(A)P(B)\) 时相互独立；条件概率 \(P(B|A)=\dfrac{P(AB)}{P(A)}\)；独立与互斥不同。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>全概率公式</b><span class="d">：\(P(B)=\sum_iP(A_i)P(B|A_i)\)，A₁, …, A<sub>n</sub> 两两互斥且和为全集；贝叶斯公式用于“逆推”。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>离散型随机变量</b><span class="d">：分布列 \(P(X=x_i)=p_i\)，\(\sum p_i=1\)，\(p_i\ge0\)；期望 \(E(X)=\sum x_ip_i\)，方差 \(D(X)=\sum(x_i-E(X))^2p_i=E(X^2)-[E(X)]^2\)，标准差 \(\sqrt{D(X)}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>期望与方差的性质</b><span class="d">：\(E(aX+b)=aE(X)+b\)；\(D(aX+b)=a^2D(X)\)；\(E(X+Y)=E(X)+E(Y)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>两点分布与二项分布</b><span class="d">：两点分布 \(E(X)=p\)，\(D(X)=p(1-p)\)；二项分布 \(X\sim B(n,p)\)：\(P(X=k)=\binom nkp^k(1-p)^{n-k}\)，\(E(X)=np\)，\(D(X)=np(1-p)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>超几何分布</b><span class="d">：N 件产品中有 M 件次品，取 n 件，\(P(X=k)=\dfrac{\binom Mk\binom{N-M}{n-k}}{\binom Nn}\)；不放回抽样；期望 \(E(X)=\dfrac{nM}{N}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>正态分布</b><span class="d">：\(X\sim N(\mu,\sigma^2)\)；曲线关于 x = μ 对称，σ 越小越“瘦高”；\(P(\mu-\sigma\lt X\lt\mu+\sigma)\approx0.6827\)，\(2\sigma\) 内约 0.9545，\(3\sigma\) 内约 0.9973；\(P(X\lt\mu)=0.5\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二项分布与超几何分布的区别</b><span class="d">：二项分布是放回（独立重复），超几何分布是不放回；N 很大时超几何分布近似二项分布。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$P(B|A)=\frac{P(AB)}{P(A)},\quad E(X)=\sum x_ip_i,\quad D(X)=E(X^2)-[E(X)]^2,\quad X\sim B(n,p):\ E=np,\ D=np(1-p)$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>互斥不一定对立，对立一定互斥；相互独立与互斥不能同时成立（除非概率为 0）。</li>
+<li>条件概率中 P(AB) 与 P(B|A) 不同。</li>
+<li>分布列所有概率之和必须为 1，每个概率非负。</li>
+<li>“至少”“至多”问题常用对立事件。</li>
+<li>正态分布求概率利用对称性，\(\sigma\) 倍数的区间概率要记住。</li>
+</ul></div>
+<details class="example"><summary>某射手每次命中概率 0.8，独立射击 4 次，求恰好命中 3 次的概率及命中次数的期望和方差</summary>
+<div class="sol">\(P=\binom43(0.8)^3(0.2)=4\times0.512\times0.2=0.4096\)；\(X\sim B(4,0.8)\)，\(E=3.2\)，\(D=0.64\)。</div>
+</details>
+<details class="example"><summary>100 件产品中有 5 件次品，任取 10 件，求恰有 2 件次品的概率</summary>
+<div class="sol">超几何分布：\(P=\dfrac{\binom52\binom{95}8}{\binom{100}{10}}\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-14">
+<h2><span class="num">14</span>导数及其应用</h2>
+<p class="framework">导数的概念与几何意义 → 四则运算与复合函数求导 → 单调性、极值、最值 → 恒成立、零点问题 → 优化问题。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>导数的概念</b><span class="d">：\(f'(x)=\lim\limits_{\Delta x\to0}\dfrac{f(x+\Delta x)-f(x)}{\Delta x}\)；几何意义：切线的斜率；切线方程 \(y-f(x_0)=f'(x_0)(x-x_0)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>基本初等函数的导数</b><span class="d">：\((x^n)'=nx^{n-1}\)；\((\sin x)'=\cos x\)，\((\cos x)'=-\sin x\)；\((e^x)'=e^x\)，\((a^x)'=a^x\ln a\)；\((\ln x)'=\dfrac1x\)，\((\log_ax)'=\dfrac1{x\ln a}\)；\((C)'=0\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>导数的四则运算</b><span class="d">：\((f\pm g)'=f'\pm g'\)；\((fg)'=f'g+fg'\)；\(\left(\dfrac fg\right)'=\dfrac{f'g-fg'}{g^2}\)；复合函数 \([f(g(x))]'=f'(g(x))\cdot g'(x)\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>单调性</b><span class="d">：f'(x) &gt; 0 时递增，f'(x) &lt; 0 时递减；求单调区间先求定义域，再解 f'(x) 的符号；含参时分类讨论。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>极值</b><span class="d">：f'(x₀) = 0 且两侧 f' 变号（左正右负为极大值，左负右正为极小值）；f'(x₀) = 0 是可导函数取极值的必要不充分条件。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>最值</b><span class="d">：闭区间上比较端点值和各极值；开区间或只有一个极值点时该极值即为最值。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>恒成立问题</b><span class="d">：\(f(x)\ge0\) 恒成立 ⇔ f<sub>min</sub> ≥ 0；参数分离法 \(a\ge g(x)\) 转化为求 g 的最值；必要时用放缩、构造新函数。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>零点个数</b><span class="d">：用导数分析单调性、极值，结合零点存在定理；常见：证明 x = 0 是唯一零点（单调 + f(0) = 0）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>隐零点</b><span class="d">：f'(x) = 0 无解析解时，设零点 x₀，利用 f'(x₀) = 0 代换化简 f(x₀)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>构造函数证明不等式</b><span class="d">：直接构造（移项）、放缩构造（如证 \(\ln x\lt x\)）、双变量构造（\(f(x_1)-f(x_2)\) 化为单变量）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>优化问题</b><span class="d">：实际应用题，先设变量、建立函数关系，再求最值，注意定义域。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$(x^n)'=nx^{n-1},\quad(\sin x)'=\cos x,\quad(\cos x)'=-\sin x,\quad(e^x)'=e^x,\quad(\ln x)'=\frac1x,\quad[f(g(x))]'=f'(g(x))g'(x)$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>切线问题中“在点 P 处的切线”与“过点 P 的切线”不同，后者 P 不一定是切点。</li>
+<li>f'(x₀) = 0 不一定取极值（如 y = x³ 在 0 处）。</li>
+<li>求单调区间不能忽略定义域，结果写成区间形式。</li>
+<li>参数分离时注意分母符号（g(x) 为负时不等式方向）。</li>
+<li>含参数讨论时按“二次项系数 → 判别式 → 根的大小”顺序分类。</li>
+</ul></div>
+<details class="example"><summary>求曲线 \(y=x^3-3x\) 在点 (1, −2) 处的切线方程</summary>
+<div class="sol">\(y'=3x^2-3\)，切线斜率 \(k=3\cdot1-3=0\)，切线方程 y = −2。</div>
+</details>
+<details class="example"><summary>求 \(f(x)=x^3-3x^2+2\) 在 [−1, 3] 上的最大值和最小值</summary>
+<div class="sol">\(f'(x)=3x^2-6x=3x(x-2)\)，极大值 f(0) = 2，极小值 f(2) = −2；端点 f(−1) = −2，f(3) = 2；最大值 2，最小值 −2。</div>
+</details>
+<details class="example"><summary>若 \(f(x)=x^2-2ax+\ln x\) 在 (0, +∞) 上单调递增，求 a 的范围</summary>
+<div class="sol">\(f'(x)=2x-2a+\dfrac1x\ge0\) 在 (0, +∞) 恒成立，即 \(2a\le2x+\dfrac1x\)，右边最小值为 \(2\sqrt2\)，所以 \(a\le\sqrt2\)。</div>
+</details>
+</section>
+
+<section class="chapter" id="hmath-15">
+<h2><span class="num">15</span>计数原理</h2>
+<p class="framework">分类加法与分步乘法 → 排列与组合 → 二项式定理。排列组合与概率结合出题。</p>
+<h3>知识点</h3>
+<ul class="kp-list">
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分类加法计数原理</b><span class="d">：完成一件事有 n 类办法，各类方法数相加。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>分步乘法计数原理</b><span class="d">：完成一件事需 n 个步骤，各步方法数相乘。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>排列</b><span class="d">：从 n 个不同元素中取 m 个按一定顺序排列；\(A_n^m=\dfrac{n!}{(n-m)!}=n(n-1)\cdots(n-m+1)\)；\(A_n^n=n!\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>组合</b><span class="d">：不管顺序的选取；\(C_n^m=\dfrac{A_n^m}{A_m^m}=\dfrac{n!}{m!(n-m)!}\)；性质：\(C_n^m=C_n^{n-m}\)，\(C_{n+1}^m=C_n^m+C_n^{m-1}\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>常见模型</b><span class="d">：特殊元素（位置）优先；相邻捆绑；不相邻插空；定序除法；分组分配（均匀分组要除以组数的阶乘）；间接法（正难则反）；隔板法（相同元素分配）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二项式定理</b><span class="d">：\((a+b)^n=\sum_{k=0}^n\binom nka^{n-k}b^k\)；通项 \(T_{k+1}=\binom nka^{n-k}b^k\)；二项式系数 \(\binom nk\)。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>二项式系数的性质</b><span class="d">：对称性 \(\binom nk=\binom n{n-k}\)；增减性与最大值（n 为偶数时中间一项最大，奇数时中间两项最大）；各项系数和 \(2^n\)（令 a = b = 1）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>系数和的技巧</b><span class="d">：令 a = 1, b = 1 得所有项系数和；令 a = 1, b = −1 得奇偶项系数差；赋值法。</span></div></li>
+</ul>
+<h3>公式</h3>
+<div class="formula">$$A_n^m=\frac{n!}{(n-m)!},\quad C_n^m=\frac{n!}{m!(n-m)!},\quad(a+b)^n=\sum_{k=0}^n\binom nka^{n-k}b^k,\quad T_{k+1}=\binom nka^{n-k}b^k$$</div>
+<div class="callout warn"><div class="h">易错点</div><ul>
+<li>分清排列与组合：有序用 A，无序用 C。</li>
+<li>“均匀分组”要除以组数的阶乘，分配到不同对象则不除。</li>
+<li>二项式定理中通项是第 k + 1 项，不是第 k 项。</li>
+<li>求特定项系数时注意 a、b 的幂次和符号。</li>
+<li>“至多”“至少”用间接法往往更简单。</li>
+</ul></div>
+<details class="example"><summary>5 名男生 3 名女生站成一排，女生互不相邻，有多少种排法？</summary>
+<div class="sol">插空法：男生先排 \(A_5^5=120\)，6 个空中选 3 个排女生 \(A_6^3=120\)，共 14400 种。</div>
+</details>
+<details class="example"><summary>求 \(\left(2x-\dfrac1x\right)^6\) 展开式中的常数项</summary>
+<div class="sol">通项 \(T_{k+1}=\binom6k(2x)^{6-k}\left(-\dfrac1x\right)^k=\binom6k2^{6-k}(-1)^kx^{6-2k}\)，令 6 − 2k = 0 得 k = 3，常数项 \(=\binom63\cdot8\cdot(-1)=-160\)。</div>
+</details>
+</section>
+
+
 
 </main>
 <button class="backtop" aria-label="回到顶部">↑</button>
