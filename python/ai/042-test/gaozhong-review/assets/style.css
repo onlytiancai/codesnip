@@ -19,9 +19,6 @@
 body[data-subject="math"]     { --accent: #2563eb; --accent-soft: #e8f0fe; }
 body[data-subject="physics"]  { --accent: #059669; --accent-soft: #e6f6f0; }
 body[data-subject="chemistry"]{ --accent: #ea580c; --accent-soft: #fdeee4; }
-body[data-subject="hphysics"]   { --accent: #059669; --accent-soft: #e6f6f0; }
-body[data-subject="hmath"]      { --accent: #2563eb; --accent-soft: #e8f0fe; }
-body[data-subject="hchemistry"] { --accent: #ea580c; --accent-soft: #fdeee4; }
 
 * { box-sizing: border-box; }
 html { scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
@@ -147,6 +144,21 @@ ul.plain li, ol.plain li { margin: 4px 0; }
   background: var(--code-bg); color: var(--ink2); margin-right: 4px; vertical-align: 1px;
 }
 .kp-list > li.kp .tag.key { background: var(--accent-soft); color: var(--accent); }
+.hint {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 18px; height: 18px; margin-left: 6px; border-radius: 50%;
+  background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 700;
+  cursor: pointer; user-select: none; vertical-align: 1px;
+}
+.hint:hover { background: var(--accent); color: #fff; }
+.hint-box {
+  margin: 8px 0 2px; padding: 10px 12px; font-size: 14.5px; line-height: 1.75;
+  background: var(--note-bg); border: 1px solid var(--note-line); border-radius: 10px;
+}
+.hint-box[hidden] { display: none; }
+.hint-box .h { font-weight: 700; color: var(--note); margin-bottom: 4px; }
+.hint-box ul { margin: 4px 0 0; padding-left: 1.3em; }
+.hint-box li { margin: 3px 0; }
 
 /* ---------- 公式 / 定理卡片 ---------- */
 .formula {
@@ -246,9 +258,6 @@ td .katex { font-size: 1.02em; }
 .subject-card.math { --accent: #2563eb; --accent-soft: #e8f0fe; }
 .subject-card.physics { --accent: #059669; --accent-soft: #e6f6f0; }
 .subject-card.chemistry { --accent: #ea580c; --accent-soft: #fdeee4; }
-.subject-card.hphysics   { --accent: #059669; --accent-soft: #e6f6f0; }
-.subject-card.hmath      { --accent: #2563eb; --accent-soft: #e8f0fe; }
-.subject-card.hchemistry { --accent: #ea580c; --accent-soft: #fdeee4; }
 .subject-card .icon { background: var(--accent); }
 .weak { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; box-shadow: var(--shadow); margin: 14px 0; }
 .weak h2 { font-size: 17px; margin: 0 0 8px; }

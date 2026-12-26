@@ -142,6 +142,13 @@
 
   /* ---------- 杂项 ---------- */
   function setupMisc() {
+    // 知识点旁的「?」小图标：点击展开/收起详细解释
+    document.querySelectorAll('.hint').forEach((h) => h.addEventListener('click', () => {
+      // 解释框可以是紧跟图标之后的兄弟节点，也可以在同一列表项内的任意位置
+      let box = h.nextElementSibling;
+      if (!box || !box.classList.contains('hint-box')) box = h.closest('li')?.querySelector('.hint-box');
+      if (box) box.hidden = !box.hidden;
+    }));
     const btn = document.querySelector('.backtop');
     if (btn) {
       const toggle = () => btn.classList.toggle('show', window.scrollY > 400);

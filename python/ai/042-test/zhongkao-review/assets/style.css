@@ -144,6 +144,21 @@ ul.plain li, ol.plain li { margin: 4px 0; }
   background: var(--code-bg); color: var(--ink2); margin-right: 4px; vertical-align: 1px;
 }
 .kp-list > li.kp .tag.key { background: var(--accent-soft); color: var(--accent); }
+.hint {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 18px; height: 18px; margin-left: 6px; border-radius: 50%;
+  background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 700;
+  cursor: pointer; user-select: none; vertical-align: 1px;
+}
+.hint:hover { background: var(--accent); color: #fff; }
+.hint-box {
+  margin: 8px 0 2px; padding: 10px 12px; font-size: 14.5px; line-height: 1.75;
+  background: var(--note-bg); border: 1px solid var(--note-line); border-radius: 10px;
+}
+.hint-box[hidden] { display: none; }
+.hint-box .h { font-weight: 700; color: var(--note); margin-bottom: 4px; }
+.hint-box ul { margin: 4px 0 0; padding-left: 1.3em; }
+.hint-box li { margin: 3px 0; }
 
 /* ---------- 公式 / 定理卡片 ---------- */
 .formula {

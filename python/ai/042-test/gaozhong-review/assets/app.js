@@ -91,8 +91,7 @@
   /* ---------- 首页汇总 ---------- */
   function setupIndex() {
     const meta = read(META), prog = read(KEY);
-    // 学科列表从首页卡片 class 推断（如 .subject-card.gk-physics），不同目录的页面互不干扰
-    const subjects = Array.from(document.querySelectorAll('.subject-card')).map((c) => Array.from(c.classList).find((k) => k !== 'subject-card')).filter(Boolean);
+    const subjects = ['math', 'physics', 'chemistry'];
     let sumDone = 0, sumTotal = 0;
     const weak = [];
     subjects.forEach((s) => {
@@ -143,6 +142,13 @@
 
   /* ---------- 杂项 ---------- */
   function setupMisc() {
+    // 知识点旁的「?」小图标：点击展开/收起详细解释
+    document.querySelectorAll('.hint').forEach((h) => h.addEventListener('click', () => {
+      // 解释框可以是紧跟图标之后的兄弟节点，也可以在同一列表项内的任意位置
+      let box = h.nextElementSibling;
+      if (!box || !box.classList.contains('hint-box')) box = h.closest('li')?.querySelector('.hint-box');
+      if (box) box.hidden = !box.hidden;
+    }));
     const btn = document.querySelector('.backtop');
     if (btn) {
       const toggle = () => btn.classList.toggle('show', window.scrollY > 400);

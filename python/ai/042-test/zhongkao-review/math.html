@@ -58,7 +58,16 @@
 <li class="kp"><input type="checkbox"><div class="kp-body"><b>绝对值</b><span class="d">：数轴上表示 a 的点到原点的距离，记作 |a|；|a| ≥ 0，|a| = |−a|。</span></div></li>
 <li class="kp"><input type="checkbox"><div class="kp-body"><b>倒数</b><span class="d">：乘积为 1 的两个数互为倒数；0 没有倒数；倒数等于本身的数是 ±1。</span></div></li>
 <li class="kp"><input type="checkbox"><div class="kp-body"><b>大小比较</b><span class="d">：正数 &gt; 0 &gt; 负数；两个负数比较，绝对值大的反而小。</span></div></li>
-<li class="kp"><input type="checkbox"><div class="kp-body"><b>加减法则</b><span class="d">：加法先确定符号再算绝对值；减法转化为加法（减去一个数等于加上它的相反数）。</span></div></li>
+<li class="kp"><input type="checkbox"><div class="kp-body"><b>加减法则</b><span class="d">：加法先确定符号再算绝对值；减法转化为加法（减去一个数等于加上它的相反数）。</span><span class="hint" role="button" tabindex="0" title="点击看详细解释">?</span>
+<div class="hint-box" hidden><div class="h">“先定符号，再算绝对值”是什么意思</div>
+做有理数加法时分两步：<b>第一步看符号，决定结果是正还是负；第二步算绝对值，决定数值是几。</b>
+<ul>
+<li><b>同号相加</b>（都正或都负）：符号不变，绝对值相加。例：\((+3)+(+5)=+8\)，\((-3)+(-5)=-8\)。</li>
+<li><b>异号相加</b>（一正一负）：取绝对值较大的那个数的符号，再用大的绝对值减去小的。例：\((+7)+(-3)=+4\)（7 大，取正号，\(7-3=4\)）；\((+2)+(-8)=-6\)（8 大，取负号，\(8-2=6\)）。</li>
+<li><b>互为相反数</b>相加得 0：\((+4)+(-4)=0\)；一个数加 0 仍得它本身。</li>
+<li><b>减法</b>：减去一个数等于加上它的相反数，\((-3)-(-5)=(-3)+(+5)=+2\)，然后仍按上面的加法步骤做。</li>
+</ul>
+</div></div></li>
 <li class="kp"><input type="checkbox"><div class="kp-body"><b>乘除法则</b><span class="d">：同号得正、异号得负，并把绝对值相乘（除）；任何数乘 0 得 0；除以一个数等于乘它的倒数。</span></div></li>
 <li class="kp"><input type="checkbox"><div class="kp-body"><b>乘方</b><span class="d">：aⁿ 表示 n 个 a 相乘；负数的奇次幂为负，偶次幂为正；(-1)ⁿ 的符号随 n 的奇偶变化。</span></div></li>
 <li class="kp"><input type="checkbox"><div class="kp-body"><b>混合运算顺序</b><span class="d">：先乘方，再乘除，后加减；有括号先算括号内。</span></div></li>
@@ -74,7 +83,18 @@
 <li>\(|a| = a\) 只在 \(a\ge 0\) 时成立；绝对值等于它本身的数是非负数。</li>
 <li>互为相反数的两数商为 −1（0 除外）；互为倒数的两数乘积为 1，二者不要混淆。</li>
 <li>\(-2^4 = -16\)，而 \((-2)^4 = 16\)，注意括号与乘方的优先级。</li>
-<li>近似数 \(3.6\times10^4\) 精确到千位，不是十分位。</li>
+<li>近似数 \(3.6\times10^4\) 精确到千位，不是十分位。<span class="hint" role="button" tabindex="0" title="点击看详细解释">?</span>
+<div class="hint-box" hidden><div class="h">3.6×10⁴ 为什么精确到千位，而不是十分位</div>
+\(3.6\times10^4\) 写成原数是 36000，但它和直接写 36000 不同：只有"3.6"这两个数字是有效的，后面的零只是占位。
+<b>判断方法：先还原成原数，看最后一个有效数字落在哪个数位。</b>
+<ul>
+<li>\(3.6\times10^4\)：6 落在千位 → 精确到<b>千位</b>，真实值在 35500～36500 之间。</li>
+<li>\(2.50\times10^5\)：0 落在千位 → 精确到千位（不是百分位）。</li>
+<li>\(5.0\times10^{-3}=0.0050\)：最后一位 0 落在万分位 → 精确到万分位。</li>
+<li>3.6 万：6 在千位 → 精确到千位；3.6 亿：6 在千万位 → 精确到千万位。</li>
+</ul>
+易错原因：看到"3.6"小数点后有一位，就以为精确到十分位——这是把 \(3.6\times10^4\) 误当成了普通的 3.6。
+</div></li>
 </ul></div>
 <details class="example"><summary>计算 \((-2)^3 - (-4)\times 2 + (-1)^{2024} \div \dfrac12\)</summary>
 <div class="q">按先乘方、再乘除、后加减的顺序计算。</div>
@@ -190,7 +210,7 @@
 <li>\(\sqrt{a^2+b^2}\ne a+b\)，\(\sqrt{a+b}\ne\sqrt{a}+\sqrt{b}\)。</li>
 <li>二次根式加减只能合并同类二次根式，如 \(\sqrt{2}+\sqrt{3}\) 已是最简结果。</li>
 <li>结果中的根号内不能含分母、不能含能开尽的因式。</li>
-<li>混合运算中先乘除后加减，注意 \(\sqrt{a}\cdot\sqrt{b}\) 不要求 \(a,b\) 各自非负以外的条件，但 \(\sqrt{ab}\) 形式要求 \(ab\ge0\)。</li>
+<li>\(\sqrt{ab}=\sqrt{a}\cdot\sqrt{b}\) 成立的条件是 \(a\ge0\) 且 \(b\ge0\)；单独的 \(\sqrt{ab}\) 只要求 \(ab\ge0\)（如 a、b 同为负数时 \(\sqrt{ab}\) 有意义但 \(\sqrt{a}\cdot\sqrt{b}\) 无意义），二者条件不同，初中阶段默认被开方数非负。</li>
 </ul></div>
 <details class="example"><summary>化简 \(\sqrt{(x-1)^2}\)（x &lt; 1）</summary>
 <div class="q">利用 \(\sqrt{a^2}=|a|\) 后去绝对值。</div>
@@ -348,9 +368,9 @@
 <li>“不小于”是 ≥，“非负数”是 ≥ 0，“至多”是 ≤。</li>
 <li>整数解问题要看清是否包含端点，列出来再数个数。</li>
 </ul></div>
-<details class="example"><summary>解不等式组 \(\begin{cases}3x-1\gt 2(x+1)\\ \dfrac{x-5}{2}\le 2x-1\end{cases}\) 并求整数解</summary>
+<details class="example"><summary>解不等式组 \(\begin{cases}3x-1\gt 2(x+1)\\ \dfrac{x-5}{2}\le 2x-1\end{cases}\) 并求最小的整数解</summary>
 <div class="q">分别解出再取公共部分。</div>
-<div class="sol">①：\(3x-1\gt2x+2\)，\(x\gt3\)。②：\(x-5\le4x-2\)，\(-3\le3x\)，\(x\ge-1\)。解集为 \(x\gt3\)，无上界；若限定 \(x\le6\)，整数解为 4、5、6。</div>
+<div class="sol">①：\(3x-1\gt2x+2\)，\(x\gt3\)。②：\(x-5\le4x-2\)，\(-3\le3x\)，\(x\ge-1\)。取公共部分，解集为 \(x\gt3\)；其中最小的整数解是 \(x=4\)。</div>
 </details>
 <details class="example"><summary>若不等式组 \(\begin{cases}x\gt 3\\ x\lt m\end{cases}\) 无解，求 m 的取值范围</summary>
 <div class="q">“大大小小无处找”。</div>
@@ -511,7 +531,7 @@ text 5 -5.4 "y=-6/x  k<0"
 </ul>
 <h3>公式与性质</h3>
 <div class="formula">$$x=-\frac{b}{2a},\quad y=\frac{4ac-b^2}{4a}\qquad y=a\left(x+\frac{b}{2a}\right)^2+\frac{4ac-b^2}{4a}$$</div>
-<div class="formula">$$y=ax^2\ \xrightarrow{\ \text{左移 }h\text{ 右移 }m\ }\ y=a(x+h)^2\ \xrightarrow{\ \text{上移 }k\ }\ y=a(x+h)^2+k$$</div>
+<div class="formula">$$y=ax^2\xrightarrow{\ \text{左移 }h\ \text{个单位}\ }y=a(x+h)^2,\qquad y=ax^2\xrightarrow{\ \text{右移 }h\ \text{个单位}\ }y=a(x-h)^2,\qquad y=ax^2\xrightarrow{\ \text{上移 }k\ \text{个单位}\ }y=ax^2+k$$</div>
 <div class="theorem"><span class="t">a、b、c 符号与图象</span>开口方向看 a；对称轴在 y 轴左侧则 a、b 同号，在右侧则 a、b 异号，\(b=0\) 时对称轴是 y 轴；与 y 轴交点看 c；Δ 看 x 轴交点个数。</div>
 <div class="interact" id="parabola">
 <div class="hd">互动：拖动滑块观察 a、b、c 对图象的影响</div>
@@ -630,9 +650,29 @@ text 4.3 3.4 "c"
 <details class="example"><summary>如图，∠1 = ∠2，能否判定 a ∥ b？为什么？</summary>
 <div class="sol">∠1 与 ∠2 是同位角，同位角相等，两直线平行，所以 a ∥ b。</div>
 </details>
-<details class="example"><summary>直线 a ∥ b，一块三角板按如图放置，∠1 = 40°，求 ∠2</summary>
-<div class="q">过拐点作 c ∥ a，把角拆成两部分。</div>
-<div class="sol">设拐点为 P，过 P 作 c ∥ a，则 c ∥ b。∠APC = ∠1 = 40°，∠CPB 与 ∠2 是内错角（或同位角），按图把 ∠2 拆成 40° 与三角板直角/45° 等组合即可；具体数值由图确定，核心方法是“作平行线拆角”。</div>
+<figure class="geo mid" data-cap="图 15-2 M 型：AB ∥ CD，E 在两平行线之间，求 ∠BED"><script type="text/geo">
+point A 0 0
+point B 3 0
+point C 0 2.6
+point D 3 2.6
+point E 1.5 1.3
+line A B
+line C D
+segment B E style=pkc
+segment D E style=pkc
+parallel A B
+parallel C D
+label A "A" pos=belowleft
+label B "B" pos=belowright
+label C "C" pos=aboveleft
+label D "D" pos=aboveright
+label E "E" pos=aboveleft
+text 2.0 0.9 "1"
+text 1.9 1.7 "2"
+</script></figure>
+<details class="example"><summary>如图 15-2，AB ∥ CD，点 E 在两平行线之间，∠ABE = 40°，∠CDE = 70°，求 ∠BED</summary>
+<div class="q">过拐点 E 作 EF ∥ AB，把 ∠BED 拆成两个角。</div>
+<div class="sol">过 E 作 EF ∥ AB，则 EF ∥ CD。由两直线平行，内错角相等：∠BEF = ∠ABE = 40°，∠DEF = ∠CDE = 70°。所以 ∠BED = 40° + 70° = 110°。（M 型拐点问题的通法：过拐点作平行线，把大角拆成两个内错角之和。）</div>
 </details>
 </section>
 
@@ -772,8 +812,8 @@ label H2 "E" pos=aboveleft
 <li>证明过程中“公共边”“公共角”“对顶角”是隐含条件，不要漏写。</li>
 <li>角平分线性质中“距离”指垂直线段的长度，必须先垂直再相等。</li>
 </ul></div>
-<details class="example"><summary>如图，AB = AD，∠BAC = ∠DAC，再加上什么条件能判定 △ABC ≌ △ADC？（写出两种）</summary>
-<div class="sol">已有两边相等和夹角相等，加 AC 为公共边即满足 SAS，可直接判定；若加 ∠B = ∠D，则由 AAS 判定；若加 ∠ACB = ∠ACD，则由 ASA 判定。</div>
+<details class="example"><summary>如图，AB = AD，∠BAC = ∠DAC。请直接写出判定 △ABC ≌ △ADC 的依据；若不允许使用公共边 AC，再加什么条件也能判定？（写出两种）</summary>
+<div class="sol">AB = AD，∠BAC = ∠DAC，AC 为公共边，由 SAS 可直接判定 △ABC ≌ △ADC。不用 AC 时：若加 ∠B = ∠D，由 AAS 判定；若加 ∠ACB = ∠ACD，由 ASA 判定；若加 BC = DC，则由 SSS 判定。</div>
 </details>
 <details class="example"><summary>△ABC 中，∠C = 90°，AD 平分 ∠BAC 交 BC 于 D，DE ⊥ AB 于 E，BC = 8，BD = 5，求 DE</summary>
 <div class="sol">由角平分线性质 DE = DC = BC − BD = 8 − 5 = 3。</div>
@@ -826,7 +866,7 @@ angle at B of A C value=1
 label A "A" pos=belowleft
 label B "B" pos=belowright
 label C "C" pos=aboveleft
-text 2 -0.5 "BC = ½ AB"
+text 2 -0.5 "30° 所对的直角边 AC = ½ AB"
 </script></figure>
 <figure class="geo" data-cap="图 18-3 将军饮马：作 A 关于直线 l 的对称点 A′，A′B 与 l 的交点 M 使 AM + MB 最小"><script type="text/geo">
 point A 1 3
@@ -1077,9 +1117,9 @@ label C2 "C′" pos=aboveleft
 <details class="example"><summary>点 P(−2, 3) 绕原点旋转 180° 后的坐标是什么？</summary>
 <div class="sol">(2, −3)。</div>
 </details>
-<details class="example"><summary>△ABC 为等边三角形，D 为 BC 边上一点，△ADE 为等边三角形（E 与 A 在 BC 同侧），求证 BE = AD</summary>
-<div class="q">手拉手模型。</div>
-<div class="sol">∵ △ABC 与 △ADE 都是等边三角形，∴ AB = AC，AD = AE，∠BAC = ∠DAE = 60°。∴ ∠BAD = ∠CAE。在 △ABD 和 △ACE 中，AB = AC，∠BAD = ∠CAE，AD = AE，∴ △ABD ≌ △ACE（SAS），∴ BD = CE。</div>
+<details class="example"><summary>△ABC 为等边三角形，D 为 BC 边上一点，以 AD 为边作等边三角形 ADE（E 与 A 在 BC 同侧），求证 BD = CE</summary>
+<div class="q">手拉手模型：共顶点的两个等边三角形，旋转 60° 后重合。</div>
+<div class="sol">∵ △ABC 与 △ADE 都是等边三角形，∴ AB = AC，AD = AE，∠BAC = ∠DAE = 60°。∴ ∠BAC − ∠DAC = ∠DAE − ∠DAC，即 ∠BAD = ∠CAE。在 △ABD 和 △ACE 中，AB = AC，∠BAD = ∠CAE，AD = AE，∴ △ABD ≌ △ACE（SAS），∴ BD = CE。（同理可证 △ABE ≌ △ACD，得 BE = CD。）</div>
 </details>
 </section>
 
@@ -1301,13 +1341,13 @@ segment B C
 segment A C
 segment A B
 right-angle at B of C A size=0.3
-angle at C of B A label="A" size=0.6
+angle at A of B C label="A" size=0.6
 label A "A" pos=aboveleft
 label B "B" pos=belowleft
 label C "C" pos=belowright
-text 2.3 -0.5 "邻边 b"
-text -0.6 1.2 "对边 a"
-text 2.4 1.8 "斜边 c"
+text 2.3 -0.5 "对边 a"
+text -0.7 1.2 "邻边 b"
+text 2.6 1.9 "斜边 c"
 </script></figure>
 <figure class="geo mid" data-cap="图 24-2 坡度 i = h : l = tan α；俯角以水平线为基准"><script type="text/geo">
 point A 0 0
