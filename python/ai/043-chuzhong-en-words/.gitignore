@@ -1,0 +1,6 @@
+site/data
+site/audio
+*.genie
+.workbuddy
+data/shots
+data

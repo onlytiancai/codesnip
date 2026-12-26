@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f8fc">
+<title>初中英语单词听写 · 全版本离线版</title>
+<link rel="stylesheet" href="app.css">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+<div id="app">
+  <!-- 顶部导航 -->
+  <header class="topbar">
+    <div class="brand" id="btnHome">
+      <span class="brand-icon">Aa</span>
+      <div>
+        <div class="brand-title">单词听写</div>
+        <div class="brand-sub">初中英语 · 全版本离线词库</div>
+      </div>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-view="setup">听写设置</button>
+      <button class="tab" data-view="library">词库管理</button>
+      <button class="tab" data-view="wrong">错词本 <span class="badge" id="wrongCount">0</span></button>
+      <button class="tab" data-view="print">默写纸</button>
+      <button class="tab" data-view="more">更多</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ 听写设置 ============ -->
+    <section class="view active" id="view-setup">
+      <div class="hero card">
+        <div class="hero-left">
+          <div class="hero-kicker">按教材单元听写 · 离线可用</div>
+          <h1>今天听写哪一课？</h1>
+          <p>覆盖全国主流 9 套初中英语教材，中英文发音已预生成，点击即听。</p>
+          <div class="hero-stats" id="heroStats"></div>
+        </div>
+        <div class="hero-right">
+          <div class="stat-ring" id="masteredRing">
+            <span class="ring-num" id="masteredPct">0%</span>
+            <span class="ring-label">已掌握</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1. 选择教材 -->
+      <div class="card section">
+        <div class="section-head">
+          <div><span class="step">1</span><h2>选择教材与单元</h2></div>
+          <span class="hint" id="bookLabel"></span>
+        </div>
+        <div class="version-pills" id="versionPills"></div>
+        <div class="book-pills" id="bookPills"></div>
+        <div class="unit-toolbar">
+          <div class="unit-actions">
+            <button class="mini-btn" id="btnUnitAll">全选单元</button>
+            <button class="mini-btn" id="btnUnitNone">清空</button>
+            <button class="mini-btn" id="btnUnitMastered">仅未掌握</button>
+          </div>
+          <span class="hint" id="unitSummary"></span>
+        </div>
+        <div class="unit-grid" id="unitGrid"></div>
+      </div>
+
+      <!-- 2. 听写方式 -->
+      <div class="card section">
+        <div class="section-head"><div><span class="step">2</span><h2>听写方式</h2></div></div>
+        <div class="mode-grid">
+          <button class="mode-card active" data-mode="en">
+            <div class="mode-icon">中 → 英</div>
+            <div class="mode-title">听中文，写英文</div>
+            <div class="mode-desc">适合巩固拼写，播放中文释义</div>
+          </button>
+          <button class="mode-card" data-mode="zh">
+            <div class="mode-icon">英 → 中</div>
+            <div class="mode-title">听英文，写中文</div>
+            <div class="mode-desc">适合词汇速记，播放英文读音</div>
+          </button>
+        </div>
+        <label class="paper-toggle" for="optPaperMode">
+          <div>
+            <div class="paper-title">✍️ 纸笔听写（只播放，不输入）</div>
+            <div class="paper-desc">学生直接在纸上写，应用按词表连续朗读，可自由设置单词间停顿</div>
+          </div>
+          <span class="switch"><input type="checkbox" id="optPaperMode"><span class="switch-slider"></span></span>
+        </label>
+        <div class="options-grid">
+          <label class="opt"><input type="checkbox" id="optAutoPlay" checked><span>自动连续播放</span></label>
+          <label class="opt"><input type="checkbox" id="optShuffle"><span>乱序出题</span></label>
+          <label class="opt"><input type="checkbox" id="optSkipMastered"><span>跳过已掌握</span></label>
+          <label class="opt"><input type="checkbox" id="optSkipNames" checked><span>跳过人名地名</span></label>
+          <label class="opt"><input type="checkbox" id="optShowPh" checked><span>核对时显示音标</span></label>
+          <label class="opt"><input type="checkbox" id="optAutoNext" checked><span>判题后自动下一题</span></label>
+        </div>
+        <div class="slider-row">
+          <label>单词间停顿 <b id="wordGapVal">4s</b></label>
+          <input type="range" id="optWordGap" min="0" max="12" step="0.5" value="4">
+          <span class="hint">0 = 手动点「下一词」继续</span>
+        </div>
+        <div class="slider-row">
+          <label>同词重播间隔 <b id="gapVal">1.2s</b></label>
+          <input type="range" id="optGap" min="0.4" max="3" step="0.2" value="1.2">
+        </div>
+        <div class="slider-row">
+          <label>每题播放次数 <b id="repeatVal">2 次</b></label>
+          <input type="range" id="optRepeat" min="1" max="4" step="1" value="2">
+        </div>
+      </div>
+
+      <!-- 3. 自定义选词 -->
+      <div class="card section">
+        <div class="section-head">
+          <div><span class="step">3</span><h2>自定义选词（可选）</h2></div>
+          <span class="hint">勾选单词或粘贴自己的词表</span>
+        </div>
+        <div class="custom-tabs">
+          <button class="ctab active" data-ctab="pick">从本册勾选</button>
+          <button class="ctab" data-ctab="paste">粘贴自定义词表</button>
+          <button class="ctab" data-ctab="list">我的自定义词单 <span id="customCount">0</span></button>
+        </div>
+        <div class="cpane active" id="cpane-pick">
+          <div class="search-row">
+            <input type="search" id="pickSearch" placeholder="搜索英文或中文释义…">
+            <button class="mini-btn" id="btnPickClear">清空勾选</button>
+          </div>
+          <div class="pick-list" id="pickList"></div>
+          <div class="hint" id="pickSummary">未手动勾选时，默认听写上方所选单元的全部单词</div>
+        </div>
+        <div class="cpane" id="cpane-paste">
+          <p class="hint">每行一个词，支持 <code>英文 中文</code>、<code>英文,中文</code>、<code>英文\t中文</code> 格式。自定义词使用设备语音朗读。</p>
+          <textarea id="pasteInput" rows="6" placeholder="apple 苹果&#10;beautiful 美丽的&#10;look after 照顾"></textarea>
+          <div class="row-btns">
+            <button class="btn primary" id="btnAddPaste">加入本次听写</button>
+            <button class="btn ghost" id="btnSavePaste">保存到自定义词单</button>
+          </div>
+          <div class="hint" id="pasteMsg"></div>
+        </div>
+        <div class="cpane" id="cpane-list">
+          <div id="customListView"></div>
+        </div>
+      </div>
+
+      <div class="start-bar">
+        <div>
+          <div class="start-count"><b id="startCount">0</b> 个待听写</div>
+          <div class="hint" id="startDesc">已选 0 个单元</div>
+        </div>
+        <button class="btn primary big" id="btnStart">开始听写</button>
+      </div>
+    </section>
+
+    <!-- ============ 听写进行中 ============ -->
+    <section class="view" id="view-quiz">
+      <div class="quiz-wrap">
+        <div class="quiz-top">
+          <button class="icon-btn" id="btnQuit">← 返回</button>
+          <div class="quiz-progress-info">
+            <div class="progress-track"><div class="progress-fill" id="quizProgressFill"></div></div>
+            <div class="progress-text"><span id="quizIdx">1 / 1</span> <span id="quizScore">✓ 0 · ✗ 0</span></div>
+          </div>
+          <button class="icon-btn" id="btnQuizSettings">⚙</button>
+        </div>
+
+        <div class="card quiz-card">
+          <div class="quiz-meta">
+            <span class="chip" id="quizModeChip">听中文写英文</span>
+            <span class="chip subtle" id="quizUnitChip"></span>
+            <span class="chip subtle" id="quizHintChip"></span>
+          </div>
+          <button class="play-btn" id="btnPlay" aria-label="播放音频">
+            <span class="play-symbol">▶</span>
+          </button>
+          <div class="play-caption">点击播放 / 重播</div>
+          <div class="quiz-prompt" id="quizPrompt"></div>
+          <div class="quiz-subhint" id="quizSubhint"></div>
+
+          <div id="typingArea">
+            <form id="answerForm" autocomplete="off">
+              <input type="text" id="answerInput" class="answer-input" placeholder="输入答案后回车…" autocapitalize="off" autocorrect="off" spellcheck="false">
+              <button type="submit" class="btn primary" id="btnSubmit">提交</button>
+            </form>
+          </div>
+
+          <div id="paperControls" hidden>
+            <div class="paper-countdown" id="paperCountdown"></div>
+            <div class="paper-reveal" id="paperReveal" hidden></div>
+            <div class="row-btns center">
+              <button class="btn primary" id="btnPaperPause">⏸ 暂停</button>
+              <button class="btn ghost" id="btnPaperReplay">↻ 重播本词</button>
+              <button class="btn ghost" id="btnPaperReveal">👁 显示答案</button>
+            </div>
+            <div class="paper-nav">
+              <button class="btn ghost" id="btnPaperPrev">← 上一词</button>
+              <button class="btn ghost" id="btnPaperNext">下一词 →</button>
+              <button class="btn ghost" id="btnPaperFinish">结束并核对</button>
+            </div>
+          </div>
+
+          <div class="feedback" id="feedback" hidden>
+            <div class="fb-head">
+              <span class="fb-badge" id="fbBadge">正确</span>
+              <button class="mini-btn" id="btnFbPlay">▶ 再听一次</button>
+              <button class="mini-btn star-btn" id="btnFbMaster">☆ 标记已会</button>
+            </div>
+            <div class="fb-answer" id="fbAnswer"></div>
+            <div class="fb-detail" id="fbDetail"></div>
+          </div>
+
+          <div class="quiz-actions" id="quizActions">
+            <button class="btn ghost" id="btnPrev">上一个</button>
+            <button class="btn ghost" id="btnSkip">跳过</button>
+            <button class="btn ghost" id="btnNext">下一个 →</button>
+          </div>
+        </div>
+        <div class="shortcut-hint" id="shortcutHint">快捷键：空格 重播 · Enter 提交 · → 下一题</div>
+      </div>
+    </section>
+
+    <!-- ============ 结算 ============ -->
+    <section class="view" id="view-result">
+      <div class="card result-card">
+        <div class="result-emoji" id="resultEmoji">🎉</div>
+        <h1 id="resultTitle">听写完成</h1>
+        <div class="result-nums">
+          <div><b id="resTotal">0</b><span id="resTotalLabel">总题数</span></div>
+          <div><b id="resCorrect">0</b><span id="resCorrectLabel">答对</span></div>
+          <div><b id="resRate">0%</b><span id="resRateLabel">正确率</span></div>
+          <div><b id="resTime">0s</b><span>用时</span></div>
+        </div>
+        <div class="row-btns center">
+          <button class="btn primary" id="btnRetryWrong">重听错词</button>
+          <button class="btn ghost" id="btnRetryAll">再听一遍</button>
+          <button class="btn ghost" id="btnBackSetup">返回设置</button>
+        </div>
+      </div>
+      <div class="card section" id="resultLists"></div>
+    </section>
+
+    <!-- ============ 词库管理 ============ -->
+    <section class="view" id="view-library">
+      <div class="card section">
+        <div class="section-head"><div><h2>词库浏览与编辑</h2></div><span class="hint" id="libInfo"></span></div>
+        <div class="search-row">
+          <select id="libVersion"></select>
+          <select id="libBook"></select>
+          <select id="libUnit"></select>
+          <input type="search" id="libSearch" placeholder="搜索英文 / 中文…">
+        </div>
+        <div class="lib-table" id="libTable"></div>
+      </div>
+    </section>
+
+    <!-- ============ 错词本 ============ -->
+    <section class="view" id="view-wrong">
+      <div class="card section">
+        <div class="section-head">
+          <div><h2>错词本</h2></div>
+          <div class="row-btns">
+            <button class="mini-btn" id="btnWrongQuiz">听写错词</button>
+            <button class="mini-btn" id="btnWrongExport">导出 CSV</button>
+            <button class="mini-btn danger" id="btnWrongClear">清空</button>
+          </div>
+        </div>
+        <div class="search-row"><input type="search" id="wrongSearch" placeholder="筛选错词…"></div>
+        <div class="lib-table" id="wrongTable"></div>
+      </div>
+    </section>
+
+    <!-- ============ 默写纸 ============ -->
+    <section class="view" id="view-print">
+      <div class="card section no-print">
+        <div class="section-head"><div><h2>打印 A4 默写纸</h2></div><span class="hint">使用上方所选教材与单元</span></div>
+        <div class="options-grid">
+          <label class="opt"><input type="radio" name="printMode" value="en2zh" checked><span>看英文写中文</span></label>
+          <label class="opt"><input type="radio" name="printMode" value="zh2en"><span>看中文写英文</span></label>
+          <label class="opt"><input type="checkbox" id="printPh" checked><span>显示音标</span></label>
+          <label class="opt"><input type="checkbox" id="printNum" checked><span>显示序号</span></label>
+          <label class="opt"><input type="checkbox" id="printExcludeMastered"><span>排除已掌握</span></label>
+        </div>
+        <div class="row-btns">
+          <button class="btn primary" id="btnPrint">打印 / 另存为 PDF</button>
+          <button class="btn ghost" id="btnExportCsv">导出当前词表 CSV</button>
+        </div>
+      </div>
+      <div id="printArea" class="print-area"></div>
+    </section>
+
+    <!-- ============ 更多 ============ -->
+    <section class="view" id="view-more">
+      <div class="card section">
+        <h2>学习数据</h2>
+        <div class="stat-cards" id="moreStats"></div>
+        <div class="row-btns">
+          <button class="btn ghost" id="btnExportData">导出学习数据备份</button>
+          <button class="btn ghost" id="btnImportData">导入备份</button>
+          <input type="file" id="fileImport" accept="application/json" hidden>
+          <button class="btn danger" id="btnResetMastered">清空已掌握标记</button>
+        </div>
+      </div>
+      <div class="card section">
+        <h2>关于词库</h2>
+        <p class="about" id="aboutText"></p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="data/vocab.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
