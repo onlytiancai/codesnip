@@ -1,1 +1,5 @@
 .workbuddy
+images/*
+*.genie
+web/images
+web/1983_2026.md
